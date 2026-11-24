@@ -1,0 +1,25 @@
+{
+  "model": "resnet50",
+  "weights": "ResNet50_Weights.DEFAULT",
+  "seed": 42,
+  "batch_size": 16,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "max_epochs": 20,
+  "patience": 5,
+  "augmentation": {
+    "horizontal_flip_probability": 0.5,
+    "color_jitter": {
+      "brightness": 0.2,
+      "contrast": 0.2,
+      "saturation": 0.1,
+      "hue": 0.02
+    }
+  },
+  "augmented_training": true,
+  "augmented_validation": true,
+  "plain_validation": true,
+  "early_stopping_monitor": "val_aug_loss",
+  "train_images": 2576,
+  "validation_images": 1104
+}
