@@ -34,7 +34,7 @@ RANDOM_SEED = 42
 DEVICE = torch.device("cpu")
 
 # New results folder - keeps previous experiments safe
-RESULT_DIR = Path("results/vit_b16_random_baseline_v2")
+RESULT_DIR = Path("results/vit_b16_random_baseline")
 RESULT_DIR.mkdir(parents=True, exist_ok=True)
 
 CSV_PATH = RESULT_DIR / "training_history.csv"
