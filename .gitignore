@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+data/
+*.pth
+*.pt
+__pycache__/
+github_upload/
+
+/results/resnet50_pretrained/
+/results/resnet50_random/
+/results/resnet50_stable_training/
+/results/vit_b16_random_baseline/
