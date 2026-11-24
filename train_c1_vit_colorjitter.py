@@ -1,4 +1,10 @@
+# ============================================================
+# VIT-B/16 - COLORJITTER
+# Oxford-IIIT Pet Dataset
+# 20 epochs - EARLY STOPPING
+# ============================================================
 
+# IMPORT LIBRARIES
 import csv
 import json
 import random
@@ -13,19 +19,21 @@ from torchvision import transforms
 from torchvision.datasets import OxfordIIITPet
 from torchvision.models import ViT_B_16_Weights, vit_b_16
 
-# ==========================================
-# 1. SETTINGS
-# ==========================================
 
+# SETTINGS
 SEED = 42
 NUM_CLASSES = 37
 BATCH_SIZE = 16
 LEARNING_RATE = 0.0001
+
+# Weight decay to reduce overfitting
 WEIGHT_DECAY = 0.0001
+
 MAX_EPOCHS = 20
 PATIENCE = 5
 DEVICE = torch.device("cpu")
 
+# Separate folder so previous results are not overwritten
 RESULT_DIR = Path("results/c1_vit_colorjitter")
 RESULT_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -34,18 +42,16 @@ BEST_PATH = RESULT_DIR / "best_model.pth"
 CHECKPOINT_PATH = RESULT_DIR / "last_checkpoint.pth"
 CONFIG_PATH = RESULT_DIR / "config.json"
 
-# ==========================================
-# 2. REPRODUCIBILITY
-# ==========================================
 
+# REPRODUCIBILITY
 random.seed(SEED)
 np.random.seed(SEED)
 torch.manual_seed(SEED)
 
-# ==========================================
-# 3. COLORJITTER
-# ==========================================
 
+# DATA AUGMENTATION
+
+# Same ColorJitter settings as ResNet50 and Swin
 color_jitter = transforms.ColorJitter(
     brightness=0.2,
     contrast=0.2,
@@ -58,6 +64,7 @@ normalize = transforms.Normalize(
     [0.229, 0.224, 0.225]
 )
 
+# Random ColorJitter on both training and validation images
 aug_transform = transforms.Compose([
     transforms.Resize((224, 224)),
     color_jitter,
@@ -65,16 +72,15 @@ aug_transform = transforms.Compose([
     normalize
 ])
 
+# Validation without augmentation for comparison
 plain_transform = transforms.Compose([
     transforms.Resize((224, 224)),
     transforms.ToTensor(),
     normalize
 ])
 
-# ==========================================
-# 4. DATASET
-# ==========================================
 
+# Load the dataset with and without ColorJitter
 aug_dataset = OxfordIIITPet(
     root="./data",
     split="trainval",
@@ -91,6 +97,7 @@ plain_dataset = OxfordIIITPet(
     download=False
 )
 
+# Same 70/30 split as the other models
 indices = torch.randperm(
     len(aug_dataset),
     generator=torch.Generator().manual_seed(SEED)
@@ -106,6 +113,7 @@ train_loader = DataLoader(
     num_workers=0
 )
 
+# Use the same validation images with and without augmentation
 val_aug_loader = DataLoader(
     Subset(aug_dataset, val_indices),
     batch_size=BATCH_SIZE,
@@ -120,10 +128,8 @@ val_plain_loader = DataLoader(
     num_workers=0
 )
 
-# ==========================================
-# 5. SAVE SETTINGS
-# ==========================================
 
+# SAVE EXPERIMENT SETTINGS
 config = {
     "model": "vit_b_16",
     "weights": "ViT_B_16_Weights.DEFAULT",
@@ -155,13 +161,13 @@ columns = [
     "time_seconds"
 ]
 
-# ==========================================
-# 6. CREATE MODEL
-# ==========================================
 
+# VIT-B/16 MODEL
 resume = CHECKPOINT_PATH.exists()
 
 if resume:
+
+    # Check that the experiment settings have not changed
     if (
         not CONFIG_PATH.exists()
         or json.loads(
@@ -172,15 +178,19 @@ if resume:
             "Saved configuration does not match this script."
         )
 
+    # Only load trusted checkpoints
     checkpoint = torch.load(
         CHECKPOINT_PATH,
         map_location="cpu",
         weights_only=False
     )
 
+    # No need to download the weights again if we have a checkpoint
     model = vit_b_16(weights=None)
 
 else:
+
+    # Make sure previous results are not overwritten
     if (
         HISTORY_PATH.exists()
         or BEST_PATH.exists()
@@ -195,6 +205,7 @@ else:
         weights=ViT_B_16_Weights.DEFAULT
     )
 
+# Change the ViT classification head to match the 37 pet breeds
 model.heads.head = nn.Linear(
     model.heads.head.in_features,
     NUM_CLASSES
@@ -210,10 +221,10 @@ optimizer = torch.optim.Adam(
     weight_decay=WEIGHT_DECAY
 )
 
-# ==========================================
-# 7. CHECKPOINT AND RESUME
-# ==========================================
 
+# CHECKPOINT AND RESUME
+
+# Resume training if it was interrupted so we don't have to start again
 if resume:
     model.load_state_dict(
         checkpoint["model_state_dict"]
@@ -227,6 +238,7 @@ if resume:
     best_loss = checkpoint["best_val_loss"]
     wait = checkpoint["wait"]
 
+    # Restore the random states from the last checkpoint
     random.setstate(
         checkpoint["python_rng_state"]
     )
@@ -247,6 +259,7 @@ if resume:
     ) as file:
         rows = list(csv.DictReader(file))
 
+    # Avoid duplicate results after restarting
     rows = [
         row for row in rows
         if int(row["epoch"]) <= start_epoch
@@ -281,10 +294,10 @@ else:
     best_loss = float("inf")
     wait = 0
 
-# ==========================================
-# 8. VALIDATION FUNCTION
-# ==========================================
 
+# VALIDATION FUNCTION
+
+# Same function for validation with and without ColorJitter
 def evaluate(loader):
     model.eval()
 
@@ -315,13 +328,15 @@ def evaluate(loader):
         100 * correct / total
     )
 
-# ==========================================
-# 9. TRAINING
-# ==========================================
 
+# PRINT SETTINGS
 print("ViT-B/16 ColorJitter experiment on", DEVICE)
 print("Starting epoch:", start_epoch + 1)
 
+
+# TRAINING LOOP
+
+# Do not continue if early stopping has already been reached
 if wait >= PATIENCE:
     print(
         "Early stopping already reached; "
@@ -364,18 +379,20 @@ else:
             train_loss = train_loss_sum / total
             train_accuracy = 100 * correct / total
 
-            # Augmented validation
+            # Validation with ColorJitter
             val_aug_loss, val_aug_accuracy = evaluate(
                 val_aug_loader
             )
 
-            # Normal validation
+            # Validation without ColorJitter
             val_plain_loss, val_plain_accuracy = evaluate(
                 val_plain_loader
             )
 
+            # Use augmented validation loss for early stopping
             improved = val_aug_loss < best_loss
 
+            # Save the best model and reset the patience counter
             if improved:
                 best_loss = val_aug_loss
                 wait = 0
@@ -394,6 +411,7 @@ else:
 
             elapsed = time.time() - start
 
+            # Save checkpoint to resume training later
             checkpoint_data = {
                 "epoch": epoch + 1,
                 "model_state_dict": model.state_dict(),
@@ -405,6 +423,7 @@ else:
                 "torch_rng_state": torch.get_rng_state()
             }
 
+            # Save to a temporary file first to protect the previous checkpoint
             temporary = (
                 RESULT_DIR / "checkpoint_temp.pth"
             )
@@ -417,6 +436,7 @@ else:
                 CHECKPOINT_PATH
             )
 
+            # Save both validation results for comparison later
             with HISTORY_PATH.open(
                 "a", newline="", encoding="utf-8"
             ) as file:
@@ -431,6 +451,7 @@ else:
                     elapsed
                 ])
 
+            # Print results
             print(f"Epoch {epoch + 1}/{MAX_EPOCHS}")
             print(
                 f"Train: {train_accuracy:.2f}% "
@@ -451,6 +472,7 @@ else:
             if improved:
                 print("Best model saved!")
 
+            # Stop after 5 epochs without improvement
             if wait >= PATIENCE:
                 print(
                     "Early stopping triggered "

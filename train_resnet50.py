@@ -5,7 +5,7 @@
 # 20 epochs - NO EARLY STOPPING
 # ============================================================
 
-# 1. IMPORT LIBRARIES
+# IMPORT LIBRARIES
 import csv
 import random
 import time
@@ -22,7 +22,7 @@ from torchvision.models import resnet50
 from tqdm.auto import tqdm
 
 
-# 2. SETTINGS
+# SETTINGS
 NUM_CLASSES = 37
 IMAGE_SIZE = 224
 BATCH_SIZE = 16
@@ -42,13 +42,13 @@ BEST_PATH = RESULT_DIR / "best_model.pth"
 CHECKPOINT_PATH = RESULT_DIR / "last_checkpoint.pth"
 
 
-# 3. REPRODUCIBILITY
+# REPRODUCIBILITY
 random.seed(RANDOM_SEED)
 np.random.seed(RANDOM_SEED)
 torch.manual_seed(RANDOM_SEED)
 
 
-# 4. IMAGE PREPROCESSING
+# IMAGE PREPROCESSING
 transform = transforms.Compose([
     transforms.Resize((IMAGE_SIZE, IMAGE_SIZE)),
     transforms.ToTensor(),
@@ -59,7 +59,7 @@ transform = transforms.Compose([
 ])
 
 
-# 5. LOAD AND SPLIT DATASET
+# Load the dataset
 dataset = OxfordIIITPet(
     root="./data",
     split="trainval",
@@ -68,6 +68,7 @@ dataset = OxfordIIITPet(
     download=False
 )
 
+# 70% training and 30% validation
 generator = torch.Generator().manual_seed(RANDOM_SEED)
 
 train_set, val_set = random_split(
@@ -91,7 +92,7 @@ val_loader = DataLoader(
 )
 
 
-# 6. CREATE MODEL
+# ResNet50 without pretrained weights
 model = resnet50(weights=None)
 
 model.fc = nn.Linear(
@@ -110,20 +111,20 @@ optimizer = torch.optim.Adam(
 )
 
 
-# 7. CHECKPOINT / RESUME
+# Resume training if it was interrupted so we don't have to start again
 start_epoch = 0
 best_val_loss = float("inf")
 
 if CHECKPOINT_PATH.exists():
 
-    # Only load checkpoints created by your own trusted code.
+    # Only load trusted checkpoints
     checkpoint = torch.load(
         CHECKPOINT_PATH,
         map_location=DEVICE,
         weights_only=False
     )
 
-    # Check that the checkpoint matches this experiment.
+    # Check that the settings match the checkpoint
     if checkpoint.get("learning_rate") != LEARNING_RATE:
         raise ValueError(
             "Checkpoint learning rate does not match settings."
@@ -149,7 +150,7 @@ if CHECKPOINT_PATH.exists():
     np.random.set_state(checkpoint["numpy_rng_state"])
     torch.set_rng_state(checkpoint["torch_rng_state"])
 
-    # Avoid duplicate CSV rows after a restart.
+    # Avoid duplicate CSV rows after a restart
     if not CSV_PATH.exists():
         raise FileNotFoundError(
             "Checkpoint exists, but training_history.csv is missing."
@@ -179,7 +180,7 @@ if CHECKPOINT_PATH.exists():
 
 else:
 
-    # Prevent accidentally overwriting old results.
+    # Make sure previous results are not overwritten
     if CSV_PATH.exists() or BEST_PATH.exists():
         raise FileExistsError(
             "Previous results exist without a checkpoint. "
@@ -205,7 +206,7 @@ else:
         ])
 
 
-# 8. PRINT SETTINGS
+# PRINT SETTINGS
 print("\n========== RESNET50 RANDOM BASELINE ==========")
 print("Device:", DEVICE)
 print("Training images:", len(train_set))
@@ -219,14 +220,14 @@ print("Results folder:", RESULT_DIR)
 print("================================================")
 
 
-# 9. TRAINING LOOP
+# TRAINING LOOP
 try:
 
     for epoch in range(start_epoch, MAX_EPOCHS):
 
         start_time = time.time()
 
-        # TRAINING
+        # Training loop
         model.train()
 
         train_loss_sum = 0.0
@@ -263,7 +264,7 @@ try:
         train_loss = train_loss_sum / train_total
         train_accuracy = 100 * train_correct / train_total
 
-        # VALIDATION
+        # Validation
         model.eval()
 
         val_loss_sum = 0.0
@@ -299,7 +300,7 @@ try:
 
         elapsed = time.time() - start_time
 
-        # SAVE RESULTS TO CSV
+        # Save results after each epoch
         with open(
             CSV_PATH,
             "a",
@@ -318,7 +319,7 @@ try:
                 elapsed
             ])
 
-        # SAVE BEST MODEL
+        # Save the model with the lowest validation loss
         if val_loss < best_val_loss:
 
             best_val_loss = val_loss
@@ -333,7 +334,7 @@ try:
 
             print("Best model saved!")
 
-        # SAVE LAST CHECKPOINT
+        # Save checkpoint to resume training later
         torch.save({
             "epoch": epoch + 1,
             "model_state_dict": model.state_dict(),
@@ -346,7 +347,7 @@ try:
             "torch_rng_state": torch.get_rng_state()
         }, CHECKPOINT_PATH)
 
-        # PRINT RESULTS
+        # Print results
         print(f"\nEpoch {epoch + 1}/{MAX_EPOCHS}")
         print(f"Training loss:       {train_loss:.4f}")
         print(f"Training accuracy:   {train_accuracy:.2f}%")

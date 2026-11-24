@@ -1,4 +1,10 @@
+# ============================================================
+# RESNET50 - COLORJITTER + HORIZONTAL FLIP + CUTOUT
+# Oxford-IIIT Pet Dataset
+# 20 epochs - EARLY STOPPING
+# ============================================================
 
+# IMPORT LIBRARIES
 import csv
 import json
 import random
@@ -14,24 +20,28 @@ from torchvision.datasets import OxfordIIITPet
 from torchvision.models import resnet50, ResNet50_Weights
 
 
-# ==========================================
-# 1. SETTINGS
-# ==========================================
-
+# SETTINGS
 SEED = 42
 NUM_CLASSES = 37
 BATCH_SIZE = 16
 LEARNING_RATE = 0.0001
+
+# Weight decay to reduce overfitting
 WEIGHT_DECAY = 0.0001
+
 MAX_EPOCHS = 20
 PATIENCE = 5
 
+# 50% chance of flipping the image
 FLIP_PROBABILITY = 0.5
+
+# 32x32 pixel square with a 50% chance of being applied
 CUTOUT_SIZE = 32
 CUTOUT_PROBABILITY = 0.5
 
 DEVICE = torch.device("cpu")
 
+# Separate folder so previous results are not overwritten
 RESULT_DIR = Path(
     "results/c2_resnet50_colorjitter_flip_cutout"
 )
@@ -43,32 +53,33 @@ CHECKPOINT_PATH = RESULT_DIR / "last_checkpoint.pth"
 CONFIG_PATH = RESULT_DIR / "config.json"
 
 
-# ==========================================
-# 2. RANDOM SEED
-# ==========================================
-
+# REPRODUCIBILITY
 random.seed(SEED)
 np.random.seed(SEED)
 torch.manual_seed(SEED)
 
 
-# ==========================================
-# 3. CUTOUT
-# ==========================================
+# CUTOUT
 
+# Hide a random part of the image so the model learns
+# to recognize the animal even when parts are missing
 class Cutout:
     def __init__(self, size=32, p=0.5):
         self.size = size
         self.p = p
 
     def __call__(self, image):
+
+        # Return the original image if Cutout is not applied
         if torch.rand(1).item() >= self.p:
             return image
 
+        # Make a copy so the original image is not changed
         image = image.clone()
 
         _, height, width = image.shape
 
+        # Choose a random center for the square
         center_y = torch.randint(
             0, height, (1,)
         ).item()
@@ -79,6 +90,7 @@ class Cutout:
 
         half = self.size // 2
 
+        # Clip the square if it reaches the image boundaries
         y1 = max(0, center_y - half)
         y2 = min(
             height,
@@ -91,42 +103,46 @@ class Cutout:
             center_x + self.size - half
         )
 
+        # Set all color channels to zero to create a black square
         image[:, y1:y2, x1:x2] = 0.0
 
         return image
 
 
-# ==========================================
-# 4. DATA AUGMENTATION
-# ==========================================
-
+# DATA AUGMENTATION
 normalize = transforms.Normalize(
     mean=[0.485, 0.456, 0.406],
     std=[0.229, 0.224, 0.225]
 )
 
-# All three augmentations
-# Applied randomly to training and validation
+# Combine all three augmentation methods
+# Randomly applied to both training and validation images
 aug_transform = transforms.Compose([
     transforms.Resize((224, 224)),
+
     transforms.RandomHorizontalFlip(
         p=FLIP_PROBABILITY
     ),
+
     transforms.ColorJitter(
         brightness=0.2,
         contrast=0.2,
         saturation=0.1,
         hue=0.02
     ),
+
     transforms.ToTensor(),
+
+    # Apply Cutout before normalization to get a black square
     Cutout(
         size=CUTOUT_SIZE,
         p=CUTOUT_PROBABILITY
     ),
+
     normalize
 ])
 
-# Normal validation without augmentation
+# Validation without augmentation for comparison
 plain_transform = transforms.Compose([
     transforms.Resize((224, 224)),
     transforms.ToTensor(),
@@ -134,10 +150,7 @@ plain_transform = transforms.Compose([
 ])
 
 
-# ==========================================
-# 5. DATASET
-# ==========================================
-
+# Load the dataset with and without augmentation
 aug_dataset = OxfordIIITPet(
     root="./data",
     split="trainval",
@@ -154,6 +167,7 @@ plain_dataset = OxfordIIITPet(
     download=False
 )
 
+# Same 70/30 split as the previous experiments
 indices = torch.randperm(
     len(aug_dataset),
     generator=torch.Generator().manual_seed(SEED)
@@ -169,6 +183,7 @@ train_loader = DataLoader(
     num_workers=0
 )
 
+# Use the same validation images with and without augmentation
 val_aug_loader = DataLoader(
     Subset(aug_dataset, val_indices),
     batch_size=BATCH_SIZE,
@@ -184,10 +199,7 @@ val_plain_loader = DataLoader(
 )
 
 
-# ==========================================
-# 6. CONFIGURATION
-# ==========================================
-
+# SAVE EXPERIMENT SETTINGS
 config = {
     "model": "resnet50",
     "weights": "ResNet50_Weights.DEFAULT",
@@ -204,11 +216,9 @@ config = {
             "saturation": 0.1,
             "hue": 0.02
         },
-        "horizontal_flip_probability":
-            FLIP_PROBABILITY,
+        "horizontal_flip_probability": FLIP_PROBABILITY,
         "cutout_size": CUTOUT_SIZE,
-        "cutout_probability":
-            CUTOUT_PROBABILITY
+        "cutout_probability": CUTOUT_PROBABILITY
     },
     "augmented_training": True,
     "augmented_validation": True,
@@ -230,13 +240,12 @@ columns = [
 ]
 
 
-# ==========================================
-# 7. CREATE MODEL
-# ==========================================
-
+# RESNET50 MODEL
 resume = CHECKPOINT_PATH.exists()
 
 if resume:
+
+    # Check that the experiment settings have not changed
     if not CONFIG_PATH.exists():
         raise FileNotFoundError(
             "Configuration file is missing."
@@ -251,15 +260,19 @@ if resume:
             "Experiment settings do not match checkpoint."
         )
 
+    # Only load trusted checkpoints
     checkpoint = torch.load(
         CHECKPOINT_PATH,
         map_location="cpu",
         weights_only=False
     )
 
+    # No need to download pretrained weights when resuming
     model = resnet50(weights=None)
 
 else:
+
+    # Make sure previous results are not overwritten
     if (
         HISTORY_PATH.exists()
         or BEST_PATH.exists()
@@ -274,6 +287,7 @@ else:
         weights=ResNet50_Weights.DEFAULT
     )
 
+# Change the final layer to match the 37 pet breeds
 model.fc = nn.Linear(
     model.fc.in_features,
     NUM_CLASSES
@@ -290,10 +304,9 @@ optimizer = torch.optim.Adam(
 )
 
 
-# ==========================================
-# 8. CHECKPOINT / RESUME
-# ==========================================
+# CHECKPOINT AND RESUME
 
+# Resume training if it was interrupted so we don't have to start again
 if resume:
     model.load_state_dict(
         checkpoint["model_state_dict"]
@@ -307,6 +320,7 @@ if resume:
     best_loss = checkpoint["best_val_loss"]
     wait = checkpoint["wait"]
 
+    # Restore the random states from the last checkpoint
     random.setstate(
         checkpoint["python_rng_state"]
     )
@@ -329,6 +343,7 @@ if resume:
     ) as file:
         rows = list(csv.DictReader(file))
 
+    # Avoid duplicate results after restarting
     rows = [
         row for row in rows
         if int(row["epoch"]) <= start_epoch
@@ -364,10 +379,9 @@ else:
     wait = 0
 
 
-# ==========================================
-# 9. VALIDATION FUNCTION
-# ==========================================
+# VALIDATION FUNCTION
 
+# Same function for validation with and without augmentation
 def evaluate(loader):
     model.eval()
 
@@ -399,10 +413,7 @@ def evaluate(loader):
     )
 
 
-# ==========================================
-# 10. TRAINING
-# ==========================================
-
+# PRINT SETTINGS
 print(
     "\n====== RESNET50 COLORJITTER + FLIP + CUTOUT ======"
 )
@@ -419,6 +430,10 @@ print("Starting epoch:", start_epoch + 1)
 print("Results:", RESULT_DIR)
 print("================================================")
 
+
+# TRAINING LOOP
+
+# Do not continue if early stopping has already been reached
 if wait >= PATIENCE:
     print("Early stopping already completed.")
 
@@ -463,7 +478,7 @@ else:
                 100 * train_correct / train_total
             )
 
-            # Validation with random augmentation
+            # Validation with all three augmentation methods
             val_aug_loss, val_aug_accuracy = evaluate(
                 val_aug_loader
             )
@@ -473,8 +488,10 @@ else:
                 val_plain_loader
             )
 
+            # Use augmented validation loss for early stopping
             improved = val_aug_loss < best_loss
 
+            # Save the best model and reset the patience counter
             if improved:
                 best_loss = val_aug_loss
                 wait = 0
@@ -493,6 +510,7 @@ else:
 
             elapsed = time.time() - start_time
 
+            # Save checkpoint to resume training later
             checkpoint_data = {
                 "epoch": epoch + 1,
                 "model_state_dict": model.state_dict(),
@@ -504,11 +522,13 @@ else:
                 "torch_rng_state": torch.get_rng_state()
             }
 
+            # Save to a temporary file first to protect the previous checkpoint
             temporary = RESULT_DIR / "checkpoint_temp.pth"
 
             torch.save(checkpoint_data, temporary)
             temporary.replace(CHECKPOINT_PATH)
 
+            # Save both validation results for comparison later
             with HISTORY_PATH.open(
                 "a", newline="", encoding="utf-8"
             ) as file:
@@ -523,6 +543,7 @@ else:
                     elapsed
                 ])
 
+            # Print results
             print(f"\nEpoch {epoch + 1}/{MAX_EPOCHS}")
 
             print(
@@ -547,6 +568,7 @@ else:
             if improved:
                 print("Best model saved!")
 
+            # Stop after 5 epochs without improvement
             if wait >= PATIENCE:
                 print(
                     "Early stopping triggered "

@@ -1,11 +1,10 @@
-
 # ============================================================
 # RESNET50 - PRETRAINED WEIGHTS - BASELINE
 # Oxford-IIIT Pet Dataset
 # 20 epochs - NO EARLY STOPPING
 # ============================================================
 
-# 1. IMPORT LIBRARIES
+# IMPORT LIBRARIES
 import csv
 import random
 import time
@@ -22,7 +21,7 @@ from torchvision.models import resnet50, ResNet50_Weights
 from tqdm.auto import tqdm
 
 
-# 2. SETTINGS
+# SETTINGS
 NUM_CLASSES = 37
 IMAGE_SIZE = 224
 BATCH_SIZE = 16
@@ -33,7 +32,7 @@ MAX_EPOCHS = 20
 RANDOM_SEED = 42
 DEVICE = torch.device("cpu")
 
-# Separate folder for the new baseline experiment
+# New folder so previous results are not overwritten
 RESULT_DIR = Path("results/resnet50_pretrained_baseline")
 RESULT_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -42,13 +41,13 @@ BEST_PATH = RESULT_DIR / "best_model.pth"
 CHECKPOINT_PATH = RESULT_DIR / "last_checkpoint.pth"
 
 
-# 3. REPRODUCIBILITY
+# REPRODUCIBILITY
 random.seed(RANDOM_SEED)
 np.random.seed(RANDOM_SEED)
 torch.manual_seed(RANDOM_SEED)
 
 
-# 4. IMAGE PREPROCESSING
+# IMAGE PREPROCESSING
 transform = transforms.Compose([
     transforms.Resize((IMAGE_SIZE, IMAGE_SIZE)),
     transforms.ToTensor(),
@@ -59,7 +58,7 @@ transform = transforms.Compose([
 ])
 
 
-# 5. LOAD AND SPLIT DATASET
+# Load the dataset
 dataset = OxfordIIITPet(
     root="./data",
     split="trainval",
@@ -68,6 +67,7 @@ dataset = OxfordIIITPet(
     download=False
 )
 
+# 70% training and 30% validation
 generator = torch.Generator().manual_seed(RANDOM_SEED)
 
 train_set, val_set = random_split(
@@ -91,12 +91,12 @@ val_loader = DataLoader(
 )
 
 
-# 6. CREATE PRETRAINED MODEL
+# ResNet50 with pretrained weights
 weights = ResNet50_Weights.DEFAULT
 
 model = resnet50(weights=weights)
 
-# Replace ImageNet classification layer with 37 classes
+# Change the final layer to match the 37 pet breeds
 model.fc = nn.Linear(
     model.fc.in_features,
     NUM_CLASSES
@@ -113,7 +113,7 @@ optimizer = torch.optim.Adam(
 )
 
 
-# 7. CHECKPOINT / RESUME
+# Resume training if it was interrupted so we don't have to start again
 start_epoch = 0
 best_val_loss = float("inf")
 
@@ -121,13 +121,14 @@ if CHECKPOINT_PATH.exists():
 
     print("\nLoading previous checkpoint...")
 
-    # Load only your own trusted checkpoint files.
+    # Only load trusted checkpoints
     checkpoint = torch.load(
         CHECKPOINT_PATH,
         map_location=DEVICE,
         weights_only=False
     )
 
+    # Check that the settings match the checkpoint
     if checkpoint.get("learning_rate") != LEARNING_RATE:
         raise ValueError(
             "Checkpoint learning rate does not match settings."
@@ -149,12 +150,11 @@ if CHECKPOINT_PATH.exists():
     start_epoch = checkpoint["epoch"]
     best_val_loss = checkpoint["best_val_loss"]
 
-    # Restore random states
     random.setstate(checkpoint["python_rng_state"])
     np.random.set_state(checkpoint["numpy_rng_state"])
     torch.set_rng_state(checkpoint["torch_rng_state"])
 
-    # Check CSV history to avoid duplicate rows
+    # Avoid duplicate CSV rows after a restart
     if not CSV_PATH.exists():
         raise FileNotFoundError(
             "Checkpoint exists, but training_history.csv is missing."
@@ -183,7 +183,7 @@ if CHECKPOINT_PATH.exists():
 
 else:
 
-    # Prevent overwriting previous results
+    # Make sure previous results are not overwritten
     if CSV_PATH.exists() or BEST_PATH.exists():
         raise FileExistsError(
             "Previous results exist without a checkpoint. "
@@ -209,7 +209,7 @@ else:
         ])
 
 
-# 8. TRAINING INFORMATION
+# PRINT SETTINGS
 print("\n========== RESNET50 PRETRAINED BASELINE ==========")
 print("Device:", DEVICE)
 print("Weights: ImageNet pretrained")
@@ -225,14 +225,14 @@ print("Results folder:", RESULT_DIR)
 print("==================================================")
 
 
-# 9. TRAINING LOOP
+# TRAINING LOOP
 try:
 
     for epoch in range(start_epoch, MAX_EPOCHS):
 
         start_time = time.time()
 
-        # TRAINING
+        # Training loop
         model.train()
 
         train_loss_sum = 0.0
@@ -269,7 +269,7 @@ try:
         train_loss = train_loss_sum / train_total
         train_accuracy = 100 * train_correct / train_total
 
-        # VALIDATION
+        # Validation
         model.eval()
 
         val_loss_sum = 0.0
@@ -305,7 +305,7 @@ try:
 
         elapsed = time.time() - start_time
 
-        # SAVE RESULTS
+        # Save results after each epoch
         with open(
             CSV_PATH,
             "a",
@@ -324,7 +324,7 @@ try:
                 elapsed
             ])
 
-        # SAVE BEST MODEL
+        # Save the model with the lowest validation loss
         if val_loss < best_val_loss:
 
             best_val_loss = val_loss
@@ -339,7 +339,7 @@ try:
 
             print("Best model saved!")
 
-        # SAVE LAST CHECKPOINT
+        # Save checkpoint to resume training later
         torch.save({
             "epoch": epoch + 1,
             "model_state_dict": model.state_dict(),
@@ -352,7 +352,7 @@ try:
             "torch_rng_state": torch.get_rng_state()
         }, CHECKPOINT_PATH)
 
-        # PRINT RESULTS
+        # Print results
         print(f"\nEpoch {epoch + 1}/{MAX_EPOCHS}")
         print(f"Training loss:       {train_loss:.4f}")
         print(f"Training accuracy:   {train_accuracy:.2f}%")

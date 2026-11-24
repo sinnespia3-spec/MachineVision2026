@@ -1,11 +1,10 @@
-
 # ============================================================
-# SWIN TRANSFORMER TINY - PRETRAINED BASELINE
+# SWIN TRANSFORMER TINY - PRETRAINED WEIGHTS - BASELINE
 # Oxford-IIIT Pet Dataset
 # 20 epochs - NO EARLY STOPPING
-# CPU + CHECKPOINT + RESUME + OFFLINE SUPPORT
 # ============================================================
 
+# IMPORT LIBRARIES
 import csv
 import random
 import time
@@ -22,7 +21,7 @@ from torchvision.models import swin_t, Swin_T_Weights
 from tqdm.auto import tqdm
 
 
-# 1. SETTINGS
+# SETTINGS
 NUM_CLASSES = 37
 IMAGE_SIZE = 224
 BATCH_SIZE = 16
@@ -33,6 +32,7 @@ MAX_EPOCHS = 20
 RANDOM_SEED = 42
 DEVICE = torch.device("cpu")
 
+# New folder so previous results are not overwritten
 RESULT_DIR = Path("results/swin_tiny_pretrained_baseline")
 RESULT_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -44,13 +44,13 @@ CHECKPOINT_PATH = RESULT_DIR / "last_checkpoint.pth"
 WEIGHTS_PATH = RESULT_DIR / "imagenet_weights.pth"
 
 
-# 2. REPRODUCIBILITY
+# REPRODUCIBILITY
 random.seed(RANDOM_SEED)
 np.random.seed(RANDOM_SEED)
 torch.manual_seed(RANDOM_SEED)
 
 
-# 3. IMAGE PREPROCESSING
+# IMAGE PREPROCESSING
 transform = transforms.Compose([
     transforms.Resize((IMAGE_SIZE, IMAGE_SIZE)),
     transforms.ToTensor(),
@@ -61,7 +61,7 @@ transform = transforms.Compose([
 ])
 
 
-# 4. LOAD DATASET
+# Load the dataset
 dataset = OxfordIIITPet(
     root="./data",
     split="trainval",
@@ -70,6 +70,7 @@ dataset = OxfordIIITPet(
     download=False
 )
 
+# 70% training and 30% validation
 generator = torch.Generator().manual_seed(RANDOM_SEED)
 
 train_set, val_set = random_split(
@@ -93,7 +94,7 @@ val_loader = DataLoader(
 )
 
 
-# 5. CREATE SWIN TINY MODEL
+# Swin Tiny with pretrained weights
 model = swin_t(weights=None)
 
 if CHECKPOINT_PATH.exists():
@@ -123,7 +124,7 @@ else:
 
         pretrained_state = pretrained_model.state_dict()
 
-        # Save weights locally for offline use
+        # Save weights locally so we can train without Wi-Fi
         temp_weights = RESULT_DIR / "imagenet_weights_temp.pth"
         torch.save(pretrained_state, temp_weights)
         temp_weights.replace(WEIGHTS_PATH)
@@ -136,7 +137,7 @@ else:
     del pretrained_state
 
 
-# Replace classification head with 37 classes
+# Change the final layer to match the 37 pet breeds
 model.head = nn.Linear(
     model.head.in_features,
     NUM_CLASSES
@@ -153,7 +154,7 @@ optimizer = torch.optim.Adam(
 )
 
 
-# 6. CHECKPOINT / RESUME
+# Resume training if it was interrupted so we don't have to start again
 start_epoch = 0
 best_val_loss = float("inf")
 
@@ -161,13 +162,14 @@ if CHECKPOINT_PATH.exists():
 
     print("\nLoading previous checkpoint...")
 
-    # Only load checkpoints created by this project
+    # Only load trusted checkpoints
     checkpoint = torch.load(
         CHECKPOINT_PATH,
         map_location=DEVICE,
         weights_only=False
     )
 
+    # Check that the settings match the checkpoint
     if checkpoint.get("learning_rate") != LEARNING_RATE:
         raise ValueError("Checkpoint learning rate mismatch.")
 
@@ -192,17 +194,13 @@ if CHECKPOINT_PATH.exists():
     np.random.set_state(checkpoint["numpy_rng_state"])
     torch.set_rng_state(checkpoint["torch_rng_state"])
 
+    # Avoid duplicate CSV rows after a restart
     if not CSV_PATH.exists():
         raise FileNotFoundError(
             "Checkpoint exists, but CSV history is missing."
         )
 
-    with open(
-        CSV_PATH,
-        "r",
-        newline="",
-        encoding="utf-8"
-    ) as file:
+    with open(CSV_PATH, "r", newline="", encoding="utf-8") as file:
         rows = list(csv.reader(file))
 
     if not rows:
@@ -220,13 +218,7 @@ if CHECKPOINT_PATH.exists():
             "CSV history does not match checkpoint."
         )
 
-    with open(
-        CSV_PATH,
-        "w",
-        newline="",
-        encoding="utf-8"
-    ) as file:
-
+    with open(CSV_PATH, "w", newline="", encoding="utf-8") as file:
         writer = csv.writer(file)
         writer.writerow(header)
         writer.writerows(completed_rows)
@@ -235,7 +227,7 @@ if CHECKPOINT_PATH.exists():
 
 else:
 
-    # Protect old results from being overwritten
+    # Make sure previous results are not overwritten
     if CSV_PATH.exists() or BEST_PATH.exists():
         raise FileExistsError(
             "Old results exist without a checkpoint. "
@@ -261,7 +253,7 @@ else:
         ])
 
 
-# 7. TRAINING INFORMATION
+# PRINT SETTINGS
 print("\n========== SWIN TINY PRETRAINED BASELINE ==========")
 print("Device:", DEVICE)
 print("Weights: ImageNet pretrained")
@@ -277,7 +269,7 @@ print("Results folder:", RESULT_DIR)
 print("===================================================")
 
 
-# 8. TRAINING LOOP
+# TRAINING LOOP
 completed_epochs = start_epoch
 
 try:
@@ -286,7 +278,7 @@ try:
 
         start_time = time.time()
 
-        # TRAINING
+        # Training loop
         model.train()
 
         train_loss_sum = 0.0
@@ -323,7 +315,7 @@ try:
         train_loss = train_loss_sum / train_total
         train_accuracy = 100 * train_correct / train_total
 
-        # VALIDATION
+        # Validation
         model.eval()
 
         val_loss_sum = 0.0
@@ -359,7 +351,7 @@ try:
 
         elapsed = time.time() - start_time
 
-        # SAVE BEST MODEL
+        # Save the model with the lowest validation loss
         if val_loss < best_val_loss:
 
             best_val_loss = val_loss
@@ -374,7 +366,7 @@ try:
 
             print("Best model saved!")
 
-        # SAVE CHECKPOINT
+        # Save checkpoint to resume training later
         checkpoint_data = {
             "epoch": epoch + 1,
             "model_state_dict": model.state_dict(),
@@ -388,6 +380,7 @@ try:
             "torch_rng_state": torch.get_rng_state()
         }
 
+        # Save to a temporary file before replacing the checkpoint
         temp_checkpoint = RESULT_DIR / "checkpoint_temp.pth"
 
         torch.save(checkpoint_data, temp_checkpoint)
@@ -395,7 +388,7 @@ try:
 
         completed_epochs = epoch + 1
 
-        # SAVE CSV RESULTS
+        # Save results after each epoch
         with open(
             CSV_PATH,
             "a",
@@ -414,7 +407,7 @@ try:
                 elapsed
             ])
 
-        # PRINT RESULTS
+        # Print results
         print(f"\nEpoch {epoch + 1}/{MAX_EPOCHS}")
         print(f"Training loss:       {train_loss:.4f}")
         print(f"Training accuracy:   {train_accuracy:.2f}%")
@@ -429,7 +422,6 @@ except KeyboardInterrupt:
     print("Run the same script to resume.")
 
 
-# 9. FINAL SUMMARY
 print("\n========== TRAINING FINISHED ==========")
 print(f"Completed epochs: {completed_epochs}/{MAX_EPOCHS}")
 print("Best validation loss:", round(best_val_loss, 4))
