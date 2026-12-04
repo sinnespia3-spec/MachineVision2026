@@ -4,16 +4,13 @@
 # 20 epochs - NO EARLY STOPPING
 # ============================================================
 
-# IMPORT LIBRARIES
-import csv
-import random
-import time
+# Import libraries
+import csv, random, time
 from pathlib import Path
 
 import numpy as np
 import torch
 import torch.nn as nn
-
 from torch.utils.data import DataLoader, random_split
 from torchvision import transforms
 from torchvision.datasets import OxfordIIITPet
@@ -21,34 +18,31 @@ from torchvision.models import vit_b_16
 from tqdm.auto import tqdm
 
 
-# SETTINGS
+# Settings
 NUM_CLASSES = 37
 IMAGE_SIZE = 224
 BATCH_SIZE = 16
 LEARNING_RATE = 0.001
 WEIGHT_DECAY = 0.0
-
 MAX_EPOCHS = 20
 RANDOM_SEED = 42
 DEVICE = torch.device("cpu")
 
-# Separate folder so previous experiments are not overwritten
+# New folder so previous results are not overwritten
 RESULT_DIR = Path("results/B_Baseline/ViT/vit_b16_random_baseline")
 RESULT_DIR.mkdir(parents=True, exist_ok=True)
-
 CSV_PATH = RESULT_DIR / "training_history.csv"
 BEST_PATH = RESULT_DIR / "best_model.pth"
 CHECKPOINT_PATH = RESULT_DIR / "last_checkpoint.pth"
 
 
-# REPRODUCIBILITY
-# Use the same seed so we can compare the models fairly
+# Fix all random sees for reproducibility
 random.seed(RANDOM_SEED)
 np.random.seed(RANDOM_SEED)
 torch.manual_seed(RANDOM_SEED)
 
 
-# IMAGE PREPROCESSING
+# Image preprocessing
 transform = transforms.Compose([
     transforms.Resize((IMAGE_SIZE, IMAGE_SIZE)),
     transforms.ToTensor(),
@@ -77,6 +71,7 @@ train_set, val_set = random_split(
     generator=generator
 )
 
+# Shuffle only the training data
 train_loader = DataLoader(
     train_set,
     batch_size=BATCH_SIZE,
@@ -100,11 +95,9 @@ model.heads.head = nn.Linear(
     model.heads.head.in_features,
     NUM_CLASSES
 )
-
 model = model.to(DEVICE)
 
 criterion = nn.CrossEntropyLoss()
-
 optimizer = torch.optim.Adam(
     model.parameters(),
     lr=LEARNING_RATE,
@@ -112,12 +105,11 @@ optimizer = torch.optim.Adam(
 )
 
 
-# Resume training if it was interrupted so we don't have to start again
+# Resume training if from the last checkpoint if training was interrupted
 start_epoch = 0
 best_val_loss = float("inf")
 
 if CHECKPOINT_PATH.exists():
-
     print("\nLoading previous checkpoint...")
 
     # Only load trusted checkpoints
@@ -149,12 +141,12 @@ if CHECKPOINT_PATH.exists():
     start_epoch = checkpoint["epoch"]
     best_val_loss = checkpoint["best_val_loss"]
 
-    # Restore the random states from the last checkpoint
+    # Restore RNG states so the resumed run behaves as interrupted
     random.setstate(checkpoint["python_rng_state"])
     np.random.set_state(checkpoint["numpy_rng_state"])
     torch.set_rng_state(checkpoint["torch_rng_state"])
 
-    # Check that the previous results are still there
+   # Avoid duplicate CSV rows after a restart
     if not CSV_PATH.exists():
         raise FileNotFoundError(
             "Checkpoint exists, but CSV history is missing."
@@ -178,7 +170,6 @@ if CHECKPOINT_PATH.exists():
             "CSV history does not match checkpoint."
         )
 
-    # Remove any rows written after the last checkpoint
     with open(CSV_PATH, "w", newline="", encoding="utf-8") as file:
         writer = csv.writer(file)
         writer.writerow(header)
@@ -214,7 +205,7 @@ else:
         ])
 
 
-# PRINT SETTINGS
+# Print settings
 print("\n========== VIT-B/16 RANDOM BASELINE ==========")
 print("Device:", DEVICE)
 print("Weights: Random")
@@ -230,7 +221,7 @@ print("Results folder:", RESULT_DIR)
 print("================================================")
 
 
-# TRAINING LOOP
+# Training loop
 completed_epochs = start_epoch
 
 try:
@@ -239,7 +230,7 @@ try:
 
         start_time = time.time()
 
-        # Training loop
+        # Training phase
         model.train()
 
         train_loss_sum = 0.0
@@ -255,35 +246,31 @@ try:
             images = images.to(DEVICE)
             labels = labels.to(DEVICE)
 
-            optimizer.zero_grad()
-
-            outputs = model(images)
+            optimizer.zero_grad()                   # clear ol gradients
+            outputs = model(images)                 # forward pass
             loss = criterion(outputs, labels)
+            loss.backward()                         # backpropagation   
+            optimizer.step()                        # update weights
 
-            loss.backward()
-            optimizer.step()
-
+            # Multiply with batch size so the epoch loss is true per-sample average
             train_loss_sum += loss.item() * images.size(0)
-
             predictions = outputs.argmax(dim=1)
-
             train_correct += (
                 predictions == labels
             ).sum().item()
-
             train_total += labels.size(0)
 
         train_loss = train_loss_sum / train_total
         train_accuracy = 100 * train_correct / train_total
 
-        # Validation without updating the model weights
+        # Validation phase
         model.eval()
 
         val_loss_sum = 0.0
         val_correct = 0
         val_total = 0
 
-        with torch.no_grad():
+        with torch.no_grad():        #no gradient needed, saves memory and time
 
             for images, labels in tqdm(
                 val_loader,
@@ -293,18 +280,14 @@ try:
 
                 images = images.to(DEVICE)
                 labels = labels.to(DEVICE)
-
                 outputs = model(images)
                 loss = criterion(outputs, labels)
 
                 val_loss_sum += loss.item() * images.size(0)
-
                 predictions = outputs.argmax(dim=1)
-
                 val_correct += (
                     predictions == labels
                 ).sum().item()
-
                 val_total += labels.size(0)
 
         val_loss = val_loss_sum / val_total
@@ -341,8 +324,7 @@ try:
             "torch_rng_state": torch.get_rng_state()
         }
 
-        # Save to a temporary file first so we don't lose
-        # the previous checkpoint if saving is interrupted
+        # Save to a temporary file before replacing the checkpoint
         temp_checkpoint = RESULT_DIR / "checkpoint_temp.pth"
 
         torch.save(checkpoint_data, temp_checkpoint)
