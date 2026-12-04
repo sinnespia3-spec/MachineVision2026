@@ -4,10 +4,8 @@
 # 20 epochs - NO EARLY STOPPING
 # ============================================================
 
-# IMPORT LIBRARIES
-import csv
-import random
-import time
+# Import libraries
+import csv, random, time
 from pathlib import Path
 
 import numpy as np
@@ -21,13 +19,12 @@ from torchvision.models import resnet50, ResNet50_Weights
 from tqdm.auto import tqdm
 
 
-# SETTINGS
+# Settings
 NUM_CLASSES = 37
 IMAGE_SIZE = 224
 BATCH_SIZE = 16
 LEARNING_RATE = 0.0001
 WEIGHT_DECAY = 0.0
-
 MAX_EPOCHS = 20
 RANDOM_SEED = 42
 DEVICE = torch.device("cpu")
@@ -35,19 +32,18 @@ DEVICE = torch.device("cpu")
 # New folder so previous results are not overwritten
 RESULT_DIR = Path("results/B_Baseline/ResNet50/resnet50_pretrained_baseline")
 RESULT_DIR.mkdir(parents=True, exist_ok=True)
-
 CSV_PATH = RESULT_DIR / "training_history.csv"
 BEST_PATH = RESULT_DIR / "best_model.pth"
 CHECKPOINT_PATH = RESULT_DIR / "last_checkpoint.pth"
 
 
-# REPRODUCIBILITY
+# Fix all random sseds for reproducibility
 random.seed(RANDOM_SEED)
 np.random.seed(RANDOM_SEED)
 torch.manual_seed(RANDOM_SEED)
 
 
-# IMAGE PREPROCESSING
+# Image preprocessing
 transform = transforms.Compose([
     transforms.Resize((IMAGE_SIZE, IMAGE_SIZE)),
     transforms.ToTensor(),
@@ -76,6 +72,7 @@ train_set, val_set = random_split(
     generator=generator
 )
 
+# Shuffle only the trainingdata
 train_loader = DataLoader(
     train_set,
     batch_size=BATCH_SIZE,
@@ -93,7 +90,6 @@ val_loader = DataLoader(
 
 # ResNet50 with pretrained weights
 weights = ResNet50_Weights.DEFAULT
-
 model = resnet50(weights=weights)
 
 # Change the final layer to match the 37 pet breeds
@@ -101,11 +97,9 @@ model.fc = nn.Linear(
     model.fc.in_features,
     NUM_CLASSES
 )
-
 model = model.to(DEVICE)
 
 criterion = nn.CrossEntropyLoss()
-
 optimizer = torch.optim.Adam(
     model.parameters(),
     lr=LEARNING_RATE,
@@ -113,12 +107,11 @@ optimizer = torch.optim.Adam(
 )
 
 
-# Resume training if it was interrupted so we don't have to start again
+# Resume training from the last checkpont if training was interrupted
 start_epoch = 0
 best_val_loss = float("inf")
 
 if CHECKPOINT_PATH.exists():
-
     print("\nLoading previous checkpoint...")
 
     # Only load trusted checkpoints
@@ -150,6 +143,7 @@ if CHECKPOINT_PATH.exists():
     start_epoch = checkpoint["epoch"]
     best_val_loss = checkpoint["best_val_loss"]
 
+    # Restore RNG states so the resumed run behaved uninterrupted 
     random.setstate(checkpoint["python_rng_state"])
     np.random.set_state(checkpoint["numpy_rng_state"])
     torch.set_rng_state(checkpoint["torch_rng_state"])
@@ -209,7 +203,7 @@ else:
         ])
 
 
-# PRINT SETTINGS
+# Print settings
 print("\n========== RESNET50 PRETRAINED BASELINE ==========")
 print("Device:", DEVICE)
 print("Weights: ImageNet pretrained")
@@ -225,14 +219,14 @@ print("Results folder:", RESULT_DIR)
 print("==================================================")
 
 
-# TRAINING LOOP
+# Training loop
 try:
 
     for epoch in range(start_epoch, MAX_EPOCHS):
 
         start_time = time.time()
 
-        # Training loop
+        # Training phase
         model.train()
 
         train_loss_sum = 0.0
@@ -248,35 +242,31 @@ try:
             images = images.to(DEVICE)
             labels = labels.to(DEVICE)
 
-            optimizer.zero_grad()
-
-            outputs = model(images)
+            optimizer.zero_grad()                   # clear old gradients
+            outputs = model(images)                 # forward pass
             loss = criterion(outputs, labels)
+            loss.backward()                         # backpropagation   
+            optimizer.step()                        # update weights
 
-            loss.backward()
-            optimizer.step()
-
+            # Multiply with batch size so the epoch loss is true per-sample average
             train_loss_sum += loss.item() * images.size(0)
-
             predictions = outputs.argmax(dim=1)
-
             train_correct += (
                 predictions == labels
             ).sum().item()
-
             train_total += labels.size(0)
 
         train_loss = train_loss_sum / train_total
         train_accuracy = 100 * train_correct / train_total
 
-        # Validation
+        # Validation phase
         model.eval()
 
         val_loss_sum = 0.0
         val_correct = 0
         val_total = 0
 
-        with torch.no_grad():
+        with torch.no_grad():   #no gradient needed, saves memory and time
 
             for images, labels in tqdm(
                 val_loader,
@@ -286,18 +276,14 @@ try:
 
                 images = images.to(DEVICE)
                 labels = labels.to(DEVICE)
-
                 outputs = model(images)
                 loss = criterion(outputs, labels)
 
                 val_loss_sum += loss.item() * images.size(0)
-
                 predictions = outputs.argmax(dim=1)
-
                 val_correct += (
                     predictions == labels
                 ).sum().item()
-
                 val_total += labels.size(0)
 
         val_loss = val_loss_sum / val_total

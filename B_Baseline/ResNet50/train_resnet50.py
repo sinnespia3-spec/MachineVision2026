@@ -5,16 +5,13 @@
 # 20 epochs - NO EARLY STOPPING
 # ============================================================
 
-# IMPORT LIBRARIES
-import csv
-import random
-import time
+# Import libraries
+import csv, random, time
 from pathlib import Path
 
 import numpy as np
 import torch
 import torch.nn as nn
-
 from torch.utils.data import DataLoader, random_split
 from torchvision import transforms
 from torchvision.datasets import OxfordIIITPet
@@ -22,13 +19,12 @@ from torchvision.models import resnet50
 from tqdm.auto import tqdm
 
 
-# SETTINGS
+# Settings
 NUM_CLASSES = 37
 IMAGE_SIZE = 224
 BATCH_SIZE = 16
 LEARNING_RATE = 0.001
 WEIGHT_DECAY = 0.0
-
 MAX_EPOCHS = 20
 RANDOM_SEED = 42
 DEVICE = torch.device("cpu")
@@ -36,19 +32,18 @@ DEVICE = torch.device("cpu")
 # New folder so previous results are not overwritten
 RESULT_DIR = Path("results/B_Baseline/ResNet50/resnet50_random_baseline")
 RESULT_DIR.mkdir(parents=True, exist_ok=True)
-
 CSV_PATH = RESULT_DIR / "training_history.csv"
 BEST_PATH = RESULT_DIR / "best_model.pth"
 CHECKPOINT_PATH = RESULT_DIR / "last_checkpoint.pth"
 
 
-# REPRODUCIBILITY
+# Fix all random seeds for reproduceibility
 random.seed(RANDOM_SEED)
 np.random.seed(RANDOM_SEED)
 torch.manual_seed(RANDOM_SEED)
 
 
-# IMAGE PREPROCESSING
+# Image preprocessing
 transform = transforms.Compose([
     transforms.Resize((IMAGE_SIZE, IMAGE_SIZE)),
     transforms.ToTensor(),
@@ -77,6 +72,7 @@ train_set, val_set = random_split(
     generator=generator
 )
 
+# Shuffle only the training data
 train_loader = DataLoader(
     train_set,
     batch_size=BATCH_SIZE,
@@ -94,16 +90,13 @@ val_loader = DataLoader(
 
 # ResNet50 without pretrained weights
 model = resnet50(weights=None)
-
 model.fc = nn.Linear(
     model.fc.in_features,
     NUM_CLASSES
 )
-
 model = model.to(DEVICE)
 
 criterion = nn.CrossEntropyLoss()
-
 optimizer = torch.optim.Adam(
     model.parameters(),
     lr=LEARNING_RATE,
@@ -111,7 +104,7 @@ optimizer = torch.optim.Adam(
 )
 
 
-# Resume training if it was interrupted so we don't have to start again
+# Resume training from the last checkpoint if training was interrupted
 start_epoch = 0
 best_val_loss = float("inf")
 
@@ -146,6 +139,7 @@ if CHECKPOINT_PATH.exists():
     start_epoch = checkpoint["epoch"]
     best_val_loss = checkpoint["best_val_loss"]
 
+    # Restore RNG states so the resumed run behaved uninterrupted 
     random.setstate(checkpoint["python_rng_state"])
     np.random.set_state(checkpoint["numpy_rng_state"])
     torch.set_rng_state(checkpoint["torch_rng_state"])
@@ -206,7 +200,7 @@ else:
         ])
 
 
-# PRINT SETTINGS
+# Print settings
 print("\n========== RESNET50 RANDOM BASELINE ==========")
 print("Device:", DEVICE)
 print("Training images:", len(train_set))

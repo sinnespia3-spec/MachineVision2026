@@ -1,24 +1,19 @@
-
+# Import the Oxford-IIIT Pet dataset class from tochvision
 from torchvision.datasets import OxfordIIITPet
+import matplotlib.pyplot as plt
 
-# Show the first image in the dataset
-print("Downloading Oxford-IIIT Pet Dataset...")
-
+# Download and load the dataset
 dataset = OxfordIIITPet(
     root="./data",
     split="trainval",
-    target_types="category",
+    target_types="category",    # label = breed
     download=True
 )
-
-print("Download complete!")
+print("Download complete")
 print("Number of images:", len(dataset))
 
-
-import matplotlib.pyplot as plt
-# Show the first image to check that the dataset works 
+# Show one sample as a sanity check 
 image, label = dataset[0] # Change the index to see diffrent images
-
 plt.imshow(image)
 plt.title(f"Breed: {dataset.classes[label]}")
 plt.axis("off")
