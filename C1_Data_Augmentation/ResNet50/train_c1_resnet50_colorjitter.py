@@ -4,7 +4,7 @@
 # 20 epochs - EARLY STOPPING
 # ============================================================
 
-# IMPORT LIBRARIES
+# Import libraries
 import csv
 import json
 import random
@@ -20,40 +20,32 @@ from torchvision.datasets import OxfordIIITPet
 from torchvision.models import ResNet50_Weights, resnet50
 
 
-# SETTINGS
+# Settings
 SEED = 42
 NUM_CLASSES = 37
 BATCH_SIZE = 16
 LEARNING_RATE = 0.0001
-
-# Weight decay to reduce overfitting
 WEIGHT_DECAY = 0.0001
-
 MAX_EPOCHS = 20
-
-# Stop training after 5 epochs without improvement
 PATIENCE = 5
 DEVICE = torch.device("cpu")
 
-# Separate folder for the ColorJitter experiment
+# New folder so previous results are not overwritten
 RESULT_DIR = Path("results/C1_Data_Augmentation/ResNet50/c1_resnet50_colorjitter")
 RESULT_DIR.mkdir(parents=True, exist_ok=True)
-
 HISTORY_PATH = RESULT_DIR / "training_history.csv"
 BEST_PATH = RESULT_DIR / "best_model.pth"
 CHECKPOINT_PATH = RESULT_DIR / "last_checkpoint.pth"
 CONFIG_PATH = RESULT_DIR / "config.json"
 
 
-# REPRODUCIBILITY
+# Fix all random seeds for reproducibility
 random.seed(SEED)
 np.random.seed(SEED)
 torch.manual_seed(SEED)
 
 
-# DATA AUGMENTATION
-
-# Randomly change the lighting and colors of the images
+# Data augmentation - randomly change the lighting and colors
 color_jitter = transforms.ColorJitter(
     brightness=0.2,
     contrast=0.2,
@@ -66,7 +58,6 @@ normalize = transforms.Normalize(
     [0.229, 0.224, 0.225]
 )
 
-# Used for both training and augmented validation
 aug_transform = transforms.Compose([
     transforms.Resize((224, 224)),
     color_jitter,
@@ -74,7 +65,7 @@ aug_transform = transforms.Compose([
     normalize
 ])
 
-# Without augmentation so we can compare with the baseline
+# No augmentation: used for the "clean" validation score
 plain_transform = transforms.Compose([
     transforms.Resize((224, 224)),
     transforms.ToTensor(),
@@ -99,7 +90,7 @@ trainval_plain = OxfordIIITPet(
     download=False
 )
 
-# Use the same 70/30 split as in the baseline
+# Same 70/30 split as the previous experiments
 indices = torch.randperm(
     len(trainval_aug),
     generator=torch.Generator().manual_seed(SEED)
@@ -115,7 +106,7 @@ train_loader = DataLoader(
     num_workers=0
 )
 
-# Use the same validation images with and without augmentation
+# Use the same validation images for both comparisons
 val_aug_loader = DataLoader(
     Subset(trainval_aug, val_indices),
     batch_size=BATCH_SIZE,
@@ -131,9 +122,7 @@ val_plain_loader = DataLoader(
 )
 
 
-# SAVE EXPERIMENT SETTINGS
-
-# Keep track of the settings used for each experiment
+# Save the experiment setting
 config = {
     "model": "resnet50",
     "weights": "ResNet50_Weights.DEFAULT",
@@ -155,8 +144,18 @@ config = {
 }
 
 
-# RESNET50 MODEL
+columns = [
+    "epoch",
+    "train_loss",
+    "train_accuracy",
+    "val_aug_loss",
+    "val_aug_accuracy",
+    "val_plain_loss",
+    "val_plain_accuracy",
+    "time_seconds"
+]
 
+# ResNet50 model
 if CHECKPOINT_PATH.exists():
 
     # Only load trusted checkpoints
@@ -166,9 +165,8 @@ if CHECKPOINT_PATH.exists():
         weights_only=False
     )
 
-    # Make sure we continue training with the same settings
-    if (
-        not CONFIG_PATH.exists()
+    # Make sure the experiment settings have not changed
+    if (not CONFIG_PATH.exists()
         or json.loads(
             CONFIG_PATH.read_text(encoding="utf-8")
         ) != config
@@ -177,12 +175,11 @@ if CHECKPOINT_PATH.exists():
             "Configuration differs from saved checkpoint."
         )
 
-    # No need to download pretrained weights when resuming
     model = resnet50(weights=None)
 
 else:
 
-    # Make sure previous results are not overwritten
+    # Refuse to overwrite old results
     if (
         HISTORY_PATH.exists()
         or BEST_PATH.exists()
@@ -214,52 +211,33 @@ optimizer = torch.optim.Adam(
 )
 
 
-# CHECKPOINT AND RESUME
-
-columns = [
-    "epoch",
-    "train_loss",
-    "train_accuracy",
-    "val_aug_loss",
-    "val_aug_accuracy",
-    "val_plain_loss",
-    "val_plain_accuracy",
-    "time_seconds"
-]
-
-# Resume training if it was interrupted so we don't have to start again
+# Checkpoint and resume
 if CHECKPOINT_PATH.exists():
 
     model.load_state_dict(
         checkpoint["model_state_dict"]
     )
-
     optimizer.load_state_dict(
         checkpoint["optimizer_state_dict"]
     )
-
     start_epoch = checkpoint["epoch"]
     best_loss = checkpoint["best_val_loss"]
     wait = checkpoint["wait"]
 
-    # Restore the random states from the last checkpoint
+    # Restore RNG states so the rsumed run behaves as uninterrupted
     random.setstate(
         checkpoint["python_rng_state"]
     )
-
     np.random.set_state(
         checkpoint["numpy_rng_state"]
     )
-
     torch.set_rng_state(
         checkpoint["torch_rng_state"]
     )
-
     if not HISTORY_PATH.exists():
         raise FileNotFoundError(
             "Checkpoint exists but CSV is missing."
         )
-
     with HISTORY_PATH.open(
         newline="", encoding="utf-8"
     ) as file:
@@ -302,9 +280,8 @@ else:
     wait = 0
 
 
-# VALIDATION FUNCTION
-
-# Use the same function for both types of validation
+# Validation function
+# Same function for validation with and without augmentation
 def evaluate(loader):
     model.eval()
 
@@ -337,18 +314,16 @@ def evaluate(loader):
     )
 
 
-# TRAINING LOOP
-
+# Training
 print(
     f"Starting C.I ResNet50 ColorJitter "
     f"on {DEVICE}"
 )
-
 print(
     f"Starting epoch: {start_epoch + 1}"
 )
 
-# Do not continue if early stopping has already been reached
+# Do not continue if early stopping has been triggered
 if wait >= PATIENCE:
     print(
         "Early stopping already reached. "
@@ -360,6 +335,7 @@ else:
         start_epoch, MAX_EPOCHS
     ):
 
+        # Training phase
         start = time.time()
         model.train()
 
@@ -373,21 +349,17 @@ else:
             labels = labels.to(DEVICE)
 
             optimizer.zero_grad()
-
             logits = model(images)
             loss = criterion(logits, labels)
-
             loss.backward()
             optimizer.step()
 
             total_loss += (
                 loss.item() * labels.size(0)
             )
-
             correct += (
                 logits.argmax(dim=1) == labels
             ).sum().item()
-
             total += labels.size(0)
 
         train_loss = total_loss / total
@@ -395,12 +367,10 @@ else:
             100 * correct / total
         )
 
-        # Validation with ColorJitter
+        # Validation phase
         val_aug_loss, val_aug_accuracy = (
             evaluate(val_aug_loader)
         )
-
-        # Validation without ColorJitter
         val_plain_loss, val_plain_accuracy = (
             evaluate(val_plain_loader)
         )
@@ -408,7 +378,6 @@ else:
         # Use augmented validation loss for early stopping
         improved = val_aug_loss < best_loss
 
-        # Save the best model and reset the patience counter
         if improved:
             best_loss = val_aug_loss
             wait = 0
@@ -455,15 +424,13 @@ else:
             )
         }
 
-        # Save to a temporary file first to protect the previous checkpoint
+        # Save to a temporary file before replacing the checkpoint
         temporary = (
             RESULT_DIR / "checkpoint_temp.pth"
         )
-
         torch.save(
             checkpoint_data, temporary
         )
-
         temporary.replace(
             CHECKPOINT_PATH
         )
@@ -512,7 +479,7 @@ else:
         if improved:
             print("Best model saved!")
 
-        # Stop if validation loss has not improved for 5 epochs
+        # Stop after PATIENCE epochs without improvement
         if wait >= PATIENCE:
             print(
                 "Early stopping triggered "

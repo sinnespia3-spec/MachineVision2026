@@ -4,11 +4,8 @@
 # 20 epochs - EARLY STOPPING
 # ============================================================
 
-# IMPORT LIBRARIES
-import csv
-import json
-import random
-import time
+# Import libraries
+import csv, json, random, time
 from pathlib import Path
 
 import numpy as np
@@ -20,38 +17,32 @@ from torchvision.datasets import OxfordIIITPet
 from torchvision.models import resnet50, ResNet50_Weights
 
 
-# SETTINGS
+# Settings
 SEED = 42
 NUM_CLASSES = 37
 BATCH_SIZE = 16
 LEARNING_RATE = 0.0001
-
-# Weight decay to reduce overfitting
 WEIGHT_DECAY = 0.0001
-
 MAX_EPOCHS = 20
 PATIENCE = 5
 DEVICE = torch.device("cpu")
 
-# Separate folder so previous results are not overwritten
+# New folder so previous results are not overwritten
 RESULT_DIR = Path("results/C1_Data_Augmentation/ResNet50/c1_resnet50_colorjitter_flip")
 RESULT_DIR.mkdir(parents=True, exist_ok=True)
-
 HISTORY_PATH = RESULT_DIR / "training_history.csv"
 BEST_PATH = RESULT_DIR / "best_model.pth"
 CHECKPOINT_PATH = RESULT_DIR / "last_checkpoint.pth"
 CONFIG_PATH = RESULT_DIR / "config.json"
 
 
-# REPRODUCIBILITY
+# Fix all random seeds for reproducibility
 random.seed(SEED)
 np.random.seed(SEED)
 torch.manual_seed(SEED)
 
 
-# DATA AUGMENTATION
-
-# Randomly change the lighting and colors
+# Data augmentation - randomly change the lighting and colors
 color_jitter = transforms.ColorJitter(
     brightness=0.2,
     contrast=0.2,
@@ -65,7 +56,6 @@ normalize = transforms.Normalize(
 )
 
 # A horizontal flip does not change the breed of the animal
-# Use both augmentations on training and validation images
 aug_transform = transforms.Compose([
     transforms.Resize((224, 224)),
     transforms.RandomHorizontalFlip(p=0.5),
@@ -74,7 +64,7 @@ aug_transform = transforms.Compose([
     normalize
 ])
 
-# Validation without augmentation for comparison
+# No augmentation: used for the "clean" validation score
 plain_transform = transforms.Compose([
     transforms.Resize((224, 224)),
     transforms.ToTensor(),
@@ -131,7 +121,7 @@ val_plain_loader = DataLoader(
 )
 
 
-# SAVE EXPERIMENT SETTINGS
+# Save the experiment setting
 config = {
     "model": "resnet50",
     "weights": "ResNet50_Weights.DEFAULT",
@@ -170,7 +160,7 @@ columns = [
 ]
 
 
-# RESNET50 MODEL
+# ResNet50 model
 resume = CHECKPOINT_PATH.exists()
 
 if resume:
@@ -197,12 +187,11 @@ if resume:
         weights_only=False
     )
 
-    # No need to download pretrained weights when resuming
     model = resnet50(weights=None)
 
 else:
 
-    # Protect previous results
+    # Refuse to overwrite old results
     if (
         HISTORY_PATH.exists()
         or BEST_PATH.exists()
@@ -226,7 +215,6 @@ model.fc = nn.Linear(
 model = model.to(DEVICE)
 
 criterion = nn.CrossEntropyLoss()
-
 optimizer = torch.optim.Adam(
     model.parameters(),
     lr=LEARNING_RATE,
@@ -234,32 +222,26 @@ optimizer = torch.optim.Adam(
 )
 
 
-# CHECKPOINT AND RESUME
-
-# Continue from the last checkpoint instead of starting again
+# Checkpoint and resum
 if resume:
 
     model.load_state_dict(
         checkpoint["model_state_dict"]
     )
-
     optimizer.load_state_dict(
         checkpoint["optimizer_state_dict"]
     )
-
     start_epoch = checkpoint["epoch"]
     best_loss = checkpoint["best_val_loss"]
     wait = checkpoint["wait"]
 
-    # Restore the random states from the previous training
+    # Restore RNG states so the rsumed run behaves as uninterrupted
     random.setstate(
         checkpoint["python_rng_state"]
     )
-
     np.random.set_state(
         checkpoint["numpy_rng_state"]
     )
-
     torch.set_rng_state(
         checkpoint["torch_rng_state"]
     )
@@ -311,8 +293,7 @@ else:
     wait = 0
 
 
-# VALIDATION FUNCTION
-
+# Validation function
 # Same function for validation with and without augmentation
 def evaluate(loader):
 
@@ -348,7 +329,7 @@ def evaluate(loader):
     )
 
 
-# PRINT SETTINGS
+# Print settings
 print("\n====== RESNET50 COLORJITTER + FLIP ======")
 print("Device:", DEVICE)
 print("Weights: ImageNet pretrained")
@@ -360,11 +341,9 @@ print("Results:", RESULT_DIR)
 print("========================================")
 
 
-# TRAINING LOOP
-
-# Do not restart training if early stopping has already been reached
+# Training loop
 if wait >= PATIENCE:
-
+    # Do not restart training if early stopping has been triggered
     print("Early stopping already completed.")
 
 else:
@@ -375,6 +354,7 @@ else:
 
             start_time = time.time()
 
+            # Training phase
             model.train()
 
             train_loss_sum = 0.0
@@ -387,27 +367,22 @@ else:
                 labels = labels.to(DEVICE)
 
                 optimizer.zero_grad()
-
                 outputs = model(images)
                 loss = criterion(outputs, labels)
-
                 loss.backward()
                 optimizer.step()
 
                 train_loss_sum += (
                     loss.item() * images.size(0)
                 )
-
                 train_correct += (
                     outputs.argmax(dim=1) == labels
                 ).sum().item()
-
                 train_total += labels.size(0)
 
             train_loss = (
                 train_loss_sum / train_total
             )
-
             train_accuracy = (
                 100 * train_correct / train_total
             )
@@ -458,16 +433,14 @@ else:
                 "torch_rng_state": torch.get_rng_state()
             }
 
-            # Save to a temporary file first to protect the previous checkpoint
+            # Save to a temporary file before replacing the checkpoint
             temporary = (
                 RESULT_DIR / "checkpoint_temp.pth"
             )
-
             torch.save(
                 checkpoint_data,
                 temporary
             )
-
             temporary.replace(CHECKPOINT_PATH)
 
             # Save both validation results for comparison later
@@ -513,7 +486,7 @@ else:
             if improved:
                 print("Best model saved!")
 
-            # Stop after 5 epochs without improvement
+            # Stop after PATIENCE epochs without improvement
             if wait >= PATIENCE:
                 print(
                     "Early stopping triggered "
