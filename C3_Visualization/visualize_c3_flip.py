@@ -21,6 +21,8 @@ torch.manual_seed(42)
 # Same HorizontalFlip settings as training
 flip = transforms.RandomHorizontalFlip(p=0.5)
 
+to_tensor = transforms.ToTensor()
+
 # Load original images without normalization
 dataset = OxfordIIITPet(
     root="./data",
@@ -38,22 +40,33 @@ indices = torch.randperm(
 image, label = dataset[indices[0]]
 image = image.resize((224, 224))
 
-# Create figure
-fig, axes = plt.subplots(1, 5, figsize=(15, 3.5))
+original_tensor = to_tensor(image)
 
+# Apply HorizontalFlip
+# Repeat until Flip is visible
+while True:
+
+    augmented = flip(image)
+
+    if not torch.equal(original_tensor, to_tensor(augmented)):
+        break
+
+# Create figure
+fig, axes = plt.subplots(1, 2, figsize=(6, 3.5))
+
+# Original image
 axes[0].imshow(image)
 axes[0].set_title("Original")
 axes[0].axis("off")
 
-for i in range(1, 5):
-    augmented = flip(image)
-
-    axes[i].imshow(augmented)
-    axes[i].set_title(f"Flip {i}")
-    axes[i].axis("off")
+# Augmented image
+axes[1].imshow(augmented)
+axes[1].set_title("Flip")
+axes[1].axis("off")
 
 plt.tight_layout()
 
+# Save figure
 output_path = RESULT_DIR / "flip_examples.png"
 plt.savefig(output_path, dpi=200, bbox_inches="tight")
 

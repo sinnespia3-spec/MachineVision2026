@@ -80,30 +80,47 @@ indices = torch.randperm(
 image, label = dataset[indices[0]]
 image = image.resize((224, 224))
 
-# Create figure
-fig, axes = plt.subplots(1, 5, figsize=(15, 3.5))
+original_tensor = to_tensor(image)
 
+# Combine all three augmentation methods
+# Repeat until all transformations are visible
+while True:
+
+    flipped = flip(image)
+
+    # Check that Flip was applied
+    if torch.equal(original_tensor, to_tensor(flipped)):
+        continue
+
+    jittered = color_jitter(flipped)
+
+    # Check that ColorJitter changed the image
+    if torch.equal(to_tensor(flipped), to_tensor(jittered)):
+        continue
+
+    jittered = to_tensor(jittered)
+    augmented = cutout(jittered)
+
+    # Check that Cutout was applied
+    if not torch.equal(jittered, augmented):
+        break
+
+# Create figure
+fig, axes = plt.subplots(1, 2, figsize=(6, 3.5))
+
+# Original image
 axes[0].imshow(image)
 axes[0].set_title("Original")
 axes[0].axis("off")
 
-for i in range(1, 5):
-
-    # Combine all three augmentation methods
-    augmented = flip(image)
-    augmented = color_jitter(augmented)
-    augmented = to_tensor(augmented)
-    augmented = cutout(augmented)
-
-    axes[i].imshow(augmented.permute(1, 2, 0))
-    axes[i].set_title(
-        f"ColorJitter + Flip + Cutout {i}",
-        fontsize=10
-    )
-    axes[i].axis("off")
+# Augmented image
+axes[1].imshow(augmented.permute(1, 2, 0))
+axes[1].set_title("ColorJitter + Flip + Cutout", fontsize=10)
+axes[1].axis("off")
 
 plt.tight_layout()
 
+# Save figure
 output_path = RESULT_DIR / "colorjitter_flip_cutout_examples.png"
 plt.savefig(output_path, dpi=200, bbox_inches="tight")
 

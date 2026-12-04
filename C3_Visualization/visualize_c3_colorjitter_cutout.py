@@ -77,26 +77,34 @@ indices = torch.randperm(
 image, label = dataset[indices[0]]
 image = image.resize((224, 224))
 
-# Create figure
-fig, axes = plt.subplots(1, 5, figsize=(15, 3.5))
+# Apply ColorJitter and Cutout
+# Repeat until Cutout is visible
+while True:
 
+    jittered = color_jitter(image)
+    jittered = to_tensor(jittered)
+
+    augmented = cutout(jittered)
+
+    if not torch.equal(jittered, augmented):
+        break
+
+# Create figure
+fig, axes = plt.subplots(1, 2, figsize=(6, 3.5))
+
+# Original image
 axes[0].imshow(image)
 axes[0].set_title("Original")
 axes[0].axis("off")
 
-for i in range(1, 5):
-
-    # Combine ColorJitter and Cutout
-    augmented = color_jitter(image)
-    augmented = to_tensor(augmented)
-    augmented = cutout(augmented)
-
-    axes[i].imshow(augmented.permute(1, 2, 0))
-    axes[i].set_title(f"ColorJitter + Cutout {i}")
-    axes[i].axis("off")
+# Augmented image
+axes[1].imshow(augmented.permute(1, 2, 0))
+axes[1].set_title("ColorJitter + Cutout")
+axes[1].axis("off")
 
 plt.tight_layout()
 
+# Save figure
 output_path = RESULT_DIR / "colorjitter_cutout_examples.png"
 plt.savefig(output_path, dpi=200, bbox_inches="tight")
 

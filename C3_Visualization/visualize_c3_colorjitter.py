@@ -1,4 +1,3 @@
-
 import random
 from pathlib import Path
 
@@ -7,8 +6,8 @@ import torch
 from torchvision import transforms
 from torchvision.datasets import OxfordIIITPet
 
-# Save results separately
-RESULT_DIR = Path("results/c1_resnet50_colorjitter")
+# Save visualization
+RESULT_DIR = Path("results/C3_Visualization")
 RESULT_DIR.mkdir(parents=True, exist_ok=True)
 
 random.seed(42)
@@ -39,23 +38,26 @@ indices = torch.randperm(
 image, label = dataset[indices[0]]
 image = image.resize((224, 224))
 
-# Create figure
-fig, axes = plt.subplots(1, 5, figsize=(15, 3.5))
+# Apply ColorJitter
+augmented = color_jitter(image)
 
+# Create figure
+fig, axes = plt.subplots(1, 2, figsize=(6, 3.5))
+
+# Original image
 axes[0].imshow(image)
 axes[0].set_title("Original")
 axes[0].axis("off")
 
-for i in range(1, 5):
-    augmented = color_jitter(image)
-
-    axes[i].imshow(augmented)
-    axes[i].set_title(f"ColorJitter {i}")
-    axes[i].axis("off")
+# Augmented image
+axes[1].imshow(augmented)
+axes[1].set_title("ColorJitter")
+axes[1].axis("off")
 
 plt.tight_layout()
 
-output_path = RESULT_DIR / "augmentation_examples.png"
+# Save figure
+output_path = RESULT_DIR / "colorjitter_examples.png"
 plt.savefig(output_path, dpi=200, bbox_inches="tight")
 
 print("Image saved to:", output_path)
