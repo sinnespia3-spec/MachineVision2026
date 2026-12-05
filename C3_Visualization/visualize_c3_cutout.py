@@ -69,22 +69,33 @@ indices = torch.randperm(
 image, label = dataset[indices[0]]
 image = image.resize((224, 224))
 
-# Create figure
-fig, axes = plt.subplots(1, 5, figsize=(15, 3.5))
+original_tensor = to_tensor(image)
 
+# Apply Cutout
+# Repeat until Cutout is visible
+while True:
+
+    augmented = cutout(original_tensor)
+
+    if not torch.equal(original_tensor, augmented):
+        break
+
+# Create figure
+fig, axes = plt.subplots(1, 2, figsize=(6, 3.5))
+
+# Original image
 axes[0].imshow(image)
 axes[0].set_title("Original")
 axes[0].axis("off")
 
-for i in range(1, 5):
-    augmented = cutout(to_tensor(image))
-
-    axes[i].imshow(augmented.permute(1, 2, 0))
-    axes[i].set_title(f"Cutout {i}")
-    axes[i].axis("off")
+# Augmented image
+axes[1].imshow(augmented.permute(1, 2, 0))
+axes[1].set_title("Cutout")
+axes[1].axis("off")
 
 plt.tight_layout()
 
+# Save figure
 output_path = RESULT_DIR / "cutout_examples.png"
 plt.savefig(output_path, dpi=200, bbox_inches="tight")
 

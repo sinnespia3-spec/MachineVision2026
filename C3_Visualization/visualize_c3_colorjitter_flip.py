@@ -29,11 +29,7 @@ color_jitter = transforms.ColorJitter(
 # Same HorizontalFlip settings as training
 flip = transforms.RandomHorizontalFlip(p=0.5)
 
-# Combine both augmentation methods
-augmentation = transforms.Compose([
-    flip,
-    color_jitter
-])
+to_tensor = transforms.ToTensor()
 
 # Load original images without normalization
 dataset = OxfordIIITPet(
@@ -52,22 +48,40 @@ indices = torch.randperm(
 image, label = dataset[indices[0]]
 image = image.resize((224, 224))
 
-# Create figure
-fig, axes = plt.subplots(1, 5, figsize=(15, 3.5))
+original_tensor = to_tensor(image)
 
+# Combine ColorJitter and Flip
+# Repeat until both transformations are applied
+while True:
+
+    flipped = flip(image)
+
+    # Check that Flip was applied
+    if torch.equal(original_tensor, to_tensor(flipped)):
+        continue
+
+    augmented = color_jitter(flipped)
+
+    # Check that ColorJitter changed the image
+    if not torch.equal(to_tensor(flipped), to_tensor(augmented)):
+        break
+
+# Create figure
+fig, axes = plt.subplots(1, 2, figsize=(6, 3.5))
+
+# Original image
 axes[0].imshow(image)
 axes[0].set_title("Original")
 axes[0].axis("off")
 
-for i in range(1, 5):
-    augmented = augmentation(image)
-
-    axes[i].imshow(augmented)
-    axes[i].set_title(f"ColorJitter + Flip {i}")
-    axes[i].axis("off")
+# Augmented image
+axes[1].imshow(augmented)
+axes[1].set_title("ColorJitter + Flip")
+axes[1].axis("off")
 
 plt.tight_layout()
 
+# Save figure
 output_path = RESULT_DIR / "colorjitter_flip_examples.png"
 plt.savefig(output_path, dpi=200, bbox_inches="tight")
 
