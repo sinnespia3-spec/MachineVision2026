@@ -214,14 +214,14 @@ print("Results folder:", RESULT_DIR)
 print("================================================")
 
 
-# TRAINING LOOP
+# Training loop
 try:
 
     for epoch in range(start_epoch, MAX_EPOCHS):
 
         start_time = time.time()
 
-        # Training loop
+        # Training phase
         model.train()
 
         train_loss_sum = 0.0
@@ -237,35 +237,31 @@ try:
             images = images.to(DEVICE)
             labels = labels.to(DEVICE)
 
-            optimizer.zero_grad()
-
-            outputs = model(images)
+            optimizer.zero_grad()                   # clear old gradients
+            outputs = model(images)                 # forward pass
             loss = criterion(outputs, labels)
+            loss.backward()                         # backpropagation
+            optimizer.step()                        # update weights
 
-            loss.backward()
-            optimizer.step()
-
+            # Multiply with batch size so the epoch loss is true per-sample average
             train_loss_sum += loss.item() * images.size(0)
-
             predictions = outputs.argmax(dim=1)
-
             train_correct += (
                 predictions == labels
             ).sum().item()
-
             train_total += labels.size(0)
 
         train_loss = train_loss_sum / train_total
         train_accuracy = 100 * train_correct / train_total
 
-        # Validation
+        # Validation phase
         model.eval()
 
         val_loss_sum = 0.0
         val_correct = 0
         val_total = 0
 
-        with torch.no_grad():
+        with torch.no_grad():       #no gradient needed, saves memory and time
 
             for images, labels in tqdm(
                 val_loader,
@@ -275,18 +271,14 @@ try:
 
                 images = images.to(DEVICE)
                 labels = labels.to(DEVICE)
-
                 outputs = model(images)
                 loss = criterion(outputs, labels)
 
                 val_loss_sum += loss.item() * images.size(0)
-
                 predictions = outputs.argmax(dim=1)
-
                 val_correct += (
                     predictions == labels
                 ).sum().item()
-
                 val_total += labels.size(0)
 
         val_loss = val_loss_sum / val_total
