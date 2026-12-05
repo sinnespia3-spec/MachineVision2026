@@ -4,7 +4,7 @@
 # 20 epochs - EARLY STOPPING
 # ============================================================
 
-# IMPORT LIBRARIES
+# Import libraries
 import csv
 import json
 import random
@@ -20,40 +20,33 @@ from torchvision.datasets import OxfordIIITPet
 from torchvision.models import swin_t, Swin_T_Weights
 
 
-# SETTINGS
+# Settings
 SEED = 42
 NUM_CLASSES = 37
 BATCH_SIZE = 16
 LEARNING_RATE = 0.0001
-
-# Weight decay to reduce overfitting
 WEIGHT_DECAY = 0.0001
-
 MAX_EPOCHS = 20
 PATIENCE = 5
 DEVICE = torch.device("cpu")
-
 FLIP_PROBABILITY = 0.5
 
-# Separate folder so previous results are not overwritten
+# New folder so previous results are not overwritten
 RESULT_DIR = Path("results/C1_Data_Augmentation/Swin/c1_swin_flip")
 RESULT_DIR.mkdir(parents=True, exist_ok=True)
-
 HISTORY_PATH = RESULT_DIR / "training_history.csv"
 BEST_PATH = RESULT_DIR / "best_model.pth"
 CHECKPOINT_PATH = RESULT_DIR / "last_checkpoint.pth"
 CONFIG_PATH = RESULT_DIR / "config.json"
 
 
-# REPRODUCIBILITY
+# Fix all random seeds for reproducibility
 random.seed(SEED)
 np.random.seed(SEED)
 torch.manual_seed(SEED)
 
 
-# DATA AUGMENTATION
-
-# Same HorizontalFlip settings as the ResNet50 experiment
+# Data augmentation: only random horizontal flip
 horizontal_flip = transforms.RandomHorizontalFlip(
     p=FLIP_PROBABILITY
 )
@@ -63,7 +56,6 @@ normalize = transforms.Normalize(
     std=[0.229, 0.224, 0.225]
 )
 
-# Random HorizontalFlip on both training and validation images
 aug_transform = transforms.Compose([
     transforms.Resize((224, 224)),
     horizontal_flip,
@@ -96,7 +88,7 @@ plain_dataset = OxfordIIITPet(
     download=False
 )
 
-# Same 70/30 split as the other experiments
+# Same 70/30 split as the previous experiments
 indices = torch.randperm(
     len(aug_dataset),
     generator=torch.Generator().manual_seed(SEED)
@@ -128,7 +120,7 @@ val_plain_loader = DataLoader(
 )
 
 
-# SAVE EXPERIMENT SETTINGS
+# Save experiment settings
 config = {
     "model": "swin_t",
     "weights": "Swin_T_Weights.DEFAULT",
@@ -163,12 +155,12 @@ columns = [
 ]
 
 
-# SWIN TINY MODEL
+# Swin Tiny Model
 resume = CHECKPOINT_PATH.exists()
 
 if resume:
 
-    # Make sure we continue with the same experiment settings
+    # Make sure the experiment settings have not changed
     if not CONFIG_PATH.exists():
         raise FileNotFoundError(
             "Configuration file is missing."
@@ -190,12 +182,11 @@ if resume:
         weights_only=False
     )
 
-    # No need to download the weights again if we have a checkpoint
     model = swin_t(weights=None)
 
 else:
 
-    # Make sure previous results are not overwritten
+    # Refuse to overwrite old results
     if (
         HISTORY_PATH.exists()
         or BEST_PATH.exists()
@@ -227,9 +218,7 @@ optimizer = torch.optim.Adam(
 )
 
 
-# CHECKPOINT AND RESUME
-
-# Continue from the last checkpoint instead of starting again
+# Checkpoint and resume
 if resume:
 
     model.load_state_dict(
@@ -244,7 +233,7 @@ if resume:
     best_loss = checkpoint["best_val_loss"]
     wait = checkpoint["wait"]
 
-    # Restore the random states from the previous training
+    # Restore RNG states so the rsumed run behaves as uninterrupted
     random.setstate(
         checkpoint["python_rng_state"]
     )
@@ -304,9 +293,8 @@ else:
     wait = 0
 
 
-# VALIDATION FUNCTION
-
-# Same function for validation with and without HorizontalFlip
+# Validation function
+# Same function for validation with and without augmentation
 def evaluate(loader):
 
     model.eval()
@@ -341,7 +329,7 @@ def evaluate(loader):
     )
 
 
-# PRINT SETTINGS
+# Print settings
 print("\n====== SWIN TINY HORIZONTALFLIP ONLY ======")
 print("Device:", DEVICE)
 print("Weights: ImageNet pretrained")
@@ -356,9 +344,8 @@ print("Results:", RESULT_DIR)
 print("===========================================")
 
 
-# TRAINING LOOP
-
-# Do not continue if early stopping has already been reached
+# Training loop 
+# Do not continue if early stopping has been triggered
 if wait >= PATIENCE:
     print("Early stopping already completed.")
 
@@ -368,6 +355,7 @@ else:
 
         for epoch in range(start_epoch, MAX_EPOCHS):
 
+            # Training phase
             start_time = time.time()
 
             model.train()
@@ -377,42 +365,35 @@ else:
             train_total = 0
 
             for images, labels in train_loader:
-
                 images = images.to(DEVICE)
                 labels = labels.to(DEVICE)
 
                 optimizer.zero_grad()
-
                 outputs = model(images)
                 loss = criterion(outputs, labels)
-
                 loss.backward()
                 optimizer.step()
 
                 train_loss_sum += (
                     loss.item() * labels.size(0)
                 )
-
                 train_correct += (
                     outputs.argmax(dim=1) == labels
                 ).sum().item()
-
                 train_total += labels.size(0)
 
             train_loss = (
                 train_loss_sum / train_total
             )
-
             train_accuracy = (
                 100 * train_correct / train_total
             )
 
-            # Validation with HorizontalFlip
+            # Validation phase
             val_aug_loss, val_aug_accuracy = evaluate(
                 val_aug_loader
             )
 
-            # Validation without HorizontalFlip
             val_plain_loss, val_plain_accuracy = evaluate(
                 val_plain_loader
             )
@@ -452,10 +433,17 @@ else:
                 "torch_rng_state": torch.get_rng_state()
             }
 
-            # Save to a temporary file first to protect the previous checkpoint
+            # Save to a temporary file before replacing the checkpoint
             temporary = (
                 RESULT_DIR / "checkpoint_temp.pth"
             )
+
+            torch.save(
+                checkpoint_data,
+                temporary
+            )
+
+            temporary.replace(CHECKPOINT_PATH)
 
             # Save both validation results for comparison later
             with HISTORY_PATH.open(
@@ -472,13 +460,6 @@ else:
                     val_plain_accuracy,
                     elapsed
                 ])
-
-            torch.save(
-                checkpoint_data,
-                temporary
-            )
-
-            temporary.replace(CHECKPOINT_PATH)
 
             # Print results
             print(f"\nEpoch {epoch + 1}/{MAX_EPOCHS}")
@@ -507,7 +488,7 @@ else:
             if improved:
                 print("Best model saved!")
 
-            # Stop after 5 epochs without improvement
+            # Stop after PATIENCE epochs without improvement
             if wait >= PATIENCE:
                 print(
                     "Early stopping triggered "
