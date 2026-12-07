@@ -3,24 +3,22 @@
 # GENERATE TEST RESULTS README
 # ============================================================
 
-# IMPORT LIBRARIES
+# Import libraries
 import csv
 from pathlib import Path
 
-# FILE PATHS
+# File path
 ROOT = Path(__file__).resolve().parents[1]
-
 RESULT_DIR = ROOT / "results" / "Testing"
 CSV_PATH = RESULT_DIR / "test_results.csv"
 README_PATH = RESULT_DIR / "README.md"
 
-# READ ORIGINAL TEST RESULTS
+# Read the test results
 with open(CSV_PATH, "r", encoding="utf-8", newline="") as file:
     results = list(csv.DictReader(file))
 
-# MODEL AND METHOD ORDER
+# Fixed order of rows and columns in the tables
 MODELS = ["ResNet50", "Swin", "ViT"]
-
 METHODS = [
     "Random",
     "Pretrained",
@@ -33,13 +31,13 @@ METHODS = [
     "ColorJitter + Flip + Cutout"
 ]
 
-# ORGANIZE RESULTS
+# Organize the results
 data = {
     (row["model"], row["method"]): row
     for row in results
 }
 
-# CHECK RESULTS
+# Sanity check: 3 models x 9 methods = 27 unique results
 if len(results) != 27 or len(data) != 27:
     raise ValueError("Expected 27 unique test results.")
 
@@ -48,17 +46,14 @@ for model in MODELS:
         if (model, method) not in data:
             raise ValueError(f"Missing result: {model}, {method}")
 
-# GENERATE MARKDOWN TABLE
+# Generate markdown table - best value per model is bold
 def create_table(metric, decimals, higher_is_better):
-
     best = {}
-
     for model in MODELS:
         values = [
             float(data[(model, method)][metric])
             for method in METHODS
         ]
-
         best[model] = (
             max(values) if higher_is_better else min(values)
         )
@@ -69,22 +64,16 @@ def create_table(metric, decimals, higher_is_better):
     ]
 
     for method in METHODS:
-
         label = method
-
         if method in ["Random", "Pretrained"]:
             label += " baseline"
 
         row = [label]
-
         for model in MODELS:
-
             value = float(data[(model, method)][metric])
             formatted = f"{value:.{decimals}f}"
-
             if value == best[model]:
                 formatted = f"**{formatted}**"
-
             row.append(formatted)
 
         lines.append("| " + " | ".join(row) + " |")
@@ -92,7 +81,7 @@ def create_table(metric, decimals, higher_is_better):
     return "\n".join(lines)
 
 
-# GENERATE README CONTENT
+# Main README text
 content = f"""# Test Results
 
 All {len(results)} models were evaluated on the Oxford-IIIT Pet test dataset containing 3,669 images.
@@ -122,7 +111,7 @@ The original CSV file retains full numerical precision.
 This README is automatically generated from the original CSV file.
 """
 
-# OVERALL RANKING
+# Overall ranking of all runs by test accuracy
 ranked_results = sorted(
     results,
     key=lambda row: float(row["test_accuracy"]),
@@ -154,10 +143,10 @@ for rank, row in enumerate(ranked_results, start=1):
 
 content += "\n\n" + "\n".join(ranking_lines) + "\n"
 
-# SAVE README
+# Save README
 README_PATH.write_text(content, encoding="utf-8")
 
-# PRINT STATUS
+# Print status
 print("=" * 60)
 print("README GENERATED")
 print("=" * 60)

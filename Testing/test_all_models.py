@@ -4,9 +4,8 @@
 # Baseline and Data Augmentation Experiments
 # ============================================================
 
-# IMPORT LIBRARIES
-import csv
-import time
+# Import libraries
+import csv, time
 from pathlib import Path
 
 import torch
@@ -19,7 +18,7 @@ from torchvision.datasets import OxfordIIITPet
 from torchvision.models import resnet50, swin_t, vit_b_16
 
 
-# SETTINGS
+# Settings
 NUM_CLASSES = 37
 BATCH_SIZE = 16
 DEVICE = torch.device("cpu")
@@ -27,16 +26,15 @@ DEVICE = torch.device("cpu")
 ROOT = Path(__file__).resolve().parents[1]
 RESULT_DIR = ROOT / "results" / "Testing"
 RESULT_DIR.mkdir(parents=True, exist_ok=True)
-
 CSV_PATH = RESULT_DIR / "test_results.csv"
 FIGURE_PATH = RESULT_DIR / "test_comparison.png"
 
+# Result folders to search: baselines, augmentation, Cutout
 EXPERIMENT_FOLDERS = [
     "B_Baseline",
     "C1_Data_Augmentation",
     "C2_Cutout"
 ]
-
 MODEL_NAMES = ["ResNet50", "Swin", "ViT"]
 
 METHODS = {
@@ -52,8 +50,8 @@ METHODS = {
 }
 
 
-# TEST DATASET
-# No random augmentation on test images
+
+# Test data: only resize and normalize, no random augmentation
 test_transform = transforms.Compose([
     transforms.Resize((224, 224)),
     transforms.ToTensor(),
@@ -79,8 +77,7 @@ test_loader = DataLoader(
 )
 
 
-# MODEL ARCHITECTURES
-# Create models without downloading new weights
+# Model architecture - create models without downloading new weights
 def create_model(model_name):
 
     if model_name == "ResNet50":
@@ -107,7 +104,7 @@ def create_model(model_name):
     return model.to(DEVICE)
 
 
-# EXPERIMENT NAME
+# Experiment name
 def get_method(experiment):
 
     # Match the longest method names first
@@ -122,17 +119,14 @@ def get_method(experiment):
     return experiment
 
 
-# FIND SAVED MODELS
+# Find saved models
 checkpoints = []
 
 for folder in EXPERIMENT_FOLDERS:
-
     for model_name in MODEL_NAMES:
-
         model_folder = ROOT / "results" / folder / model_name
 
         for path in sorted(model_folder.glob("*/best_model.pth")):
-
             checkpoints.append({
                 "task": folder,
                 "model": model_name,
@@ -142,21 +136,17 @@ for folder in EXPERIMENT_FOLDERS:
             })
 
 
-# Make sure all 27 models are available
+# Sanity check: 6 baselines + 9 (C1) + 12 (C2) = 27 models
 if len(checkpoints) != 27:
     raise RuntimeError(
         f"Expected 27 models, found {len(checkpoints)}"
     )
 
-
-# TEST FUNCTION
 criterion = nn.CrossEntropyLoss()
 
-
+# Test function
 def evaluate(model):
-
     model.eval()
-
     total_loss = 0.0
     correct = 0
     total = 0
@@ -165,17 +155,13 @@ def evaluate(model):
     with torch.inference_mode():
 
         for images, labels in test_loader:
-
             images = images.to(DEVICE)
             labels = labels.to(DEVICE)
-
             outputs = model(images)
             loss = criterion(outputs, labels)
 
             total_loss += loss.item() * labels.size(0)
-
             predictions = outputs.argmax(dim=1)
-
             correct += (predictions == labels).sum().item()
             total += labels.size(0)
 
@@ -185,12 +171,9 @@ def evaluate(model):
     return test_loss, test_accuracy
 
 
-# LOAD PREVIOUS TEST RESULTS
-# Avoid testing completed models again
+# Load pervious test results - avoid testing completed models again
 results = []
-
 if CSV_PATH.exists():
-
     with open(CSV_PATH, "r", newline="") as file:
         results = list(csv.DictReader(file))
 
@@ -200,7 +183,7 @@ completed = {
 }
 
 
-# SAVE RESULTS
+# Save results
 FIELDNAMES = [
     "task",
     "model",
@@ -215,11 +198,9 @@ FIELDNAMES = [
 
 def save_results():
 
-    # Save to a temporary file first
+    # Save to a temporary before replacing
     temp_path = CSV_PATH.with_suffix(".tmp")
-
     with open(temp_path, "w", newline="") as file:
-
         writer = csv.DictWriter(
             file,
             fieldnames=FIELDNAMES
@@ -231,7 +212,7 @@ def save_results():
     temp_path.replace(CSV_PATH)
 
 
-# PRINT SETTINGS
+# Print settings
 print("=" * 60)
 print("TEST ALL MODELS")
 print("=" * 60)
@@ -242,9 +223,8 @@ print("Already completed:", len(completed))
 print("=" * 60)
 
 
-# TEST ALL MODELS
+# Test all models that is not finished yet
 for index, item in enumerate(checkpoints, start=1):
-
     key = (
         item["task"],
         item["model"],
@@ -273,17 +253,14 @@ for index, item in enumerate(checkpoints, start=1):
 
     # Support different checkpoint formats
     if "model_state_dict" in checkpoint:
-
         state_dict = checkpoint["model_state_dict"]
         best_epoch = checkpoint.get("epoch", "")
 
     elif "state_dict" in checkpoint:
-
         state_dict = checkpoint["state_dict"]
         best_epoch = checkpoint.get("epoch", "")
 
     else:
-
         state_dict = checkpoint
         best_epoch = ""
 
@@ -294,7 +271,6 @@ for index, item in enumerate(checkpoints, start=1):
 
     # Evaluate on the independent test dataset
     test_loss, test_accuracy = evaluate(model)
-
     elapsed_time = time.time() - start_time
 
     # Save results after each completed model
@@ -320,20 +296,17 @@ for index, item in enumerate(checkpoints, start=1):
     del model
 
 
-# VISUALIZE TEST RESULTS
+# Visualize test results - grouped bars, one group per method, one bar per model
 method_names = list(METHODS.values())
 
 fig, ax = plt.subplots(figsize=(15, 7))
-
 x = list(range(len(method_names)))
 width = 0.25
 
 for i, model_name in enumerate(MODEL_NAMES):
-
     accuracies = []
 
     for method in method_names:
-
         matching = [
             row for row in results
             if row["model"] == model_name
@@ -349,11 +322,11 @@ for i, model_name in enumerate(MODEL_NAMES):
             float(matching[0]["test_accuracy"])
         )
 
+    # Shift each model's bars left/center/right of the group position
     positions = [
         value + (i - 1) * width
         for value in x
     ]
-
     ax.bar(
         positions,
         accuracies,
