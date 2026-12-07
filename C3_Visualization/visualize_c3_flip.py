@@ -42,8 +42,7 @@ image = image.resize((224, 224))
 
 original_tensor = to_tensor(image)
 
-# Apply HorizontalFlip
-# Repeat until Flip is visible
+# Apply HorizontalFlip - repeat until Flip is visible
 while True:
 
     augmented = flip(image)
@@ -51,22 +50,19 @@ while True:
     if not torch.equal(original_tensor, to_tensor(augmented)):
         break
 
-# Create figure
+# Plot original and augmented image side by side
 fig, axes = plt.subplots(1, 2, figsize=(6, 3.5))
 
-# Original image
 axes[0].imshow(image)
 axes[0].set_title("Original")
 axes[0].axis("off")
 
-# Augmented image
 axes[1].imshow(augmented)
 axes[1].set_title("Flip")
 axes[1].axis("off")
 
 plt.tight_layout()
 
-# Save figure
 output_path = RESULT_DIR / "flip_examples.png"
 plt.savefig(output_path, dpi=200, bbox_inches="tight")
 

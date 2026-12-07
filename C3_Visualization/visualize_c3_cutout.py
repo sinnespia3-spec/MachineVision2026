@@ -34,20 +34,17 @@ def cutout(image):
 
     _, height, width = image.shape
 
-    # Choose a random position
+    # Choose a random center for the square
     y = torch.randint(0, height, (1,)).item()
     x = torch.randint(0, width, (1,)).item()
-
     half = CUTOUT_SIZE // 2
 
-    # Keep Cutout inside the image
     y1 = max(0, y - half)
     y2 = min(height, y + half)
-
     x1 = max(0, x - half)
     x2 = min(width, x + half)
 
-    # Set the selected area to black
+    # Set all color channels to zero to create a black square
     image[:, y1:y2, x1:x2] = 0
 
     return image
@@ -71,8 +68,7 @@ image = image.resize((224, 224))
 
 original_tensor = to_tensor(image)
 
-# Apply Cutout
-# Repeat until Cutout is visible
+# Apply Cutout - repeat until Cutout is visible
 while True:
 
     augmented = cutout(original_tensor)
@@ -80,22 +76,19 @@ while True:
     if not torch.equal(original_tensor, augmented):
         break
 
-# Create figure
+# Plot original and augmented image side by side
 fig, axes = plt.subplots(1, 2, figsize=(6, 3.5))
 
-# Original image
 axes[0].imshow(image)
 axes[0].set_title("Original")
 axes[0].axis("off")
 
-# Augmented image
 axes[1].imshow(augmented.permute(1, 2, 0))
 axes[1].set_title("Cutout")
 axes[1].axis("off")
 
 plt.tight_layout()
 
-# Save figure
 output_path = RESULT_DIR / "cutout_examples.png"
 plt.savefig(output_path, dpi=200, bbox_inches="tight")
 

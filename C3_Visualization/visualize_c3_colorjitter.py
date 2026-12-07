@@ -1,3 +1,8 @@
+# ============================================================
+# C.III - COLORJITTER
+# Oxford-IIIT Pet Dataset
+# ============================================================
+
 import random
 from pathlib import Path
 
@@ -41,22 +46,19 @@ image = image.resize((224, 224))
 # Apply ColorJitter
 augmented = color_jitter(image)
 
-# Create figure
+# Plot original and augmented image side by side
 fig, axes = plt.subplots(1, 2, figsize=(6, 3.5))
 
-# Original image
 axes[0].imshow(image)
 axes[0].set_title("Original")
 axes[0].axis("off")
 
-# Augmented image
 axes[1].imshow(augmented)
 axes[1].set_title("ColorJitter")
 axes[1].axis("off")
 
 plt.tight_layout()
 
-# Save figure
 output_path = RESULT_DIR / "colorjitter_examples.png"
 plt.savefig(output_path, dpi=200, bbox_inches="tight")
 

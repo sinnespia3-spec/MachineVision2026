@@ -5,12 +5,8 @@
 # Ray Tune - Grid Search + ASHA
 # ============================================================
 
-import os
-import csv
-import json
-import random
-import time
-import tempfile
+# Import libraries
+import os, csv, json, random, time, tempfile
 from pathlib import Path
 
 import numpy as np
@@ -28,12 +24,8 @@ from ray.tune import Checkpoint
 from ray.tune.schedulers import ASHAScheduler
 
 
-# ============================================================
-# SETTINGS
-# ============================================================
-
+# Settings
 ROOT = Path(__file__).resolve().parents[2]
-
 DATA_DIR = ROOT / "data"
 RESULT_DIR = ROOT / "results" / "D_Hyperparameter_Tuning" / "Swin"
 
@@ -43,14 +35,8 @@ EXPERIMENT_NAME = "swin_grid15"
 SEED = 42
 NUM_CLASSES = 37
 
-LEARNING_RATES = [
-    0.00001,
-    0.00005,
-    0.0001,
-    0.0005,
-    0.001
-]
-
+# Search space: 5 learning rates x 3 batch sizes = 15 trials
+LEARNING_RATES = [0.00001, 0.00005, 0.0001, 0.0005, 0.001]
 BATCH_SIZES = [8, 16, 32]
 
 WEIGHT_DECAY = 0.0001
@@ -69,45 +55,39 @@ BEST_MODEL_PATH = RESULT_DIR / "best_model.pth"
 BEST_CONFIG_PATH = RESULT_DIR / "best_config.json"
 
 
-# ============================================================
-# CUTOUT
-# ============================================================
 
+# Cutout
 class Cutout:
 
     def __init__(self, size=32, probability=0.5):
         self.size = size
         self.probability = probability
 
-    def __call__(self, image):
-
+    def __call__(self, image):# image: tensor of shape (C, H, W)
+        # With probability 1 - p, leave the image unchanged
         if torch.rand(1).item() >= self.probability:
             return image
 
         image = image.clone()
-
         _, height, width = image.shape
 
+        # Choose a random center for the square
         y = torch.randint(0, height, (1,)).item()
         x = torch.randint(0, width, (1,)).item()
-
         half = self.size // 2
 
         y1 = max(0, y - half)
         y2 = min(height, y + half)
-
         x1 = max(0, x - half)
         x2 = min(width, x + half)
 
+        # Set all color channels to zero to create a black square
         image[:, y1:y2, x1:x2] = 0
 
         return image
 
 
-# ============================================================
-# DATA AUGMENTATION AND DATASET
-# ============================================================
-
+# Data augmentation
 def load_data(batch_size):
 
     normalize = transforms.Normalize(
@@ -145,6 +125,7 @@ def load_data(batch_size):
         download=False
     )
 
+    # Same 70/30 split as in all other experiments
     indices = torch.randperm(
         len(aug_dataset),
         generator=torch.Generator().manual_seed(SEED)
@@ -177,10 +158,7 @@ def load_data(batch_size):
     return train_loader, val_aug_loader, val_plain_loader
 
 
-# ============================================================
-# VALIDATION FUNCTION
-# ============================================================
-
+# Validation function
 def evaluate(model, loader, criterion):
 
     model.eval()
@@ -209,10 +187,7 @@ def evaluate(model, loader, criterion):
     return total_loss / total, 100 * correct / total
 
 
-# ============================================================
-# SAVE RESULTS
-# ============================================================
-
+# Save results
 def save_results(row, model):
 
     rows = []
@@ -222,8 +197,7 @@ def save_results(row, model):
         with open(HISTORY_PATH, "r", newline="") as file:
             rows = list(csv.DictReader(file))
 
-    # Remove duplicate epochs if training is resumed
-
+    # Avoid duplicate epochs when resuming
     rows = [
         old_row for old_row in rows
         if not (
@@ -234,8 +208,8 @@ def save_results(row, model):
 
     rows.append(row)
 
+    # Save to a temporary file before replacing
     temporary_path = HISTORY_PATH.with_suffix(".tmp")
-
     with open(temporary_path, "w", newline="") as file:
 
         writer = csv.DictWriter(
@@ -248,8 +222,8 @@ def save_results(row, model):
 
     os.replace(temporary_path, HISTORY_PATH)
 
+    # Save the best model across all trials
     best_loss = float("inf")
-
     if BEST_MODEL_PATH.exists():
 
         previous_best = torch.load(
@@ -261,9 +235,7 @@ def save_results(row, model):
         best_loss = previous_best["val_plain_loss"]
 
     if row["val_plain_loss"] < best_loss:
-
         temporary_model = BEST_MODEL_PATH.with_suffix(".tmp")
-
         torch.save(
             {
                 "model_state_dict": model.state_dict(),
@@ -280,16 +252,13 @@ def save_results(row, model):
         print("New best model saved.")
 
 
-# ============================================================
-# TRAINING FUNCTION
-# ============================================================
-
+# Training function
 def train_swin(config):
 
+    # Same seed for every trial, so differences come from the hyperparameters
     random.seed(SEED)
     np.random.seed(SEED)
     torch.manual_seed(SEED)
-
     torch.set_num_threads(CPU_COUNT)
 
     learning_rate = config["learning_rate"]
@@ -301,13 +270,12 @@ def train_swin(config):
         batch_size
     )
 
+    # Swin Tiny Model
     model = swin_t(weights=Swin_T_Weights.DEFAULT)
-
     model.head = nn.Linear(
         model.head.in_features,
         NUM_CLASSES
     )
-
     model = model.to(DEVICE)
 
     criterion = nn.CrossEntropyLoss()
@@ -320,14 +288,12 @@ def train_swin(config):
 
     start_epoch = 0
 
-    # ========================================================
-    # CHECKPOINT AND RESUME
-    # ========================================================
-
+    # Checkpoint and resume
     checkpoint = tune.get_checkpoint()
 
     if checkpoint is not None:
 
+        # weights_only=False because the checkpoint stores RNG states
         with checkpoint.as_directory() as checkpoint_dir:
 
             saved = torch.load(
@@ -345,10 +311,7 @@ def train_swin(config):
         np.random.set_state(saved["numpy_rng"])
         torch.set_rng_state(saved["torch_rng"])
 
-    # ========================================================
-    # PRINT SETTINGS
-    # ========================================================
-
+    # Print settings
     print("=" * 60)
     print("SWIN TINY - HYPERPARAMETER TUNING")
     print(f"Trial ID: {trial_id}")
@@ -359,14 +322,12 @@ def train_swin(config):
     print(f"Starting Epoch: {start_epoch + 1}")
     print("=" * 60)
 
-    # ========================================================
-    # TRAINING LOOP
-    # ========================================================
-
+    # Training loop
     for epoch in range(start_epoch, MAX_EPOCHS):
 
         start_time = time.time()
 
+        # Training phase
         model.train()
 
         total_loss = 0.0
@@ -379,15 +340,12 @@ def train_swin(config):
             labels = labels.to(DEVICE)
 
             optimizer.zero_grad()
-
             outputs = model(images)
             loss = criterion(outputs, labels)
-
             loss.backward()
             optimizer.step()
 
             total_loss += loss.item() * labels.size(0)
-
             predictions = outputs.argmax(dim=1)
 
             correct += (predictions == labels).sum().item()
@@ -396,6 +354,7 @@ def train_swin(config):
         train_loss = total_loss / total
         train_accuracy = 100 * correct / total
 
+        # Validation phase
         val_aug_loss, val_aug_accuracy = evaluate(
             model,
             val_aug_loader,
@@ -410,6 +369,7 @@ def train_swin(config):
 
         elapsed = time.time() - start_time
 
+        # Save epochs results
         row = {
             "trial_id": trial_id,
             "learning_rate": learning_rate,
@@ -427,6 +387,7 @@ def train_swin(config):
 
         save_results(row, model)
 
+        # Print results
         print("-" * 60)
         print(f"Epoch {epoch + 1}/{MAX_EPOCHS}")
         print(f"Train Loss:     {train_loss:.4f}")
@@ -438,8 +399,7 @@ def train_swin(config):
         print(f"Time:           {elapsed:.1f}s")
         print("Results saved.")
 
-        # Save checkpoint for Ray Tune
-
+        # Save checkpoint and report to Ray Tune
         with tempfile.TemporaryDirectory() as checkpoint_dir:
 
             torch.save(
@@ -462,20 +422,17 @@ def train_swin(config):
             )
 
 
-# ============================================================
-# MAIN
-# ============================================================
-
+# Main function
 def main():
 
     RESULT_DIR.mkdir(parents=True, exist_ok=True)
 
     experiment_path = RAY_STORAGE / EXPERIMENT_NAME
-
     can_restore = tune.Tuner.can_restore(
         str(experiment_path)
     )
 
+    # Save experiment settings
     settings = {
         "model": "Swin Tiny",
         "weights": "Swin_T_Weights.DEFAULT",
@@ -510,24 +467,21 @@ def main():
 
     config_path = RESULT_DIR / "config.json"
 
+    # Refuse to continue if the settings changed since the first run
     if config_path.exists():
-
         with open(config_path, "r") as file:
             previous_settings = json.load(file)
-
         if previous_settings != settings:
             raise RuntimeError(
                 "Experiment settings have changed."
             )
-
+    # Refuse to start fresh if old results exist that Ray cannot restore
     if not can_restore:
-
         if (
             HISTORY_PATH.exists()
             or BEST_MODEL_PATH.exists()
             or experiment_path.exists()
         ):
-
             raise RuntimeError(
                 "Existing results found without a restorable "
                 "Ray Tune experiment. Results will not be overwritten."
@@ -536,15 +490,13 @@ def main():
     with open(config_path, "w") as file:
         json.dump(settings, file, indent=4)
 
-    # ========================================================
-    # SEARCH SPACE
-    # ========================================================
-
+   # Grid search
     search_space = {
         "learning_rate": tune.grid_search(LEARNING_RATES),
         "batch_size": tune.grid_search(BATCH_SIZES)
     }
 
+    # ASHA: after 2 and 4 epochs, only the better half of the trials continues
     scheduler = ASHAScheduler(
         time_attr="training_iteration",
         max_t=MAX_EPOCHS,
@@ -566,7 +518,8 @@ def main():
     )
 
     try:
-
+        
+        # Resume or start experiment
         if can_restore:
 
             tuner = tune.Tuner.restore(
@@ -604,10 +557,7 @@ def main():
 
         results = tuner.fit()
 
-        # ====================================================
-        # SAVE FINAL TUNING RESULTS
-        # ====================================================
-
+        # Summary: the best epoch of every trial, sorted by plain validation loss
         summary = []
 
         for result in results:

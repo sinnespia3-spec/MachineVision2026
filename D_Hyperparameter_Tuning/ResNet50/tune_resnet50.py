@@ -5,14 +5,8 @@
 # Ray Tune - Grid Search + ASHA
 # ============================================================
 
-# IMPORT LIBRARIES
-
-import os
-import csv
-import json
-import random
-import time
-import tempfile
+# Import libraries
+import os, csv, json, random, time, tempfile
 from pathlib import Path
 
 import numpy as np
@@ -30,10 +24,7 @@ from ray.tune import Checkpoint
 from ray.tune.schedulers import ASHAScheduler
 
 
-# ============================================================
-# SETTINGS
-# ============================================================
-
+# Settings
 ROOT = Path(__file__).resolve().parents[2]
 DATA_DIR = ROOT / "data"
 
@@ -48,6 +39,7 @@ EXPERIMENT_NAME = "resnet50_grid15"
 SEED = 42
 NUM_CLASSES = 37
 
+# Search space: 5 learning rates x 3 batch sizes = 15 trials
 LEARNING_RATES = [0.00001, 0.00005, 0.0001, 0.0005, 0.001]
 BATCH_SIZES = [8, 16, 32]
 
@@ -63,10 +55,8 @@ BEST_MODEL_PATH = RESULT_DIR / "best_model.pth"
 BEST_CONFIG_PATH = RESULT_DIR / "best_config.json"
 
 
-# ============================================================
-# DATA AUGMENTATION
-# ============================================================
 
+# Data augmentation
 def load_data(batch_size):
 
     normalize = transforms.Normalize(
@@ -109,6 +99,7 @@ def load_data(batch_size):
         download=False
     )
 
+    # Same 70/30 split as in all other experiments
     indices = torch.randperm(
         len(aug_dataset),
         generator=torch.Generator().manual_seed(SEED)
@@ -138,10 +129,7 @@ def load_data(batch_size):
     return train_loader, val_aug_loader, val_plain_loader
 
 
-# ============================================================
-# VALIDATION FUNCTION
-# ============================================================
-
+# Validation function
 def evaluate(model, loader, criterion):
 
     model.eval()
@@ -166,10 +154,7 @@ def evaluate(model, loader, criterion):
     return total_loss / total, 100 * correct / total
 
 
-# ============================================================
-# SAVE RESULTS
-# ============================================================
-
+# Save results
 def save_results(row, model):
 
     rows = []
@@ -179,7 +164,6 @@ def save_results(row, model):
             rows = list(csv.DictReader(file))
 
     # Avoid duplicate epochs when resuming
-
     rows = [
         old for old in rows
         if not (
@@ -190,6 +174,7 @@ def save_results(row, model):
 
     rows.append(row)
 
+    # Save to a temporary file before replacing
     temp_path = HISTORY_PATH.with_suffix(".tmp")
 
     with open(temp_path, "w", newline="") as file:
@@ -200,7 +185,6 @@ def save_results(row, model):
     os.replace(temp_path, HISTORY_PATH)
 
     # Save the best model across all trials
-
     best_loss = float("inf")
 
     if BEST_MODEL_PATH.exists():
@@ -229,14 +213,10 @@ def save_results(row, model):
         print("New best model saved.")
 
 
-# ============================================================
-# TRAINING FUNCTION
-# ============================================================
-
+# Training function
 def train_resnet50(config):
 
-    # REPRODUCIBILITY
-
+    # Same seed for every trial, so differences come from the hyperparameters
     random.seed(SEED)
     np.random.seed(SEED)
     torch.manual_seed(SEED)
@@ -251,8 +231,7 @@ def train_resnet50(config):
         load_data(batch_size)
     )
 
-    # MODEL
-
+    # ResNet50 Model
     model = resnet50(weights=ResNet50_Weights.DEFAULT)
     model.fc = nn.Linear(model.fc.in_features, NUM_CLASSES)
     model = model.to(DEVICE)
@@ -265,13 +244,13 @@ def train_resnet50(config):
         weight_decay=WEIGHT_DECAY
     )
 
-    # CHECKPOINT AND RESUME
-
+    # Checkpoint and resume
     start_epoch = 0
     checkpoint = tune.get_checkpoint()
 
     if checkpoint:
 
+        # weights_only=False because the checkpoint stores RNG states
         with checkpoint.as_directory() as checkpoint_dir:
 
             state = torch.load(
@@ -291,8 +270,7 @@ def train_resnet50(config):
 
         del state
 
-    # PRINT SETTINGS
-
+    # Print settings
     print("=" * 60)
     print("RESNET50 - HYPERPARAMETER TUNING")
     print("Trial ID:", trial_id)
@@ -303,12 +281,12 @@ def train_resnet50(config):
     print("Starting Epoch:", start_epoch + 1)
     print("=" * 60)
 
-    # TRAINING LOOP
-
+    # Training loop
     for epoch in range(start_epoch, MAX_EPOCHS):
 
         start_time = time.time()
 
+        # Training phase
         model.train()
 
         train_loss = 0.0
@@ -338,8 +316,7 @@ def train_resnet50(config):
         train_loss /= train_total
         train_accuracy = 100 * train_correct / train_total
 
-        # VALIDATION
-
+        # Validation phase
         val_aug_loss, val_aug_accuracy = evaluate(
             model, val_aug_loader, criterion
         )
@@ -350,8 +327,7 @@ def train_resnet50(config):
 
         epoch_time = time.time() - start_time
 
-        # SAVE EPOCH RESULTS
-
+        # Save epochs results
         row = {
             "trial_id": trial_id,
             "learning_rate": learning_rate,
@@ -369,8 +345,7 @@ def train_resnet50(config):
 
         save_results(row, model)
 
-        # PRINT RESULTS
-
+        # Print results
         print("-" * 60)
         print(f"Epoch {epoch + 1}/{MAX_EPOCHS}")
         print(f"Train Loss:     {train_loss:.4f}")
@@ -382,8 +357,7 @@ def train_resnet50(config):
         print(f"Time:           {epoch_time:.1f}s")
         print("Results saved.")
 
-        # SAVE CHECKPOINT AND REPORT TO RAY TUNE
-
+        # Save checkpoint and report to Ray Tune
         checkpoint_data = {
             "epoch": epoch + 1,
             "model_state_dict": model.state_dict(),
@@ -406,10 +380,7 @@ def train_resnet50(config):
             )
 
 
-# ============================================================
-# MAIN FUNCTION
-# ============================================================
-
+# Main function
 def main():
 
     RESULT_DIR.mkdir(parents=True, exist_ok=True)
@@ -417,8 +388,7 @@ def main():
     experiment_path = RAY_STORAGE / EXPERIMENT_NAME
     can_restore = tune.Tuner.can_restore(str(experiment_path))
 
-    # SAVE EXPERIMENT SETTINGS
-
+    # Save experiment settings
     settings = {
         "model": "ResNet50",
         "weights": "DEFAULT",
@@ -456,11 +426,13 @@ def main():
 
     config_path = RESULT_DIR / "config.json"
 
+    # Refuse to continue if the settings changed since the first run
     if config_path.exists():
         with open(config_path) as file:
             if json.load(file) != settings:
                 raise RuntimeError("Experiment settings have changed.")
 
+    # Refuse to start fresh if old results exist that Ray cannot restore
     if not can_restore and (
         HISTORY_PATH.exists()
         or BEST_MODEL_PATH.exists()
@@ -471,13 +443,13 @@ def main():
     with open(config_path, "w") as file:
         json.dump(settings, file, indent=4)
 
-    # SEARCH SPACE
-
+    # Grid search
     search_space = {
         "learning_rate": tune.grid_search(LEARNING_RATES),
         "batch_size": tune.grid_search(BATCH_SIZES)
     }
 
+    # ASHA: after 2 and 4 epochs, only the better half of the trials continues
     scheduler = ASHAScheduler(
         time_attr="training_iteration",
         max_t=MAX_EPOCHS,
@@ -494,8 +466,7 @@ def main():
 
     try:
 
-        # RESUME OR START EXPERIMENT
-
+        # Resume or start experiment
         if can_restore:
 
             tuner = tune.Tuner.restore(
@@ -529,8 +500,7 @@ def main():
 
         results = tuner.fit()
 
-        # SAVE FINAL TUNING SUMMARY
-
+        # Summary: the best epoch of every trial, sorted by plain validation loss
         summary = []
 
         for result in results:
