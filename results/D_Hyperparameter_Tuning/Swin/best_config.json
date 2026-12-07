@@ -1,0 +1,14 @@
+{
+    "trial_id": "bbfb6_00004",
+    "learning_rate": 5e-05,
+    "batch_size": 16,
+    "weight_decay": 0.0001,
+    "epoch": 5,
+    "train_loss": 0.08749644126835632,
+    "train_accuracy": 98.3695652173913,
+    "val_aug_loss": 0.1836475609680233,
+    "val_aug_accuracy": 94.20289855072464,
+    "val_plain_loss": 0.1882503954626188,
+    "val_plain_accuracy": 94.29347826086956,
+    "time_seconds": 554.94881772995
+}
