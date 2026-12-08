@@ -234,3 +234,9 @@ github_upload/
 
 /local_archive/
 /train_resnet_stable.py
+/Report_visualization/plot_overall_performance.py
+/results/Report_Visualization/Overall_Performance/
+/results/Testing/Classification_Analysis/*_confusion_matrix.pdf
+/results/Testing/Classification_Analysis/*_confusion_matrix.png
+/results/Testing/Classification_Analysis/*_incorrect_predictions.pdf
+/results/Testing/Classification_Analysis/*_incorrect_predictions.png
