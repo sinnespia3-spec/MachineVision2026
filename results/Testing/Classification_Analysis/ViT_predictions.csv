@@ -1,0 +1,3670 @@
+image_index,true_class,predicted_class,confidence,correct
+0,Abyssinian,Abyssinian,0.9082703590393066,1
+1,Abyssinian,Abyssinian,0.958587646484375,1
+2,Abyssinian,Abyssinian,0.9266794323921204,1
+3,Abyssinian,Abyssinian,0.8882436752319336,1
+4,Abyssinian,Abyssinian,0.6746580600738525,1
+5,Abyssinian,Miniature Pinscher,0.21300722658634186,0
+6,Abyssinian,Abyssinian,0.4289410412311554,1
+7,Abyssinian,Abyssinian,0.7824824452400208,1
+8,Abyssinian,Abyssinian,0.6801813840866089,1
+9,Abyssinian,Abyssinian,0.9718981981277466,1
+10,Abyssinian,Bengal,0.7384096384048462,0
+11,Abyssinian,Abyssinian,0.8697534799575806,1
+12,Abyssinian,Abyssinian,0.9345567226409912,1
+13,Abyssinian,Abyssinian,0.9801962971687317,1
+14,Abyssinian,Maine Coon,0.24660292267799377,0
+15,Abyssinian,Abyssinian,0.8828842043876648,1
+16,Abyssinian,Abyssinian,0.7803285717964172,1
+17,Abyssinian,Abyssinian,0.47686660289764404,1
+18,Abyssinian,Abyssinian,0.908683180809021,1
+19,Abyssinian,Abyssinian,0.8551735877990723,1
+20,Abyssinian,Abyssinian,0.6258801817893982,1
+21,Abyssinian,Abyssinian,0.9648693799972534,1
+22,Abyssinian,Abyssinian,0.9686836004257202,1
+23,Abyssinian,Abyssinian,0.9730749726295471,1
+24,Abyssinian,Abyssinian,0.9424676895141602,1
+25,Abyssinian,Abyssinian,0.9843448996543884,1
+26,Abyssinian,Abyssinian,0.9482384920120239,1
+27,Abyssinian,Abyssinian,0.7552580237388611,1
+28,Abyssinian,Abyssinian,0.9623415470123291,1
+29,Abyssinian,Abyssinian,0.9833902716636658,1
+30,Abyssinian,Abyssinian,0.9811075925827026,1
+31,Abyssinian,Abyssinian,0.9445897936820984,1
+32,Abyssinian,Abyssinian,0.8957169055938721,1
+33,Abyssinian,Abyssinian,0.956166684627533,1
+34,Abyssinian,Abyssinian,0.5175709128379822,1
+35,Abyssinian,Abyssinian,0.6632398962974548,1
+36,Abyssinian,Abyssinian,0.8598299026489258,1
+37,Abyssinian,Abyssinian,0.925322949886322,1
+38,Abyssinian,Abyssinian,0.9653443694114685,1
+39,Abyssinian,Abyssinian,0.6652035117149353,1
+40,Abyssinian,Abyssinian,0.9848938584327698,1
+41,Abyssinian,Abyssinian,0.9862902760505676,1
+42,Abyssinian,Abyssinian,0.9024204611778259,1
+43,Abyssinian,Abyssinian,0.4781561493873596,1
+44,Abyssinian,Abyssinian,0.9449512362480164,1
+45,Abyssinian,Abyssinian,0.9291889071464539,1
+46,Abyssinian,Abyssinian,0.9357551336288452,1
+47,Abyssinian,Abyssinian,0.6236096024513245,1
+48,Abyssinian,Abyssinian,0.9618908762931824,1
+49,Abyssinian,Abyssinian,0.864580512046814,1
+50,Abyssinian,Abyssinian,0.8641769289970398,1
+51,Abyssinian,Abyssinian,0.9446433782577515,1
+52,Abyssinian,Abyssinian,0.9830980896949768,1
+53,Abyssinian,Abyssinian,0.9435204267501831,1
+54,Abyssinian,Abyssinian,0.9674329161643982,1
+55,Abyssinian,Abyssinian,0.8928210139274597,1
+56,Abyssinian,Abyssinian,0.9305617213249207,1
+57,Abyssinian,Maine Coon,0.4986969828605652,0
+58,Abyssinian,Abyssinian,0.5495173931121826,1
+59,Abyssinian,Abyssinian,0.9545459747314453,1
+60,Abyssinian,Abyssinian,0.9582620859146118,1
+61,Abyssinian,Abyssinian,0.9521459937095642,1
+62,Abyssinian,Abyssinian,0.9683723449707031,1
+63,Abyssinian,Abyssinian,0.9697867631912231,1
+64,Abyssinian,Abyssinian,0.9218910932540894,1
+65,Abyssinian,Abyssinian,0.9686444401741028,1
+66,Abyssinian,Abyssinian,0.9503105878829956,1
+67,Abyssinian,Abyssinian,0.9563515782356262,1
+68,Abyssinian,Abyssinian,0.9787600636482239,1
+69,Abyssinian,Abyssinian,0.9480510354042053,1
+70,Abyssinian,Abyssinian,0.9642159342765808,1
+71,Abyssinian,Abyssinian,0.9588546752929688,1
+72,Abyssinian,Abyssinian,0.49546757340431213,1
+73,Abyssinian,Abyssinian,0.7762404680252075,1
+74,Abyssinian,Abyssinian,0.9701588749885559,1
+75,Abyssinian,Abyssinian,0.9707222580909729,1
+76,Abyssinian,Abyssinian,0.8797038793563843,1
+77,Abyssinian,Abyssinian,0.9812244176864624,1
+78,Abyssinian,Abyssinian,0.8501489162445068,1
+79,Abyssinian,Abyssinian,0.9425498843193054,1
+80,Abyssinian,Abyssinian,0.9562126398086548,1
+81,Abyssinian,Abyssinian,0.9764367341995239,1
+82,Abyssinian,Abyssinian,0.9644919633865356,1
+83,Abyssinian,Abyssinian,0.9086902141571045,1
+84,Abyssinian,Abyssinian,0.9619754552841187,1
+85,Abyssinian,Abyssinian,0.7194626331329346,1
+86,Abyssinian,Abyssinian,0.8485265374183655,1
+87,Abyssinian,Abyssinian,0.8527636528015137,1
+88,Abyssinian,Abyssinian,0.9821918606758118,1
+89,Abyssinian,Abyssinian,0.9682102203369141,1
+90,Abyssinian,Abyssinian,0.93739914894104,1
+91,Abyssinian,Abyssinian,0.5016213059425354,1
+92,Abyssinian,Maine Coon,0.6768405437469482,0
+93,Abyssinian,Abyssinian,0.8936864733695984,1
+94,Abyssinian,Abyssinian,0.8721023797988892,1
+95,Abyssinian,Abyssinian,0.9692213535308838,1
+96,Abyssinian,Abyssinian,0.9564924240112305,1
+97,Abyssinian,Abyssinian,0.9689205288887024,1
+98,American Bulldog,American Bulldog,0.96126788854599,1
+99,American Bulldog,American Bulldog,0.97694993019104,1
+100,American Bulldog,American Bulldog,0.970352053642273,1
+101,American Bulldog,American Bulldog,0.9477923512458801,1
+102,American Bulldog,American Bulldog,0.9489566683769226,1
+103,American Bulldog,American Bulldog,0.9047085642814636,1
+104,American Bulldog,American Bulldog,0.9581262469291687,1
+105,American Bulldog,American Bulldog,0.9683594107627869,1
+106,American Bulldog,American Bulldog,0.896054744720459,1
+107,American Bulldog,American Bulldog,0.9819367527961731,1
+108,American Bulldog,American Bulldog,0.9305788278579712,1
+109,American Bulldog,American Bulldog,0.9662233591079712,1
+110,American Bulldog,American Bulldog,0.9780886769294739,1
+111,American Bulldog,American Bulldog,0.9466001987457275,1
+112,American Bulldog,American Bulldog,0.9772970676422119,1
+113,American Bulldog,American Bulldog,0.9692267179489136,1
+114,American Bulldog,American Bulldog,0.9295392036437988,1
+115,American Bulldog,American Bulldog,0.9662286639213562,1
+116,American Bulldog,American Bulldog,0.958534836769104,1
+117,American Bulldog,American Bulldog,0.9802207946777344,1
+118,American Bulldog,American Bulldog,0.8039931654930115,1
+119,American Bulldog,American Bulldog,0.39893487095832825,1
+120,American Bulldog,American Bulldog,0.8549550771713257,1
+121,American Bulldog,American Bulldog,0.9571675658226013,1
+122,American Bulldog,American Bulldog,0.8410313129425049,1
+123,American Bulldog,American Bulldog,0.8930777907371521,1
+124,American Bulldog,American Bulldog,0.982813835144043,1
+125,American Bulldog,American Bulldog,0.8057200908660889,1
+126,American Bulldog,American Bulldog,0.9761418700218201,1
+127,American Bulldog,American Bulldog,0.9599887132644653,1
+128,American Bulldog,American Bulldog,0.6878401041030884,1
+129,American Bulldog,American Bulldog,0.7291172742843628,1
+130,American Bulldog,American Bulldog,0.9781481027603149,1
+131,American Bulldog,American Bulldog,0.9706712365150452,1
+132,American Bulldog,American Bulldog,0.9656453132629395,1
+133,American Bulldog,American Bulldog,0.3579801023006439,1
+134,American Bulldog,American Bulldog,0.9516322612762451,1
+135,American Bulldog,American Bulldog,0.9751443266868591,1
+136,American Bulldog,American Bulldog,0.9490335583686829,1
+137,American Bulldog,American Bulldog,0.8935046792030334,1
+138,American Bulldog,American Bulldog,0.9716259241104126,1
+139,American Bulldog,American Bulldog,0.8434688448905945,1
+140,American Bulldog,American Bulldog,0.9608449935913086,1
+141,American Bulldog,American Bulldog,0.9493540525436401,1
+142,American Bulldog,American Bulldog,0.9861862659454346,1
+143,American Bulldog,American Bulldog,0.8815808892250061,1
+144,American Bulldog,American Bulldog,0.696007251739502,1
+145,American Bulldog,American Bulldog,0.9057478308677673,1
+146,American Bulldog,American Pit Bull Terrier,0.32046204805374146,0
+147,American Bulldog,American Bulldog,0.9580442905426025,1
+148,American Bulldog,Boxer,0.9624201655387878,0
+149,American Bulldog,American Bulldog,0.9248787760734558,1
+150,American Bulldog,American Bulldog,0.9737169146537781,1
+151,American Bulldog,American Bulldog,0.9025413393974304,1
+152,American Bulldog,American Bulldog,0.9846770167350769,1
+153,American Bulldog,American Bulldog,0.8764846324920654,1
+154,American Bulldog,American Bulldog,0.8435669541358948,1
+155,American Bulldog,American Bulldog,0.9427964687347412,1
+156,American Bulldog,American Bulldog,0.8936125040054321,1
+157,American Bulldog,American Pit Bull Terrier,0.45800596475601196,0
+158,American Bulldog,American Bulldog,0.7514955997467041,1
+159,American Bulldog,American Bulldog,0.9574531316757202,1
+160,American Bulldog,Boxer,0.6992572546005249,0
+161,American Bulldog,American Bulldog,0.9866401553153992,1
+162,American Bulldog,American Bulldog,0.5244008302688599,1
+163,American Bulldog,American Bulldog,0.4846727252006531,1
+164,American Bulldog,Staffordshire Bull Terrier,0.4873354732990265,0
+165,American Bulldog,American Bulldog,0.9482139348983765,1
+166,American Bulldog,American Bulldog,0.8257818818092346,1
+167,American Bulldog,American Bulldog,0.9657211303710938,1
+168,American Bulldog,American Bulldog,0.9860010743141174,1
+169,American Bulldog,American Bulldog,0.9622886776924133,1
+170,American Bulldog,American Bulldog,0.9769408106803894,1
+171,American Bulldog,American Pit Bull Terrier,0.7368408441543579,0
+172,American Bulldog,American Bulldog,0.7983356714248657,1
+173,American Bulldog,American Bulldog,0.9735270142555237,1
+174,American Bulldog,American Bulldog,0.8422629237174988,1
+175,American Bulldog,American Bulldog,0.9155318140983582,1
+176,American Bulldog,American Bulldog,0.9804002046585083,1
+177,American Bulldog,American Bulldog,0.9624331593513489,1
+178,American Bulldog,American Bulldog,0.9456319212913513,1
+179,American Bulldog,American Bulldog,0.8415225148200989,1
+180,American Bulldog,American Bulldog,0.8626774549484253,1
+181,American Bulldog,American Bulldog,0.9736558794975281,1
+182,American Bulldog,American Bulldog,0.931833028793335,1
+183,American Bulldog,American Bulldog,0.9408643245697021,1
+184,American Bulldog,American Bulldog,0.9513665437698364,1
+185,American Bulldog,American Bulldog,0.9458076357841492,1
+186,American Bulldog,American Bulldog,0.9668575525283813,1
+187,American Bulldog,American Bulldog,0.800826370716095,1
+188,American Bulldog,Shiba Inu,0.2556154429912567,0
+189,American Bulldog,American Bulldog,0.9793451428413391,1
+190,American Bulldog,American Bulldog,0.9752199649810791,1
+191,American Bulldog,American Bulldog,0.9721558094024658,1
+192,American Bulldog,American Bulldog,0.6940303444862366,1
+193,American Bulldog,American Bulldog,0.6903648376464844,1
+194,American Bulldog,English Setter,0.6499390006065369,0
+195,American Bulldog,Staffordshire Bull Terrier,0.7108377814292908,0
+196,American Bulldog,American Bulldog,0.9810397624969482,1
+197,American Bulldog,American Bulldog,0.976693868637085,1
+198,American Pit Bull Terrier,American Pit Bull Terrier,0.5671341419219971,1
+199,American Pit Bull Terrier,American Pit Bull Terrier,0.9504231810569763,1
+200,American Pit Bull Terrier,American Pit Bull Terrier,0.9887983202934265,1
+201,American Pit Bull Terrier,American Pit Bull Terrier,0.971330463886261,1
+202,American Pit Bull Terrier,American Pit Bull Terrier,0.9618921875953674,1
+203,American Pit Bull Terrier,American Pit Bull Terrier,0.8226420879364014,1
+204,American Pit Bull Terrier,Staffordshire Bull Terrier,0.5915355682373047,0
+205,American Pit Bull Terrier,American Pit Bull Terrier,0.9714213609695435,1
+206,American Pit Bull Terrier,American Pit Bull Terrier,0.8834068775177002,1
+207,American Pit Bull Terrier,American Pit Bull Terrier,0.5157488584518433,1
+208,American Pit Bull Terrier,Staffordshire Bull Terrier,0.6177867650985718,0
+209,American Pit Bull Terrier,American Pit Bull Terrier,0.9558137655258179,1
+210,American Pit Bull Terrier,American Pit Bull Terrier,0.9886434674263,1
+211,American Pit Bull Terrier,American Pit Bull Terrier,0.9304635524749756,1
+212,American Pit Bull Terrier,American Pit Bull Terrier,0.9771679639816284,1
+213,American Pit Bull Terrier,American Pit Bull Terrier,0.9557911157608032,1
+214,American Pit Bull Terrier,American Pit Bull Terrier,0.6234011054039001,1
+215,American Pit Bull Terrier,American Pit Bull Terrier,0.43481573462486267,1
+216,American Pit Bull Terrier,American Pit Bull Terrier,0.4772711396217346,1
+217,American Pit Bull Terrier,American Pit Bull Terrier,0.7553181648254395,1
+218,American Pit Bull Terrier,American Pit Bull Terrier,0.6114624738693237,1
+219,American Pit Bull Terrier,American Pit Bull Terrier,0.6103461384773254,1
+220,American Pit Bull Terrier,American Bulldog,0.4506227672100067,0
+221,American Pit Bull Terrier,American Bulldog,0.9507906436920166,0
+222,American Pit Bull Terrier,American Bulldog,0.9722859263420105,0
+223,American Pit Bull Terrier,American Pit Bull Terrier,0.9037500619888306,1
+224,American Pit Bull Terrier,Staffordshire Bull Terrier,0.9496789574623108,0
+225,American Pit Bull Terrier,Staffordshire Bull Terrier,0.8977209329605103,0
+226,American Pit Bull Terrier,American Pit Bull Terrier,0.8355687260627747,1
+227,American Pit Bull Terrier,Staffordshire Bull Terrier,0.875040590763092,0
+228,American Pit Bull Terrier,American Pit Bull Terrier,0.7698310613632202,1
+229,American Pit Bull Terrier,American Pit Bull Terrier,0.7927960157394409,1
+230,American Pit Bull Terrier,American Pit Bull Terrier,0.7100451588630676,1
+231,American Pit Bull Terrier,American Pit Bull Terrier,0.7551338076591492,1
+232,American Pit Bull Terrier,American Bulldog,0.9296354055404663,0
+233,American Pit Bull Terrier,American Pit Bull Terrier,0.7665348649024963,1
+234,American Pit Bull Terrier,American Bulldog,0.9687637686729431,0
+235,American Pit Bull Terrier,American Pit Bull Terrier,0.7766874432563782,1
+236,American Pit Bull Terrier,Staffordshire Bull Terrier,0.7733463644981384,0
+237,American Pit Bull Terrier,Staffordshire Bull Terrier,0.6263900399208069,0
+238,American Pit Bull Terrier,American Bulldog,0.5446998476982117,0
+239,American Pit Bull Terrier,Staffordshire Bull Terrier,0.611085057258606,0
+240,American Pit Bull Terrier,Staffordshire Bull Terrier,0.6720374226570129,0
+241,American Pit Bull Terrier,American Pit Bull Terrier,0.862214207649231,1
+242,American Pit Bull Terrier,Staffordshire Bull Terrier,0.4130551815032959,0
+243,American Pit Bull Terrier,Staffordshire Bull Terrier,0.44941461086273193,0
+244,American Pit Bull Terrier,American Pit Bull Terrier,0.3712289333343506,1
+245,American Pit Bull Terrier,Boxer,0.8603348731994629,0
+246,American Pit Bull Terrier,American Pit Bull Terrier,0.8011861443519592,1
+247,American Pit Bull Terrier,American Pit Bull Terrier,0.9046266078948975,1
+248,American Pit Bull Terrier,Staffordshire Bull Terrier,0.7537446618080139,0
+249,American Pit Bull Terrier,Boxer,0.5605186820030212,0
+250,American Pit Bull Terrier,American Pit Bull Terrier,0.5197141766548157,1
+251,American Pit Bull Terrier,Beagle,0.5900564193725586,0
+252,American Pit Bull Terrier,American Pit Bull Terrier,0.9271796941757202,1
+253,American Pit Bull Terrier,American Pit Bull Terrier,0.9023103713989258,1
+254,American Pit Bull Terrier,American Pit Bull Terrier,0.8984705209732056,1
+255,American Pit Bull Terrier,American Pit Bull Terrier,0.29965537786483765,1
+256,American Pit Bull Terrier,Boxer,0.5155385732650757,0
+257,American Pit Bull Terrier,American Pit Bull Terrier,0.6128937602043152,1
+258,American Pit Bull Terrier,American Bulldog,0.5899879932403564,0
+259,American Pit Bull Terrier,Staffordshire Bull Terrier,0.3472476899623871,0
+260,American Pit Bull Terrier,American Pit Bull Terrier,0.619001030921936,1
+261,American Pit Bull Terrier,American Pit Bull Terrier,0.7867186069488525,1
+262,American Pit Bull Terrier,American Pit Bull Terrier,0.6550179719924927,1
+263,American Pit Bull Terrier,American Pit Bull Terrier,0.9420772194862366,1
+264,American Pit Bull Terrier,American Pit Bull Terrier,0.838604748249054,1
+265,American Pit Bull Terrier,American Pit Bull Terrier,0.8429281115531921,1
+266,American Pit Bull Terrier,Staffordshire Bull Terrier,0.4392108619213104,0
+267,American Pit Bull Terrier,American Pit Bull Terrier,0.9542561173439026,1
+268,American Pit Bull Terrier,American Pit Bull Terrier,0.6153727173805237,1
+269,American Pit Bull Terrier,American Pit Bull Terrier,0.9233447909355164,1
+270,American Pit Bull Terrier,American Pit Bull Terrier,0.7273916006088257,1
+271,American Pit Bull Terrier,American Pit Bull Terrier,0.8538191914558411,1
+272,American Pit Bull Terrier,American Pit Bull Terrier,0.7586618661880493,1
+273,American Pit Bull Terrier,American Pit Bull Terrier,0.5924606919288635,1
+274,American Pit Bull Terrier,American Pit Bull Terrier,0.9430341124534607,1
+275,American Pit Bull Terrier,American Pit Bull Terrier,0.9305412769317627,1
+276,American Pit Bull Terrier,American Pit Bull Terrier,0.8514325618743896,1
+277,American Pit Bull Terrier,American Pit Bull Terrier,0.8893122673034668,1
+278,American Pit Bull Terrier,American Bulldog,0.9387298226356506,0
+279,American Pit Bull Terrier,American Pit Bull Terrier,0.513286292552948,1
+280,American Pit Bull Terrier,American Pit Bull Terrier,0.704166829586029,1
+281,American Pit Bull Terrier,American Pit Bull Terrier,0.697697639465332,1
+282,American Pit Bull Terrier,American Pit Bull Terrier,0.9692925810813904,1
+283,American Pit Bull Terrier,American Pit Bull Terrier,0.4933989942073822,1
+284,American Pit Bull Terrier,German Shorthaired,0.38376301527023315,0
+285,American Pit Bull Terrier,German Shorthaired,0.48605531454086304,0
+286,American Pit Bull Terrier,American Pit Bull Terrier,0.7519409656524658,1
+287,American Pit Bull Terrier,Staffordshire Bull Terrier,0.541228711605072,0
+288,American Pit Bull Terrier,American Pit Bull Terrier,0.6227686405181885,1
+289,American Pit Bull Terrier,Staffordshire Bull Terrier,0.46641790866851807,0
+290,American Pit Bull Terrier,German Shorthaired,0.5745689868927002,0
+291,American Pit Bull Terrier,American Bulldog,0.6957190036773682,0
+292,American Pit Bull Terrier,American Pit Bull Terrier,0.6578174233436584,1
+293,American Pit Bull Terrier,Staffordshire Bull Terrier,0.4932030141353607,0
+294,American Pit Bull Terrier,American Pit Bull Terrier,0.9591121673583984,1
+295,American Pit Bull Terrier,Staffordshire Bull Terrier,0.5114943981170654,0
+296,American Pit Bull Terrier,American Pit Bull Terrier,0.7564071416854858,1
+297,American Pit Bull Terrier,American Bulldog,0.8639661073684692,0
+298,Basset Hound,Basset Hound,0.662199079990387,1
+299,Basset Hound,Beagle,0.3033204674720764,0
+300,Basset Hound,Basset Hound,0.9210721850395203,1
+301,Basset Hound,Basset Hound,0.46543586254119873,1
+302,Basset Hound,Basset Hound,0.9724715948104858,1
+303,Basset Hound,Basset Hound,0.7803632020950317,1
+304,Basset Hound,Beagle,0.24174334108829498,0
+305,Basset Hound,Basset Hound,0.9373974800109863,1
+306,Basset Hound,Basset Hound,0.9699859023094177,1
+307,Basset Hound,Basset Hound,0.9631564021110535,1
+308,Basset Hound,Basset Hound,0.985233724117279,1
+309,Basset Hound,Beagle,0.9775524139404297,0
+310,Basset Hound,Basset Hound,0.9760681390762329,1
+311,Basset Hound,Basset Hound,0.7901945114135742,1
+312,Basset Hound,Basset Hound,0.966579258441925,1
+313,Basset Hound,Basset Hound,0.9678055047988892,1
+314,Basset Hound,Basset Hound,0.9844815731048584,1
+315,Basset Hound,Basset Hound,0.8562769889831543,1
+316,Basset Hound,Basset Hound,0.9432893395423889,1
+317,Basset Hound,Basset Hound,0.7972961664199829,1
+318,Basset Hound,Basset Hound,0.972481369972229,1
+319,Basset Hound,Basset Hound,0.9178250432014465,1
+320,Basset Hound,Basset Hound,0.9713743329048157,1
+321,Basset Hound,Basset Hound,0.966993510723114,1
+322,Basset Hound,Basset Hound,0.9839810729026794,1
+323,Basset Hound,Basset Hound,0.921958863735199,1
+324,Basset Hound,Basset Hound,0.9808263778686523,1
+325,Basset Hound,Basset Hound,0.9825177788734436,1
+326,Basset Hound,Basset Hound,0.946994423866272,1
+327,Basset Hound,Basset Hound,0.9792200326919556,1
+328,Basset Hound,Basset Hound,0.9792619943618774,1
+329,Basset Hound,Basset Hound,0.9595186114311218,1
+330,Basset Hound,Basset Hound,0.9582750201225281,1
+331,Basset Hound,Basset Hound,0.9674281477928162,1
+332,Basset Hound,Basset Hound,0.9575522541999817,1
+333,Basset Hound,Basset Hound,0.9679085612297058,1
+334,Basset Hound,Basset Hound,0.9711169004440308,1
+335,Basset Hound,Basset Hound,0.9788606762886047,1
+336,Basset Hound,Basset Hound,0.9280185103416443,1
+337,Basset Hound,Basset Hound,0.9816676378250122,1
+338,Basset Hound,Basset Hound,0.9805582165718079,1
+339,Basset Hound,Basset Hound,0.9825390577316284,1
+340,Basset Hound,Basset Hound,0.9769864678382874,1
+341,Basset Hound,Basset Hound,0.9558200240135193,1
+342,Basset Hound,Beagle,0.6641707420349121,0
+343,Basset Hound,Basset Hound,0.9709458351135254,1
+344,Basset Hound,Basset Hound,0.9683961868286133,1
+345,Basset Hound,Basset Hound,0.9427613019943237,1
+346,Basset Hound,Basset Hound,0.9838908314704895,1
+347,Basset Hound,Basset Hound,0.9375409483909607,1
+348,Basset Hound,Basset Hound,0.9745610356330872,1
+349,Basset Hound,Basset Hound,0.984178364276886,1
+350,Basset Hound,Basset Hound,0.979607105255127,1
+351,Basset Hound,Basset Hound,0.6717196702957153,1
+352,Basset Hound,Basset Hound,0.9246051907539368,1
+353,Basset Hound,Basset Hound,0.9702774882316589,1
+354,Basset Hound,Basset Hound,0.9757035970687866,1
+355,Basset Hound,Basset Hound,0.9744833707809448,1
+356,Basset Hound,Basset Hound,0.9862037897109985,1
+357,Basset Hound,Basset Hound,0.9612768888473511,1
+358,Basset Hound,Beagle,0.7804437875747681,0
+359,Basset Hound,Basset Hound,0.9653213620185852,1
+360,Basset Hound,Basset Hound,0.7182020545005798,1
+361,Basset Hound,Basset Hound,0.9775861501693726,1
+362,Basset Hound,Beagle,0.799613356590271,0
+363,Basset Hound,Basset Hound,0.9814813137054443,1
+364,Basset Hound,Basset Hound,0.9736728072166443,1
+365,Basset Hound,Basset Hound,0.9753124713897705,1
+366,Basset Hound,Beagle,0.8281899094581604,0
+367,Basset Hound,Basset Hound,0.9789918065071106,1
+368,Basset Hound,Beagle,0.6965674161911011,0
+369,Basset Hound,Basset Hound,0.972054660320282,1
+370,Basset Hound,Basset Hound,0.8843293786048889,1
+371,Basset Hound,Basset Hound,0.4706359803676605,1
+372,Basset Hound,Basset Hound,0.939597487449646,1
+373,Basset Hound,Basset Hound,0.9810476899147034,1
+374,Basset Hound,Basset Hound,0.9456133842468262,1
+375,Basset Hound,Basset Hound,0.7651641368865967,1
+376,Basset Hound,Basset Hound,0.9047937393188477,1
+377,Basset Hound,Basset Hound,0.9811677932739258,1
+378,Basset Hound,Basset Hound,0.9853395223617554,1
+379,Basset Hound,Basset Hound,0.9768446087837219,1
+380,Basset Hound,Basset Hound,0.9726898074150085,1
+381,Basset Hound,Basset Hound,0.982820987701416,1
+382,Basset Hound,Basset Hound,0.975033700466156,1
+383,Basset Hound,Basset Hound,0.9778348803520203,1
+384,Basset Hound,Basset Hound,0.9735227227210999,1
+385,Basset Hound,Basset Hound,0.7959473729133606,1
+386,Basset Hound,Basset Hound,0.9187514781951904,1
+387,Basset Hound,Basset Hound,0.9175102114677429,1
+388,Basset Hound,Basset Hound,0.9421895146369934,1
+389,Basset Hound,Basset Hound,0.9577335119247437,1
+390,Basset Hound,Basset Hound,0.9818373322486877,1
+391,Basset Hound,Basset Hound,0.9616621732711792,1
+392,Basset Hound,Basset Hound,0.985138475894928,1
+393,Basset Hound,Basset Hound,0.9802452921867371,1
+394,Basset Hound,Basset Hound,0.9773715734481812,1
+395,Basset Hound,Basset Hound,0.9785254597663879,1
+396,Basset Hound,Basset Hound,0.9765337109565735,1
+397,Basset Hound,Basset Hound,0.9848270416259766,1
+398,Beagle,Beagle,0.7035565376281738,1
+399,Beagle,Beagle,0.981386125087738,1
+400,Beagle,Beagle,0.9831937551498413,1
+401,Beagle,German Shorthaired,0.40909504890441895,0
+402,Beagle,Beagle,0.9764854907989502,1
+403,Beagle,Beagle,0.976259708404541,1
+404,Beagle,Beagle,0.973605215549469,1
+405,Beagle,Beagle,0.9827011227607727,1
+406,Beagle,Beagle,0.9736266136169434,1
+407,Beagle,Beagle,0.8957136273384094,1
+408,Beagle,Beagle,0.9721366763114929,1
+409,Beagle,Beagle,0.9350811243057251,1
+410,Beagle,Beagle,0.9752910733222961,1
+411,Beagle,Beagle,0.9083420634269714,1
+412,Beagle,Beagle,0.9803426861763,1
+413,Beagle,Beagle,0.9827338457107544,1
+414,Beagle,Beagle,0.9666673541069031,1
+415,Beagle,Beagle,0.9778263568878174,1
+416,Beagle,Beagle,0.9758747816085815,1
+417,Beagle,Beagle,0.9679232835769653,1
+418,Beagle,Beagle,0.9381899833679199,1
+419,Beagle,Beagle,0.6567825078964233,1
+420,Beagle,Beagle,0.9600718021392822,1
+421,Beagle,Beagle,0.7580839991569519,1
+422,Beagle,Beagle,0.9657468199729919,1
+423,Beagle,Beagle,0.9793892502784729,1
+424,Beagle,Beagle,0.9616492986679077,1
+425,Beagle,Beagle,0.9722775816917419,1
+426,Beagle,Beagle,0.9268047213554382,1
+427,Beagle,Beagle,0.9800886511802673,1
+428,Beagle,Beagle,0.9668688178062439,1
+429,Beagle,Beagle,0.9704729318618774,1
+430,Beagle,Beagle,0.9787759184837341,1
+431,Beagle,Beagle,0.9815079569816589,1
+432,Beagle,Beagle,0.9780218601226807,1
+433,Beagle,Beagle,0.9816770553588867,1
+434,Beagle,Beagle,0.9577581286430359,1
+435,Beagle,Beagle,0.9692418575286865,1
+436,Beagle,Beagle,0.9739964604377747,1
+437,Beagle,Beagle,0.7726545333862305,1
+438,Beagle,Beagle,0.9656368494033813,1
+439,Beagle,Beagle,0.9796636700630188,1
+440,Beagle,Beagle,0.8854407668113708,1
+441,Beagle,Beagle,0.8321362137794495,1
+442,Beagle,Beagle,0.9627811312675476,1
+443,Beagle,Beagle,0.8586705923080444,1
+444,Beagle,Beagle,0.9825352430343628,1
+445,Beagle,Beagle,0.8322023749351501,1
+446,Beagle,Beagle,0.9434918761253357,1
+447,Beagle,Beagle,0.9680294394493103,1
+448,Beagle,Beagle,0.9770647287368774,1
+449,Beagle,Beagle,0.9689024090766907,1
+450,Beagle,Beagle,0.9447451829910278,1
+451,Beagle,Beagle,0.9702156782150269,1
+452,Beagle,Beagle,0.9763306975364685,1
+453,Beagle,Beagle,0.965765118598938,1
+454,Beagle,Beagle,0.9670794010162354,1
+455,Beagle,Beagle,0.9672645926475525,1
+456,Beagle,Beagle,0.9764799475669861,1
+457,Beagle,Beagle,0.9586073160171509,1
+458,Beagle,Beagle,0.9768769145011902,1
+459,Beagle,Basset Hound,0.6123589873313904,0
+460,Beagle,Beagle,0.9698646664619446,1
+461,Beagle,Beagle,0.9796488881111145,1
+462,Beagle,Beagle,0.950929582118988,1
+463,Beagle,Beagle,0.6586510539054871,1
+464,Beagle,Beagle,0.972942054271698,1
+465,Beagle,Beagle,0.4483477473258972,1
+466,Beagle,Beagle,0.9663719534873962,1
+467,Beagle,Beagle,0.9807613492012024,1
+468,Beagle,Beagle,0.9731060266494751,1
+469,Beagle,Beagle,0.9728338122367859,1
+470,Beagle,Beagle,0.9809134602546692,1
+471,Beagle,Beagle,0.983349084854126,1
+472,Beagle,Beagle,0.978215754032135,1
+473,Beagle,Beagle,0.9836574196815491,1
+474,Beagle,Beagle,0.975023090839386,1
+475,Beagle,Beagle,0.9593404531478882,1
+476,Beagle,Beagle,0.973301112651825,1
+477,Beagle,Beagle,0.9697727560997009,1
+478,Beagle,Beagle,0.9648862481117249,1
+479,Beagle,Beagle,0.913318932056427,1
+480,Beagle,Beagle,0.9633867144584656,1
+481,Beagle,Beagle,0.9800722599029541,1
+482,Beagle,Beagle,0.9747193455696106,1
+483,Beagle,Beagle,0.9729927182197571,1
+484,Beagle,Beagle,0.8087648153305054,1
+485,Beagle,Beagle,0.972074031829834,1
+486,Beagle,Beagle,0.9708722233772278,1
+487,Beagle,Beagle,0.9845766425132751,1
+488,Beagle,Beagle,0.9375166893005371,1
+489,Beagle,Beagle,0.7894263863563538,1
+490,Beagle,Beagle,0.972987174987793,1
+491,Beagle,Beagle,0.8638745546340942,1
+492,Beagle,Beagle,0.7644318342208862,1
+493,Beagle,Beagle,0.9620373845100403,1
+494,Beagle,Beagle,0.9790595769882202,1
+495,Beagle,Beagle,0.9784209132194519,1
+496,Beagle,Beagle,0.9745116233825684,1
+497,Beagle,Beagle,0.9844004511833191,1
+498,Bengal,Bengal,0.9732157588005066,1
+499,Bengal,Bengal,0.9118932485580444,1
+500,Bengal,Bengal,0.9373511672019958,1
+501,Bengal,Bengal,0.9583285450935364,1
+502,Bengal,Bengal,0.9019066095352173,1
+503,Bengal,Bengal,0.9814175963401794,1
+504,Bengal,Bengal,0.8874678611755371,1
+505,Bengal,Bengal,0.9196025729179382,1
+506,Bengal,Bengal,0.9239354729652405,1
+507,Bengal,Bengal,0.8595497608184814,1
+508,Bengal,Bengal,0.8734650611877441,1
+509,Bengal,Bengal,0.9478392601013184,1
+510,Bengal,Bengal,0.8294028639793396,1
+511,Bengal,Bengal,0.9168046712875366,1
+512,Bengal,Bengal,0.9604501128196716,1
+513,Bengal,Bengal,0.9780464768409729,1
+514,Bengal,Bengal,0.5945616364479065,1
+515,Bengal,Bengal,0.8697114586830139,1
+516,Bengal,Bengal,0.4645942449569702,1
+517,Bengal,Bengal,0.4781629741191864,1
+518,Bengal,Bengal,0.9411805868148804,1
+519,Bengal,Bengal,0.9769926071166992,1
+520,Bengal,Egyptian Mau,0.7517779469490051,0
+521,Bengal,Bengal,0.6217220425605774,1
+522,Bengal,Bengal,0.9706186056137085,1
+523,Bengal,Bengal,0.9562216997146606,1
+524,Bengal,Bengal,0.9747239947319031,1
+525,Bengal,Bengal,0.42145922780036926,1
+526,Bengal,Bengal,0.9459260106086731,1
+527,Bengal,Bengal,0.8319915533065796,1
+528,Bengal,Bengal,0.8707649111747742,1
+529,Bengal,Bengal,0.9544919729232788,1
+530,Bengal,Bengal,0.9838729500770569,1
+531,Bengal,Bengal,0.9821309447288513,1
+532,Bengal,Bengal,0.8312544822692871,1
+533,Bengal,Bengal,0.9571150541305542,1
+534,Bengal,Bengal,0.8352134823799133,1
+535,Bengal,Bengal,0.9826148748397827,1
+536,Bengal,Bengal,0.9064124822616577,1
+537,Bengal,Bengal,0.7794084548950195,1
+538,Bengal,Bengal,0.9662455916404724,1
+539,Bengal,Bengal,0.975088357925415,1
+540,Bengal,Bengal,0.8482126593589783,1
+541,Bengal,Bengal,0.9494866132736206,1
+542,Bengal,Bengal,0.9414441585540771,1
+543,Bengal,Bengal,0.9653480648994446,1
+544,Bengal,Bengal,0.7490025758743286,1
+545,Bengal,Bengal,0.9376431703567505,1
+546,Bengal,Bengal,0.8952735066413879,1
+547,Bengal,Bengal,0.904944658279419,1
+548,Bengal,Bengal,0.9091644883155823,1
+549,Bengal,Bengal,0.9344072937965393,1
+550,Bengal,Bengal,0.9745011329650879,1
+551,Bengal,Bengal,0.8861209154129028,1
+552,Bengal,Bengal,0.9583438634872437,1
+553,Bengal,Bengal,0.9692069292068481,1
+554,Bengal,Bengal,0.9487104415893555,1
+555,Bengal,Bengal,0.964880108833313,1
+556,Bengal,Bengal,0.9707579612731934,1
+557,Bengal,Bengal,0.9359651207923889,1
+558,Bengal,Bengal,0.9769019484519958,1
+559,Bengal,Bengal,0.9644758701324463,1
+560,Bengal,Maine Coon,0.6038630604743958,0
+561,Bengal,Bengal,0.49196675419807434,1
+562,Bengal,Maine Coon,0.8123476505279541,0
+563,Bengal,Maine Coon,0.8518254160881042,0
+564,Bengal,Bengal,0.8168460130691528,1
+565,Bengal,Bengal,0.8783286809921265,1
+566,Bengal,Bengal,0.8378918766975403,1
+567,Bengal,Bengal,0.954539954662323,1
+568,Bengal,Bengal,0.9276882410049438,1
+569,Bengal,Bengal,0.7471997737884521,1
+570,Bengal,Bengal,0.9226810932159424,1
+571,Bengal,Bengal,0.7958911061286926,1
+572,Bengal,Bengal,0.8396801352500916,1
+573,Bengal,Bengal,0.982060432434082,1
+574,Bengal,Bengal,0.3188644349575043,1
+575,Bengal,Bengal,0.9369663000106812,1
+576,Bengal,Bengal,0.872821569442749,1
+577,Bengal,Bengal,0.9827340245246887,1
+578,Bengal,Bengal,0.9525243639945984,1
+579,Bengal,Bengal,0.9697660207748413,1
+580,Bengal,Bengal,0.7217309474945068,1
+581,Bengal,Bengal,0.9707801938056946,1
+582,Bengal,Bengal,0.9564884901046753,1
+583,Bengal,Bengal,0.795569658279419,1
+584,Bengal,Bengal,0.9642148017883301,1
+585,Bengal,Bengal,0.9675593376159668,1
+586,Bengal,Bengal,0.40705743432044983,1
+587,Bengal,Bengal,0.9759252071380615,1
+588,Bengal,Bengal,0.9811459183692932,1
+589,Bengal,Bengal,0.8790561556816101,1
+590,Bengal,Bengal,0.955726683139801,1
+591,Bengal,Bengal,0.9707688689231873,1
+592,Bengal,Bengal,0.9746281504631042,1
+593,Bengal,Bengal,0.9625253677368164,1
+594,Bengal,Bengal,0.9691940546035767,1
+595,Bengal,Bengal,0.935257613658905,1
+596,Bengal,Bengal,0.9428489208221436,1
+597,Bengal,Bengal,0.5798729062080383,1
+598,Birman,Birman,0.965069055557251,1
+599,Birman,Birman,0.8510240316390991,1
+600,Birman,Birman,0.9810937643051147,1
+601,Birman,Birman,0.9229041337966919,1
+602,Birman,Ragdoll,0.822719395160675,0
+603,Birman,Birman,0.5093547105789185,1
+604,Birman,Birman,0.5303484797477722,1
+605,Birman,Birman,0.9864527583122253,1
+606,Birman,Birman,0.9838582873344421,1
+607,Birman,Birman,0.8717570900917053,1
+608,Birman,Birman,0.6919040083885193,1
+609,Birman,Ragdoll,0.8282706141471863,0
+610,Birman,Ragdoll,0.9414127469062805,0
+611,Birman,Birman,0.9839879870414734,1
+612,Birman,Birman,0.9784604907035828,1
+613,Birman,Birman,0.987025797367096,1
+614,Birman,Siamese,0.5305002927780151,0
+615,Birman,Birman,0.9875654578208923,1
+616,Birman,Birman,0.7776776552200317,1
+617,Birman,Birman,0.9592506885528564,1
+618,Birman,Birman,0.8868694305419922,1
+619,Birman,Birman,0.9710028171539307,1
+620,Birman,Birman,0.9698376655578613,1
+621,Birman,Ragdoll,0.621808648109436,0
+622,Birman,Birman,0.5800752639770508,1
+623,Birman,Birman,0.9611914157867432,1
+624,Birman,Birman,0.9268820881843567,1
+625,Birman,Birman,0.9822266101837158,1
+626,Birman,Birman,0.7839697003364563,1
+627,Birman,Ragdoll,0.8993304967880249,0
+628,Birman,Ragdoll,0.9240798950195312,0
+629,Birman,Birman,0.44094157218933105,1
+630,Birman,Birman,0.5286572575569153,1
+631,Birman,Birman,0.8947629928588867,1
+632,Birman,Birman,0.5875824689865112,1
+633,Birman,Birman,0.9153621792793274,1
+634,Birman,Birman,0.9823351502418518,1
+635,Birman,Birman,0.9528384804725647,1
+636,Birman,Birman,0.9604770541191101,1
+637,Birman,Birman,0.9202344417572021,1
+638,Birman,Birman,0.5852130055427551,1
+639,Birman,Birman,0.9675093293190002,1
+640,Birman,Birman,0.9519459009170532,1
+641,Birman,Birman,0.9382479190826416,1
+642,Birman,Birman,0.9726867079734802,1
+643,Birman,Birman,0.7924461364746094,1
+644,Birman,Birman,0.9695987701416016,1
+645,Birman,Siamese,0.8278146982192993,0
+646,Birman,Birman,0.9856788516044617,1
+647,Birman,Ragdoll,0.7662225961685181,0
+648,Birman,Birman,0.9623649716377258,1
+649,Birman,Siamese,0.9155465364456177,0
+650,Birman,Birman,0.7453034520149231,1
+651,Birman,Birman,0.8649184703826904,1
+652,Birman,Birman,0.4353722631931305,1
+653,Birman,Birman,0.9654560089111328,1
+654,Birman,Birman,0.9720421433448792,1
+655,Birman,Birman,0.9823862314224243,1
+656,Birman,Birman,0.9763451218605042,1
+657,Birman,Birman,0.949958860874176,1
+658,Birman,Birman,0.748274564743042,1
+659,Birman,Birman,0.9800004959106445,1
+660,Birman,Birman,0.9560584425926208,1
+661,Birman,Birman,0.6986265182495117,1
+662,Birman,Birman,0.9785626530647278,1
+663,Birman,Birman,0.9496939778327942,1
+664,Birman,Birman,0.9532861113548279,1
+665,Birman,Birman,0.9673733711242676,1
+666,Birman,Birman,0.9734731316566467,1
+667,Birman,Birman,0.7728443145751953,1
+668,Birman,Birman,0.937299370765686,1
+669,Birman,Ragdoll,0.9116330742835999,0
+670,Birman,Birman,0.898847758769989,1
+671,Birman,Birman,0.9675284624099731,1
+672,Birman,Birman,0.8817028999328613,1
+673,Birman,Birman,0.9323090314865112,1
+674,Birman,Ragdoll,0.7084610462188721,0
+675,Birman,Birman,0.9831833839416504,1
+676,Birman,Ragdoll,0.6468836069107056,0
+677,Birman,Birman,0.5889489650726318,1
+678,Birman,Ragdoll,0.5997012853622437,0
+679,Birman,Birman,0.9715641140937805,1
+680,Birman,Ragdoll,0.6476336717605591,0
+681,Birman,Birman,0.5219855904579163,1
+682,Birman,Birman,0.8995854258537292,1
+683,Birman,Birman,0.6303904056549072,1
+684,Birman,Birman,0.9686174988746643,1
+685,Birman,Birman,0.981554388999939,1
+686,Birman,Birman,0.9852467775344849,1
+687,Birman,Birman,0.9830278158187866,1
+688,Birman,Siamese,0.7635185718536377,0
+689,Birman,Ragdoll,0.6948959231376648,0
+690,Birman,Birman,0.9770621061325073,1
+691,Birman,Russian Blue,0.3056306838989258,0
+692,Birman,Birman,0.9789305925369263,1
+693,Birman,Birman,0.9827387928962708,1
+694,Birman,Birman,0.8421931266784668,1
+695,Birman,Birman,0.8740301728248596,1
+696,Birman,Ragdoll,0.6335238218307495,0
+697,Birman,Birman,0.8227023482322693,1
+698,Bombay,Bombay,0.9098639488220215,1
+699,Bombay,Bombay,0.9744938611984253,1
+700,Bombay,Bombay,0.9451912045478821,1
+701,Bombay,Bombay,0.8643550276756287,1
+702,Bombay,Bombay,0.9571962952613831,1
+703,Bombay,Bengal,0.38044726848602295,0
+704,Bombay,Bombay,0.9665752649307251,1
+705,Bombay,Bombay,0.9816567301750183,1
+706,Bombay,Bombay,0.9646830558776855,1
+707,Bombay,Bombay,0.739081859588623,1
+708,Bombay,Bombay,0.9483324885368347,1
+709,Bombay,Bombay,0.9772024750709534,1
+710,Bombay,Bombay,0.9630609750747681,1
+711,Bombay,Bombay,0.9851153492927551,1
+712,Bombay,Bombay,0.9869122505187988,1
+713,Bombay,Bombay,0.9185498952865601,1
+714,Bombay,Bombay,0.9785122275352478,1
+715,Bombay,Bombay,0.9395703673362732,1
+716,Bombay,Bombay,0.9818520545959473,1
+717,Bombay,Bombay,0.9779123067855835,1
+718,Bombay,Bombay,0.9829113483428955,1
+719,Bombay,Bombay,0.9787551760673523,1
+720,Bombay,Bombay,0.9471956491470337,1
+721,Bombay,Bombay,0.4815601408481598,1
+722,Bombay,Bombay,0.9842495322227478,1
+723,Bombay,Bombay,0.9697092771530151,1
+724,Bombay,Bombay,0.8999531269073486,1
+725,Bombay,Bombay,0.9566620588302612,1
+726,Bombay,Bombay,0.7883156538009644,1
+727,Bombay,Bombay,0.9630357027053833,1
+728,Bombay,Bombay,0.850250780582428,1
+729,Bombay,Bombay,0.9708546996116638,1
+730,Bombay,Bombay,0.9831610321998596,1
+731,Bombay,Bombay,0.9162331223487854,1
+732,Bombay,Bombay,0.5685978531837463,1
+733,Bombay,Bombay,0.9559683799743652,1
+734,Bombay,Bombay,0.9758830666542053,1
+735,Bombay,Bombay,0.9836312532424927,1
+736,Bombay,Bombay,0.9847556948661804,1
+737,Bombay,Bombay,0.9685224294662476,1
+738,Bombay,Bombay,0.976301372051239,1
+739,Bombay,Bombay,0.9768974781036377,1
+740,Bombay,Bombay,0.959904134273529,1
+741,Bombay,Bombay,0.9686837792396545,1
+742,Bombay,Bombay,0.970796525478363,1
+743,Bombay,Bombay,0.9621228575706482,1
+744,Bombay,Bombay,0.9744653701782227,1
+745,Bombay,Bombay,0.9829765558242798,1
+746,Bombay,Bombay,0.9406595230102539,1
+747,Bombay,Bombay,0.9694904088973999,1
+748,Bombay,Bombay,0.9727353453636169,1
+749,Bombay,Bombay,0.9777492880821228,1
+750,Bombay,Bombay,0.9731258749961853,1
+751,Bombay,Bombay,0.9816142916679382,1
+752,Bombay,Bombay,0.9600269794464111,1
+753,Bombay,Bombay,0.6523415446281433,1
+754,Bombay,Bombay,0.9771229028701782,1
+755,Bombay,Bombay,0.9668060541152954,1
+756,Bombay,Bombay,0.9372583031654358,1
+757,Bombay,Bombay,0.967228889465332,1
+758,Bombay,Bombay,0.9698828458786011,1
+759,Bombay,Bombay,0.9734670519828796,1
+760,Bombay,Bombay,0.9783210754394531,1
+761,Bombay,Bombay,0.9784884452819824,1
+762,Bombay,Bombay,0.9673744440078735,1
+763,Bombay,Bombay,0.9844452738761902,1
+764,Bombay,Bombay,0.9439058303833008,1
+765,Bombay,Bombay,0.9794273376464844,1
+766,Bombay,Bombay,0.9636059403419495,1
+767,Bombay,Bombay,0.981004536151886,1
+768,Bombay,Bombay,0.8729302287101746,1
+769,Bombay,Bombay,0.9687342643737793,1
+770,Bombay,Bombay,0.987551748752594,1
+771,Bombay,Bombay,0.7479286789894104,1
+772,Bombay,Bombay,0.970373272895813,1
+773,Bombay,Bombay,0.9739826917648315,1
+774,Bombay,Bombay,0.9863494038581848,1
+775,Bombay,Bombay,0.9216454029083252,1
+776,Bombay,Bombay,0.6182945370674133,1
+777,Bombay,Bombay,0.43658363819122314,1
+778,Bombay,Bombay,0.9874297976493835,1
+779,Bombay,Bombay,0.9762425422668457,1
+780,Bombay,Bombay,0.978770911693573,1
+781,Bombay,Bombay,0.9837580323219299,1
+782,Bombay,Bombay,0.949600338935852,1
+783,Bombay,Bombay,0.9775938987731934,1
+784,Bombay,Bombay,0.9793990850448608,1
+785,Bombay,Bombay,0.9764517545700073,1
+786,Boxer,Boxer,0.9667974710464478,1
+787,Boxer,Boxer,0.9737386107444763,1
+788,Boxer,Boxer,0.9710714817047119,1
+789,Boxer,American Bulldog,0.757921576499939,0
+790,Boxer,Boxer,0.9481450319290161,1
+791,Boxer,Boxer,0.9729456305503845,1
+792,Boxer,Boxer,0.9492019414901733,1
+793,Boxer,American Bulldog,0.9463931322097778,0
+794,Boxer,Boxer,0.9450334310531616,1
+795,Boxer,Boxer,0.9646643400192261,1
+796,Boxer,Boxer,0.952279806137085,1
+797,Boxer,American Bulldog,0.9711007475852966,0
+798,Boxer,Boxer,0.9557086825370789,1
+799,Boxer,Boxer,0.7606915235519409,1
+800,Boxer,Miniature Pinscher,0.46025633811950684,0
+801,Boxer,Boxer,0.8975621461868286,1
+802,Boxer,Boxer,0.7969798445701599,1
+803,Boxer,Boxer,0.9216261506080627,1
+804,Boxer,Boxer,0.976905882358551,1
+805,Boxer,Boxer,0.9702107310295105,1
+806,Boxer,Boxer,0.964278519153595,1
+807,Boxer,Boxer,0.9559560418128967,1
+808,Boxer,American Bulldog,0.8981525897979736,0
+809,Boxer,Boxer,0.8360090851783752,1
+810,Boxer,Boxer,0.9604389071464539,1
+811,Boxer,Boxer,0.9267368912696838,1
+812,Boxer,Boxer,0.9392740726470947,1
+813,Boxer,Boxer,0.9742043614387512,1
+814,Boxer,Boxer,0.9200524091720581,1
+815,Boxer,Boxer,0.9707668423652649,1
+816,Boxer,Boxer,0.8924652934074402,1
+817,Boxer,Boxer,0.9708436131477356,1
+818,Boxer,Boxer,0.9725897312164307,1
+819,Boxer,Boxer,0.9645717740058899,1
+820,Boxer,Boxer,0.9574736952781677,1
+821,Boxer,Boxer,0.9132523536682129,1
+822,Boxer,Boxer,0.9346655011177063,1
+823,Boxer,Boxer,0.9482398629188538,1
+824,Boxer,Boxer,0.7139731049537659,1
+825,Boxer,Boxer,0.9769203662872314,1
+826,Boxer,Boxer,0.9645407199859619,1
+827,Boxer,Boxer,0.9434188604354858,1
+828,Boxer,Boxer,0.9661917090415955,1
+829,Boxer,Boxer,0.8555371165275574,1
+830,Boxer,Boxer,0.8977270722389221,1
+831,Boxer,Boxer,0.9258551597595215,1
+832,Boxer,Boxer,0.9653633832931519,1
+833,Boxer,Boxer,0.9668899774551392,1
+834,Boxer,Boxer,0.9744755625724792,1
+835,Boxer,Saint Bernard,0.4637430012226105,0
+836,Boxer,Boxer,0.8951420783996582,1
+837,Boxer,Boxer,0.9658735394477844,1
+838,Boxer,Boxer,0.6978722810745239,1
+839,Boxer,Boxer,0.9519407749176025,1
+840,Boxer,American Bulldog,0.971741259098053,0
+841,Boxer,Boxer,0.9573249816894531,1
+842,Boxer,Boxer,0.9762740135192871,1
+843,Boxer,Boxer,0.9716550707817078,1
+844,Boxer,Boxer,0.963668704032898,1
+845,Boxer,Boxer,0.9742903709411621,1
+846,Boxer,Boxer,0.9571373462677002,1
+847,Boxer,Boxer,0.9647447466850281,1
+848,Boxer,Boxer,0.9709118008613586,1
+849,Boxer,Boxer,0.874955952167511,1
+850,Boxer,Boxer,0.9703829288482666,1
+851,Boxer,Boxer,0.9606980681419373,1
+852,Boxer,Boxer,0.9685446619987488,1
+853,Boxer,Boxer,0.9745485782623291,1
+854,Boxer,Boxer,0.9427816271781921,1
+855,Boxer,Boxer,0.9172533750534058,1
+856,Boxer,Boxer,0.963894248008728,1
+857,Boxer,Boxer,0.9635574817657471,1
+858,Boxer,Boxer,0.3577035963535309,1
+859,Boxer,Boxer,0.601981520652771,1
+860,Boxer,Boxer,0.9303609728813171,1
+861,Boxer,Boxer,0.9389340877532959,1
+862,Boxer,Boxer,0.9744405746459961,1
+863,Boxer,Boxer,0.9604431986808777,1
+864,Boxer,Boxer,0.9640280604362488,1
+865,Boxer,Boxer,0.9718492031097412,1
+866,Boxer,Boxer,0.9824094772338867,1
+867,Boxer,Boxer,0.9220060110092163,1
+868,Boxer,American Bulldog,0.5030017495155334,0
+869,Boxer,Boxer,0.9769006967544556,1
+870,Boxer,Boxer,0.961468517780304,1
+871,Boxer,Boxer,0.9718447327613831,1
+872,Boxer,Boxer,0.9770539402961731,1
+873,Boxer,Boxer,0.9610103964805603,1
+874,Boxer,American Bulldog,0.7171086072921753,0
+875,Boxer,Boxer,0.9748987555503845,1
+876,Boxer,Boxer,0.9510154724121094,1
+877,Boxer,Boxer,0.7422032356262207,1
+878,Boxer,Boxer,0.8418737053871155,1
+879,Boxer,Boxer,0.9204756021499634,1
+880,Boxer,Boxer,0.9586057066917419,1
+881,Boxer,Boxer,0.9583298563957214,1
+882,Boxer,Boxer,0.8561574816703796,1
+883,Boxer,Boxer,0.9814914464950562,1
+884,Boxer,Boxer,0.9689062237739563,1
+885,British Shorthair,British Shorthair,0.9780756831169128,1
+886,British Shorthair,British Shorthair,0.9874234795570374,1
+887,British Shorthair,British Shorthair,0.9821164011955261,1
+888,British Shorthair,British Shorthair,0.6089224815368652,1
+889,British Shorthair,British Shorthair,0.8799141645431519,1
+890,British Shorthair,British Shorthair,0.715492308139801,1
+891,British Shorthair,British Shorthair,0.20743048191070557,1
+892,British Shorthair,British Shorthair,0.37869882583618164,1
+893,British Shorthair,British Shorthair,0.42701277136802673,1
+894,British Shorthair,Russian Blue,0.5566867589950562,0
+895,British Shorthair,Bombay,0.6808489561080933,0
+896,British Shorthair,British Shorthair,0.9777065515518188,1
+897,British Shorthair,British Shorthair,0.7215533256530762,1
+898,British Shorthair,British Shorthair,0.6207438707351685,1
+899,British Shorthair,British Shorthair,0.7241483330726624,1
+900,British Shorthair,British Shorthair,0.8305370807647705,1
+901,British Shorthair,British Shorthair,0.9490437507629395,1
+902,British Shorthair,Russian Blue,0.5117486715316772,0
+903,British Shorthair,British Shorthair,0.9434657692909241,1
+904,British Shorthair,British Shorthair,0.9370375871658325,1
+905,British Shorthair,British Shorthair,0.9745922684669495,1
+906,British Shorthair,British Shorthair,0.9664575457572937,1
+907,British Shorthair,British Shorthair,0.9692073464393616,1
+908,British Shorthair,British Shorthair,0.6650878190994263,1
+909,British Shorthair,Russian Blue,0.8511782884597778,0
+910,British Shorthair,British Shorthair,0.9586308002471924,1
+911,British Shorthair,British Shorthair,0.9663556814193726,1
+912,British Shorthair,British Shorthair,0.9603687524795532,1
+913,British Shorthair,British Shorthair,0.9510068297386169,1
+914,British Shorthair,British Shorthair,0.8975685238838196,1
+915,British Shorthair,British Shorthair,0.9826472401618958,1
+916,British Shorthair,British Shorthair,0.9700148701667786,1
+917,British Shorthair,British Shorthair,0.9481242299079895,1
+918,British Shorthair,Russian Blue,0.6642792224884033,0
+919,British Shorthair,Russian Blue,0.8130751252174377,0
+920,British Shorthair,British Shorthair,0.9686047434806824,1
+921,British Shorthair,Bombay,0.37268030643463135,0
+922,British Shorthair,British Shorthair,0.6726647615432739,1
+923,British Shorthair,British Shorthair,0.8550354242324829,1
+924,British Shorthair,British Shorthair,0.7853226065635681,1
+925,British Shorthair,British Shorthair,0.9557526707649231,1
+926,British Shorthair,British Shorthair,0.8109617829322815,1
+927,British Shorthair,British Shorthair,0.9694923162460327,1
+928,British Shorthair,British Shorthair,0.6028567552566528,1
+929,British Shorthair,British Shorthair,0.7501575946807861,1
+930,British Shorthair,British Shorthair,0.8957534432411194,1
+931,British Shorthair,British Shorthair,0.9307037591934204,1
+932,British Shorthair,British Shorthair,0.9818708896636963,1
+933,British Shorthair,British Shorthair,0.7852277755737305,1
+934,British Shorthair,Persian,0.41495996713638306,0
+935,British Shorthair,British Shorthair,0.8583036065101624,1
+936,British Shorthair,British Shorthair,0.8948512077331543,1
+937,British Shorthair,British Shorthair,0.7094666957855225,1
+938,British Shorthair,British Shorthair,0.9801611304283142,1
+939,British Shorthair,British Shorthair,0.7128680348396301,1
+940,British Shorthair,Ragdoll,0.37600177526474,0
+941,British Shorthair,British Shorthair,0.2705339193344116,1
+942,British Shorthair,British Shorthair,0.9777265191078186,1
+943,British Shorthair,British Shorthair,0.8610193133354187,1
+944,British Shorthair,British Shorthair,0.9375090599060059,1
+945,British Shorthair,British Shorthair,0.9668685793876648,1
+946,British Shorthair,British Shorthair,0.9827117323875427,1
+947,British Shorthair,British Shorthair,0.9811251163482666,1
+948,British Shorthair,British Shorthair,0.4445403516292572,1
+949,British Shorthair,British Shorthair,0.9827940464019775,1
+950,British Shorthair,British Shorthair,0.9734649062156677,1
+951,British Shorthair,British Shorthair,0.7347898483276367,1
+952,British Shorthair,British Shorthair,0.7040466070175171,1
+953,British Shorthair,British Shorthair,0.9676822423934937,1
+954,British Shorthair,British Shorthair,0.9841386675834656,1
+955,British Shorthair,British Shorthair,0.6411993503570557,1
+956,British Shorthair,British Shorthair,0.9601119160652161,1
+957,British Shorthair,British Shorthair,0.809444785118103,1
+958,British Shorthair,British Shorthair,0.9720035195350647,1
+959,British Shorthair,British Shorthair,0.9367180466651917,1
+960,British Shorthair,Russian Blue,0.5264670252799988,0
+961,British Shorthair,British Shorthair,0.9533743262290955,1
+962,British Shorthair,British Shorthair,0.8374660015106201,1
+963,British Shorthair,Maine Coon,0.457705557346344,0
+964,British Shorthair,Maine Coon,0.45398029685020447,0
+965,British Shorthair,Russian Blue,0.8549302220344543,0
+966,British Shorthair,British Shorthair,0.9847880601882935,1
+967,British Shorthair,British Shorthair,0.9635383486747742,1
+968,British Shorthair,Abyssinian,0.2956388592720032,0
+969,British Shorthair,British Shorthair,0.7538740634918213,1
+970,British Shorthair,Maine Coon,0.7061449289321899,0
+971,British Shorthair,British Shorthair,0.9619051218032837,1
+972,British Shorthair,British Shorthair,0.9788418412208557,1
+973,British Shorthair,British Shorthair,0.9283014535903931,1
+974,British Shorthair,British Shorthair,0.9758695960044861,1
+975,British Shorthair,Maine Coon,0.5045478343963623,0
+976,British Shorthair,Russian Blue,0.8362731337547302,0
+977,British Shorthair,British Shorthair,0.970246434211731,1
+978,British Shorthair,British Shorthair,0.9572166204452515,1
+979,British Shorthair,British Shorthair,0.9851758480072021,1
+980,British Shorthair,British Shorthair,0.5933066606521606,1
+981,British Shorthair,British Shorthair,0.980134904384613,1
+982,British Shorthair,British Shorthair,0.9534353017807007,1
+983,British Shorthair,British Shorthair,0.9604533314704895,1
+984,British Shorthair,British Shorthair,0.31757721304893494,1
+985,Chihuahua,Chihuahua,0.9046794772148132,1
+986,Chihuahua,Chihuahua,0.8360649347305298,1
+987,Chihuahua,Chihuahua,0.935189962387085,1
+988,Chihuahua,Chihuahua,0.609437882900238,1
+989,Chihuahua,Chihuahua,0.939283549785614,1
+990,Chihuahua,Pomeranian,0.2729793190956116,0
+991,Chihuahua,Chihuahua,0.9411478638648987,1
+992,Chihuahua,Chihuahua,0.9659919142723083,1
+993,Chihuahua,Chihuahua,0.9787189364433289,1
+994,Chihuahua,Chihuahua,0.9405137896537781,1
+995,Chihuahua,Chihuahua,0.9262941479682922,1
+996,Chihuahua,Chihuahua,0.7750844955444336,1
+997,Chihuahua,Chihuahua,0.9460656642913818,1
+998,Chihuahua,Chihuahua,0.9398566484451294,1
+999,Chihuahua,Shiba Inu,0.933648407459259,0
+1000,Chihuahua,Chihuahua,0.9299304485321045,1
+1001,Chihuahua,Chihuahua,0.8389734029769897,1
+1002,Chihuahua,Chihuahua,0.9497377276420593,1
+1003,Chihuahua,Chihuahua,0.9548681974411011,1
+1004,Chihuahua,Chihuahua,0.9640862345695496,1
+1005,Chihuahua,Chihuahua,0.6688812375068665,1
+1006,Chihuahua,Chihuahua,0.9469137787818909,1
+1007,Chihuahua,Shiba Inu,0.9289088249206543,0
+1008,Chihuahua,Chihuahua,0.44500982761383057,1
+1009,Chihuahua,Chihuahua,0.9034917950630188,1
+1010,Chihuahua,Chihuahua,0.9402289390563965,1
+1011,Chihuahua,Chihuahua,0.938064694404602,1
+1012,Chihuahua,Chihuahua,0.7182595133781433,1
+1013,Chihuahua,Chihuahua,0.9619010090827942,1
+1014,Chihuahua,Chihuahua,0.9496603012084961,1
+1015,Chihuahua,Chihuahua,0.9613637328147888,1
+1016,Chihuahua,Chihuahua,0.9314587116241455,1
+1017,Chihuahua,Chihuahua,0.8553978800773621,1
+1018,Chihuahua,Chihuahua,0.22061283886432648,1
+1019,Chihuahua,Chihuahua,0.6716101169586182,1
+1020,Chihuahua,Chihuahua,0.9586644172668457,1
+1021,Chihuahua,Chihuahua,0.5498599410057068,1
+1022,Chihuahua,Chihuahua,0.8183693289756775,1
+1023,Chihuahua,Chihuahua,0.8945638537406921,1
+1024,Chihuahua,Chihuahua,0.7363590598106384,1
+1025,Chihuahua,Chihuahua,0.9195320010185242,1
+1026,Chihuahua,Chihuahua,0.9619895815849304,1
+1027,Chihuahua,Chihuahua,0.8891938924789429,1
+1028,Chihuahua,Chihuahua,0.9495717287063599,1
+1029,Chihuahua,Chihuahua,0.8721306920051575,1
+1030,Chihuahua,Chihuahua,0.7708385586738586,1
+1031,Chihuahua,Chihuahua,0.9482823610305786,1
+1032,Chihuahua,Chihuahua,0.950067400932312,1
+1033,Chihuahua,Chihuahua,0.9589089155197144,1
+1034,Chihuahua,Pomeranian,0.5608702898025513,0
+1035,Chihuahua,Miniature Pinscher,0.7861490249633789,0
+1036,Chihuahua,Chihuahua,0.9628300666809082,1
+1037,Chihuahua,Chihuahua,0.8843235373497009,1
+1038,Chihuahua,Russian Blue,0.23372307419776917,0
+1039,Chihuahua,Chihuahua,0.9643256664276123,1
+1040,Chihuahua,Chihuahua,0.9362693428993225,1
+1041,Chihuahua,Chihuahua,0.9322648048400879,1
+1042,Chihuahua,Chihuahua,0.9252079725265503,1
+1043,Chihuahua,Chihuahua,0.8931768536567688,1
+1044,Chihuahua,Chihuahua,0.8034029603004456,1
+1045,Chihuahua,Chihuahua,0.9763035178184509,1
+1046,Chihuahua,Chihuahua,0.9323408603668213,1
+1047,Chihuahua,Chihuahua,0.9494038820266724,1
+1048,Chihuahua,Chihuahua,0.9625625014305115,1
+1049,Chihuahua,Chihuahua,0.9569452404975891,1
+1050,Chihuahua,Chihuahua,0.958249568939209,1
+1051,Chihuahua,Chihuahua,0.9529683589935303,1
+1052,Chihuahua,Chihuahua,0.9352215528488159,1
+1053,Chihuahua,Chihuahua,0.9054149389266968,1
+1054,Chihuahua,Chihuahua,0.5834813714027405,1
+1055,Chihuahua,Chihuahua,0.9369770288467407,1
+1056,Chihuahua,Chihuahua,0.9440514445304871,1
+1057,Chihuahua,Chihuahua,0.9638521671295166,1
+1058,Chihuahua,Chihuahua,0.9416429400444031,1
+1059,Chihuahua,Shiba Inu,0.8100995421409607,0
+1060,Chihuahua,Chihuahua,0.8598712086677551,1
+1061,Chihuahua,Chihuahua,0.9608876705169678,1
+1062,Chihuahua,Chihuahua,0.21809092164039612,1
+1063,Chihuahua,Chihuahua,0.76544189453125,1
+1064,Chihuahua,Chihuahua,0.8253083229064941,1
+1065,Chihuahua,Chihuahua,0.8320387601852417,1
+1066,Chihuahua,Chihuahua,0.9156615734100342,1
+1067,Chihuahua,Shiba Inu,0.4347893297672272,0
+1068,Chihuahua,Chihuahua,0.5480794310569763,1
+1069,Chihuahua,Chihuahua,0.7673660516738892,1
+1070,Chihuahua,Chihuahua,0.7305839657783508,1
+1071,Chihuahua,Chihuahua,0.9296776652336121,1
+1072,Chihuahua,Chihuahua,0.6170180439949036,1
+1073,Chihuahua,Chihuahua,0.9544368982315063,1
+1074,Chihuahua,Chihuahua,0.5329638123512268,1
+1075,Chihuahua,Chihuahua,0.790289580821991,1
+1076,Chihuahua,Chihuahua,0.9260072708129883,1
+1077,Chihuahua,Chihuahua,0.9523687958717346,1
+1078,Chihuahua,Chihuahua,0.7389291524887085,1
+1079,Chihuahua,Chihuahua,0.9327559471130371,1
+1080,Chihuahua,Chihuahua,0.93088698387146,1
+1081,Chihuahua,Chihuahua,0.9484668374061584,1
+1082,Chihuahua,Sphynx,0.5025590658187866,0
+1083,Chihuahua,Chihuahua,0.9705793857574463,1
+1084,Chihuahua,Chihuahua,0.9602839946746826,1
+1085,Egyptian Mau,Egyptian Mau,0.9548705220222473,1
+1086,Egyptian Mau,Egyptian Mau,0.8576176762580872,1
+1087,Egyptian Mau,Bengal,0.746904730796814,0
+1088,Egyptian Mau,Egyptian Mau,0.9555602073669434,1
+1089,Egyptian Mau,Bengal,0.8218558430671692,0
+1090,Egyptian Mau,Egyptian Mau,0.7567054629325867,1
+1091,Egyptian Mau,Egyptian Mau,0.8078985214233398,1
+1092,Egyptian Mau,Abyssinian,0.33215785026550293,0
+1093,Egyptian Mau,Bengal,0.8308690786361694,0
+1094,Egyptian Mau,Egyptian Mau,0.7781972289085388,1
+1095,Egyptian Mau,Egyptian Mau,0.9612510204315186,1
+1096,Egyptian Mau,Bengal,0.7184802889823914,0
+1097,Egyptian Mau,Bengal,0.9775410294532776,0
+1098,Egyptian Mau,Bengal,0.921183168888092,0
+1099,Egyptian Mau,Bengal,0.8567337989807129,0
+1100,Egyptian Mau,Egyptian Mau,0.9579957127571106,1
+1101,Egyptian Mau,Egyptian Mau,0.9564659595489502,1
+1102,Egyptian Mau,Egyptian Mau,0.9648687243461609,1
+1103,Egyptian Mau,Egyptian Mau,0.9556894302368164,1
+1104,Egyptian Mau,Egyptian Mau,0.9687891006469727,1
+1105,Egyptian Mau,Bengal,0.7682886719703674,0
+1106,Egyptian Mau,Egyptian Mau,0.9763458371162415,1
+1107,Egyptian Mau,Egyptian Mau,0.9772233366966248,1
+1108,Egyptian Mau,Egyptian Mau,0.9710432887077332,1
+1109,Egyptian Mau,Egyptian Mau,0.9381780028343201,1
+1110,Egyptian Mau,Egyptian Mau,0.9738218784332275,1
+1111,Egyptian Mau,Egyptian Mau,0.9760696291923523,1
+1112,Egyptian Mau,Bengal,0.8658709526062012,0
+1113,Egyptian Mau,Bengal,0.8203901052474976,0
+1114,Egyptian Mau,Egyptian Mau,0.9739572405815125,1
+1115,Egyptian Mau,Egyptian Mau,0.9800933003425598,1
+1116,Egyptian Mau,Egyptian Mau,0.9644428491592407,1
+1117,Egyptian Mau,Egyptian Mau,0.9759072661399841,1
+1118,Egyptian Mau,Egyptian Mau,0.9606214761734009,1
+1119,Egyptian Mau,Bengal,0.5639594197273254,0
+1120,Egyptian Mau,Egyptian Mau,0.9763957262039185,1
+1121,Egyptian Mau,Bengal,0.5063897967338562,0
+1122,Egyptian Mau,Egyptian Mau,0.9814760684967041,1
+1123,Egyptian Mau,Bengal,0.5554696917533875,0
+1124,Egyptian Mau,Egyptian Mau,0.9794210195541382,1
+1125,Egyptian Mau,Egyptian Mau,0.9726426601409912,1
+1126,Egyptian Mau,Egyptian Mau,0.9619830846786499,1
+1127,Egyptian Mau,Egyptian Mau,0.4847894608974457,1
+1128,Egyptian Mau,Egyptian Mau,0.9563524127006531,1
+1129,Egyptian Mau,Bengal,0.752116858959198,0
+1130,Egyptian Mau,Egyptian Mau,0.9570889472961426,1
+1131,Egyptian Mau,Egyptian Mau,0.7194726467132568,1
+1132,Egyptian Mau,Bengal,0.7078309655189514,0
+1133,Egyptian Mau,Egyptian Mau,0.8732213377952576,1
+1134,Egyptian Mau,Egyptian Mau,0.7929266095161438,1
+1135,Egyptian Mau,Egyptian Mau,0.9170817136764526,1
+1136,Egyptian Mau,Egyptian Mau,0.9585062265396118,1
+1137,Egyptian Mau,Bengal,0.48619571328163147,0
+1138,Egyptian Mau,Egyptian Mau,0.9597671627998352,1
+1139,Egyptian Mau,Egyptian Mau,0.8951316475868225,1
+1140,Egyptian Mau,Bengal,0.8833692073822021,0
+1141,Egyptian Mau,Egyptian Mau,0.9714725613594055,1
+1142,Egyptian Mau,Egyptian Mau,0.976410448551178,1
+1143,Egyptian Mau,Egyptian Mau,0.9726616144180298,1
+1144,Egyptian Mau,Egyptian Mau,0.9761114120483398,1
+1145,Egyptian Mau,Egyptian Mau,0.9733331799507141,1
+1146,Egyptian Mau,Maine Coon,0.591053307056427,0
+1147,Egyptian Mau,Egyptian Mau,0.8909774422645569,1
+1148,Egyptian Mau,Egyptian Mau,0.815915048122406,1
+1149,Egyptian Mau,Bengal,0.3795098066329956,0
+1150,Egyptian Mau,Egyptian Mau,0.9650585055351257,1
+1151,Egyptian Mau,Egyptian Mau,0.953611433506012,1
+1152,Egyptian Mau,Egyptian Mau,0.8127683997154236,1
+1153,Egyptian Mau,Egyptian Mau,0.9539634585380554,1
+1154,Egyptian Mau,Egyptian Mau,0.9740404486656189,1
+1155,Egyptian Mau,Egyptian Mau,0.9788931012153625,1
+1156,Egyptian Mau,Bengal,0.5730069279670715,0
+1157,Egyptian Mau,Egyptian Mau,0.9625958800315857,1
+1158,Egyptian Mau,Egyptian Mau,0.4837552309036255,1
+1159,Egyptian Mau,Egyptian Mau,0.9585133790969849,1
+1160,Egyptian Mau,Egyptian Mau,0.9560463428497314,1
+1161,Egyptian Mau,Egyptian Mau,0.9562214016914368,1
+1162,Egyptian Mau,Bengal,0.7497644424438477,0
+1163,Egyptian Mau,Egyptian Mau,0.9697558283805847,1
+1164,Egyptian Mau,Bengal,0.9645560383796692,0
+1165,Egyptian Mau,Bengal,0.945743978023529,0
+1166,Egyptian Mau,Egyptian Mau,0.9722108840942383,1
+1167,Egyptian Mau,Egyptian Mau,0.978357195854187,1
+1168,Egyptian Mau,Egyptian Mau,0.9678576588630676,1
+1169,Egyptian Mau,Egyptian Mau,0.9708316922187805,1
+1170,Egyptian Mau,Egyptian Mau,0.9817113876342773,1
+1171,Egyptian Mau,Egyptian Mau,0.9779348969459534,1
+1172,Egyptian Mau,Egyptian Mau,0.9792286157608032,1
+1173,Egyptian Mau,Egyptian Mau,0.970832109451294,1
+1174,Egyptian Mau,Egyptian Mau,0.983579695224762,1
+1175,Egyptian Mau,Egyptian Mau,0.9622276425361633,1
+1176,Egyptian Mau,Egyptian Mau,0.9710313677787781,1
+1177,Egyptian Mau,Egyptian Mau,0.981663703918457,1
+1178,Egyptian Mau,Egyptian Mau,0.9728111624717712,1
+1179,Egyptian Mau,Egyptian Mau,0.9814804196357727,1
+1180,Egyptian Mau,Egyptian Mau,0.6338358521461487,1
+1181,Egyptian Mau,Egyptian Mau,0.9812763929367065,1
+1182,English Cocker Spaniel,English Cocker Spaniel,0.9415565729141235,1
+1183,English Cocker Spaniel,English Cocker Spaniel,0.9706861972808838,1
+1184,English Cocker Spaniel,English Cocker Spaniel,0.4740721881389618,1
+1185,English Cocker Spaniel,Havanese,0.8603153228759766,0
+1186,English Cocker Spaniel,Havanese,0.5799354314804077,0
+1187,English Cocker Spaniel,English Cocker Spaniel,0.9653761386871338,1
+1188,English Cocker Spaniel,English Cocker Spaniel,0.950722873210907,1
+1189,English Cocker Spaniel,English Cocker Spaniel,0.9777002930641174,1
+1190,English Cocker Spaniel,English Cocker Spaniel,0.9763758182525635,1
+1191,English Cocker Spaniel,English Cocker Spaniel,0.9730800986289978,1
+1192,English Cocker Spaniel,English Cocker Spaniel,0.9577308297157288,1
+1193,English Cocker Spaniel,English Cocker Spaniel,0.9537594318389893,1
+1194,English Cocker Spaniel,English Cocker Spaniel,0.9709651470184326,1
+1195,English Cocker Spaniel,English Cocker Spaniel,0.9672576785087585,1
+1196,English Cocker Spaniel,English Cocker Spaniel,0.968384325504303,1
+1197,English Cocker Spaniel,English Cocker Spaniel,0.9617899656295776,1
+1198,English Cocker Spaniel,English Cocker Spaniel,0.9684008955955505,1
+1199,English Cocker Spaniel,English Cocker Spaniel,0.352595716714859,1
+1200,English Cocker Spaniel,English Cocker Spaniel,0.9684746861457825,1
+1201,English Cocker Spaniel,English Cocker Spaniel,0.9739780426025391,1
+1202,English Cocker Spaniel,English Cocker Spaniel,0.9578275680541992,1
+1203,English Cocker Spaniel,English Cocker Spaniel,0.9683336019515991,1
+1204,English Cocker Spaniel,English Cocker Spaniel,0.5487215518951416,1
+1205,English Cocker Spaniel,English Cocker Spaniel,0.9484785795211792,1
+1206,English Cocker Spaniel,English Cocker Spaniel,0.9621841311454773,1
+1207,English Cocker Spaniel,English Cocker Spaniel,0.9735194444656372,1
+1208,English Cocker Spaniel,English Cocker Spaniel,0.9705811738967896,1
+1209,English Cocker Spaniel,English Cocker Spaniel,0.9367592334747314,1
+1210,English Cocker Spaniel,English Cocker Spaniel,0.7733135223388672,1
+1211,English Cocker Spaniel,English Cocker Spaniel,0.9602205753326416,1
+1212,English Cocker Spaniel,English Cocker Spaniel,0.9539425373077393,1
+1213,English Cocker Spaniel,English Cocker Spaniel,0.9305976033210754,1
+1214,English Cocker Spaniel,English Cocker Spaniel,0.9636811017990112,1
+1215,English Cocker Spaniel,English Cocker Spaniel,0.965294361114502,1
+1216,English Cocker Spaniel,English Cocker Spaniel,0.9624966979026794,1
+1217,English Cocker Spaniel,English Cocker Spaniel,0.7351786494255066,1
+1218,English Cocker Spaniel,English Cocker Spaniel,0.9132092595100403,1
+1219,English Cocker Spaniel,English Cocker Spaniel,0.9571426510810852,1
+1220,English Cocker Spaniel,English Cocker Spaniel,0.9674893021583557,1
+1221,English Cocker Spaniel,English Cocker Spaniel,0.9725152254104614,1
+1222,English Cocker Spaniel,English Cocker Spaniel,0.9655080437660217,1
+1223,English Cocker Spaniel,English Cocker Spaniel,0.9550601840019226,1
+1224,English Cocker Spaniel,English Cocker Spaniel,0.9394856095314026,1
+1225,English Cocker Spaniel,English Cocker Spaniel,0.9294242858886719,1
+1226,English Cocker Spaniel,English Cocker Spaniel,0.9652222990989685,1
+1227,English Cocker Spaniel,English Cocker Spaniel,0.9737012982368469,1
+1228,English Cocker Spaniel,English Cocker Spaniel,0.7401556968688965,1
+1229,English Cocker Spaniel,English Setter,0.4649254381656647,0
+1230,English Cocker Spaniel,English Cocker Spaniel,0.8443076610565186,1
+1231,English Cocker Spaniel,English Cocker Spaniel,0.9707503318786621,1
+1232,English Cocker Spaniel,English Cocker Spaniel,0.9538553357124329,1
+1233,English Cocker Spaniel,English Cocker Spaniel,0.924956202507019,1
+1234,English Cocker Spaniel,English Cocker Spaniel,0.9597805738449097,1
+1235,English Cocker Spaniel,English Cocker Spaniel,0.9547641277313232,1
+1236,English Cocker Spaniel,English Cocker Spaniel,0.9589759111404419,1
+1237,English Cocker Spaniel,English Cocker Spaniel,0.974555492401123,1
+1238,English Cocker Spaniel,English Cocker Spaniel,0.940822958946228,1
+1239,English Cocker Spaniel,English Cocker Spaniel,0.9599313735961914,1
+1240,English Cocker Spaniel,English Cocker Spaniel,0.9751717448234558,1
+1241,English Cocker Spaniel,English Cocker Spaniel,0.9237703680992126,1
+1242,English Cocker Spaniel,English Cocker Spaniel,0.9549498558044434,1
+1243,English Cocker Spaniel,English Cocker Spaniel,0.8571094274520874,1
+1244,English Cocker Spaniel,English Cocker Spaniel,0.9729509353637695,1
+1245,English Cocker Spaniel,English Cocker Spaniel,0.9784508943557739,1
+1246,English Cocker Spaniel,English Cocker Spaniel,0.9707083106040955,1
+1247,English Cocker Spaniel,English Cocker Spaniel,0.9685696959495544,1
+1248,English Cocker Spaniel,English Cocker Spaniel,0.938724160194397,1
+1249,English Cocker Spaniel,English Cocker Spaniel,0.9705323576927185,1
+1250,English Cocker Spaniel,English Cocker Spaniel,0.9653164744377136,1
+1251,English Cocker Spaniel,English Cocker Spaniel,0.9480634927749634,1
+1252,English Cocker Spaniel,English Cocker Spaniel,0.964879035949707,1
+1253,English Cocker Spaniel,English Cocker Spaniel,0.9233797788619995,1
+1254,English Cocker Spaniel,English Cocker Spaniel,0.9669039249420166,1
+1255,English Cocker Spaniel,English Cocker Spaniel,0.9611079692840576,1
+1256,English Cocker Spaniel,English Cocker Spaniel,0.9655652642250061,1
+1257,English Cocker Spaniel,English Cocker Spaniel,0.7281235456466675,1
+1258,English Cocker Spaniel,English Cocker Spaniel,0.97185218334198,1
+1259,English Cocker Spaniel,English Cocker Spaniel,0.9738223552703857,1
+1260,English Cocker Spaniel,English Cocker Spaniel,0.9573657512664795,1
+1261,English Cocker Spaniel,English Cocker Spaniel,0.9671430587768555,1
+1262,English Cocker Spaniel,English Cocker Spaniel,0.9730053544044495,1
+1263,English Cocker Spaniel,English Cocker Spaniel,0.9445741176605225,1
+1264,English Cocker Spaniel,English Cocker Spaniel,0.9731175303459167,1
+1265,English Cocker Spaniel,English Cocker Spaniel,0.9673132300376892,1
+1266,English Cocker Spaniel,English Cocker Spaniel,0.9706829190254211,1
+1267,English Cocker Spaniel,English Cocker Spaniel,0.9695125222206116,1
+1268,English Cocker Spaniel,English Cocker Spaniel,0.9581742882728577,1
+1269,English Cocker Spaniel,English Cocker Spaniel,0.9609637260437012,1
+1270,English Cocker Spaniel,English Cocker Spaniel,0.9658178687095642,1
+1271,English Cocker Spaniel,English Cocker Spaniel,0.9574660658836365,1
+1272,English Cocker Spaniel,English Cocker Spaniel,0.9737155437469482,1
+1273,English Cocker Spaniel,English Cocker Spaniel,0.9685420989990234,1
+1274,English Cocker Spaniel,English Cocker Spaniel,0.960337221622467,1
+1275,English Cocker Spaniel,English Cocker Spaniel,0.9607727527618408,1
+1276,English Cocker Spaniel,English Cocker Spaniel,0.9748088121414185,1
+1277,English Cocker Spaniel,English Cocker Spaniel,0.9685335159301758,1
+1278,English Cocker Spaniel,English Cocker Spaniel,0.9734547138214111,1
+1279,English Cocker Spaniel,English Cocker Spaniel,0.9604873061180115,1
+1280,English Cocker Spaniel,English Cocker Spaniel,0.9517343044281006,1
+1281,English Cocker Spaniel,English Cocker Spaniel,0.9678905606269836,1
+1282,English Setter,English Setter,0.9653007388114929,1
+1283,English Setter,English Setter,0.978740394115448,1
+1284,English Setter,English Setter,0.9771741032600403,1
+1285,English Setter,English Setter,0.9142253398895264,1
+1286,English Setter,English Setter,0.9095945358276367,1
+1287,English Setter,English Setter,0.954936683177948,1
+1288,English Setter,English Setter,0.9768059253692627,1
+1289,English Setter,English Setter,0.9660121202468872,1
+1290,English Setter,English Setter,0.9612576365470886,1
+1291,English Setter,English Setter,0.9674409627914429,1
+1292,English Setter,English Setter,0.893010139465332,1
+1293,English Setter,English Setter,0.9378249645233154,1
+1294,English Setter,English Setter,0.6340301036834717,1
+1295,English Setter,English Setter,0.97145015001297,1
+1296,English Setter,English Setter,0.9145933389663696,1
+1297,English Setter,English Setter,0.9740257859230042,1
+1298,English Setter,English Setter,0.9567315578460693,1
+1299,English Setter,English Setter,0.968880295753479,1
+1300,English Setter,English Setter,0.9306380748748779,1
+1301,English Setter,English Setter,0.9593358039855957,1
+1302,English Setter,English Setter,0.979681134223938,1
+1303,English Setter,English Setter,0.9748390316963196,1
+1304,English Setter,English Setter,0.9588394165039062,1
+1305,English Setter,English Setter,0.9359349608421326,1
+1306,English Setter,English Setter,0.9680330157279968,1
+1307,English Setter,English Setter,0.9797596335411072,1
+1308,English Setter,English Setter,0.6169409155845642,1
+1309,English Setter,English Setter,0.9798459410667419,1
+1310,English Setter,English Setter,0.9813520312309265,1
+1311,English Setter,English Setter,0.5865599513053894,1
+1312,English Setter,English Setter,0.8613617420196533,1
+1313,English Setter,English Setter,0.670038104057312,1
+1314,English Setter,English Setter,0.4929990768432617,1
+1315,English Setter,English Setter,0.9258371591567993,1
+1316,English Setter,English Setter,0.9719794988632202,1
+1317,English Setter,English Setter,0.961571455001831,1
+1318,English Setter,English Setter,0.9705464839935303,1
+1319,English Setter,English Setter,0.9687440991401672,1
+1320,English Setter,English Setter,0.9503169059753418,1
+1321,English Setter,English Setter,0.9607135653495789,1
+1322,English Setter,English Setter,0.9772787690162659,1
+1323,English Setter,English Setter,0.9445144534111023,1
+1324,English Setter,English Setter,0.9770786166191101,1
+1325,English Setter,English Setter,0.971679151058197,1
+1326,English Setter,English Setter,0.9500102996826172,1
+1327,English Setter,English Setter,0.9751578569412231,1
+1328,English Setter,English Setter,0.9164257049560547,1
+1329,English Setter,English Setter,0.954417884349823,1
+1330,English Setter,English Setter,0.8786754012107849,1
+1331,English Setter,English Setter,0.958750307559967,1
+1332,English Setter,English Setter,0.9708076119422913,1
+1333,English Setter,English Setter,0.9774376153945923,1
+1334,English Setter,English Setter,0.9774182438850403,1
+1335,English Setter,English Setter,0.9760324954986572,1
+1336,English Setter,English Setter,0.9738001823425293,1
+1337,English Setter,English Setter,0.9297270178794861,1
+1338,English Setter,English Setter,0.6015540361404419,1
+1339,English Setter,English Setter,0.4755305349826813,1
+1340,English Setter,English Setter,0.97728031873703,1
+1341,English Setter,English Setter,0.9551271796226501,1
+1342,English Setter,English Setter,0.730320155620575,1
+1343,English Setter,English Setter,0.9459877610206604,1
+1344,English Setter,English Setter,0.9784455299377441,1
+1345,English Setter,English Setter,0.97735595703125,1
+1346,English Setter,English Setter,0.9621320366859436,1
+1347,English Setter,English Setter,0.9687437415122986,1
+1348,English Setter,English Setter,0.9621596336364746,1
+1349,English Setter,English Setter,0.7482532858848572,1
+1350,English Setter,English Setter,0.965861976146698,1
+1351,English Setter,English Setter,0.9705990552902222,1
+1352,English Setter,English Setter,0.8012915253639221,1
+1353,English Setter,English Setter,0.9370530843734741,1
+1354,English Setter,English Setter,0.9830657243728638,1
+1355,English Setter,English Setter,0.9387866854667664,1
+1356,English Setter,English Setter,0.9826710820198059,1
+1357,English Setter,English Setter,0.9662386775016785,1
+1358,English Setter,English Setter,0.9658879041671753,1
+1359,English Setter,English Setter,0.9685996770858765,1
+1360,English Setter,English Setter,0.8814215660095215,1
+1361,English Setter,English Setter,0.9789886474609375,1
+1362,English Setter,English Setter,0.9650471806526184,1
+1363,English Setter,English Setter,0.982505202293396,1
+1364,English Setter,English Setter,0.9724211692810059,1
+1365,English Setter,English Setter,0.8094713091850281,1
+1366,English Setter,English Setter,0.9583941102027893,1
+1367,English Setter,English Setter,0.9689465165138245,1
+1368,English Setter,English Setter,0.9457828998565674,1
+1369,English Setter,English Setter,0.9731719493865967,1
+1370,English Setter,English Setter,0.2498818039894104,1
+1371,English Setter,English Setter,0.970473051071167,1
+1372,English Setter,English Setter,0.8280134201049805,1
+1373,English Setter,English Setter,0.927731454372406,1
+1374,English Setter,English Setter,0.92911696434021,1
+1375,English Setter,English Setter,0.9320830702781677,1
+1376,English Setter,English Setter,0.9466363787651062,1
+1377,English Setter,English Setter,0.977905809879303,1
+1378,English Setter,English Setter,0.6115251779556274,1
+1379,English Setter,English Setter,0.9808182716369629,1
+1380,English Setter,English Setter,0.37111109495162964,1
+1381,English Setter,English Setter,0.9768728017807007,1
+1382,German Shorthaired,German Shorthaired,0.9734260439872742,1
+1383,German Shorthaired,German Shorthaired,0.9726408123970032,1
+1384,German Shorthaired,German Shorthaired,0.9780243635177612,1
+1385,German Shorthaired,German Shorthaired,0.9706315994262695,1
+1386,German Shorthaired,German Shorthaired,0.9712954759597778,1
+1387,German Shorthaired,German Shorthaired,0.986615002155304,1
+1388,German Shorthaired,German Shorthaired,0.9726524353027344,1
+1389,German Shorthaired,German Shorthaired,0.9827083945274353,1
+1390,German Shorthaired,German Shorthaired,0.979882538318634,1
+1391,German Shorthaired,German Shorthaired,0.9813053011894226,1
+1392,German Shorthaired,German Shorthaired,0.9012793302536011,1
+1393,German Shorthaired,German Shorthaired,0.9798159599304199,1
+1394,German Shorthaired,German Shorthaired,0.9809268712997437,1
+1395,German Shorthaired,German Shorthaired,0.9757187366485596,1
+1396,German Shorthaired,German Shorthaired,0.9552001953125,1
+1397,German Shorthaired,German Shorthaired,0.9798690676689148,1
+1398,German Shorthaired,German Shorthaired,0.9854937791824341,1
+1399,German Shorthaired,German Shorthaired,0.9788026809692383,1
+1400,German Shorthaired,German Shorthaired,0.9757653474807739,1
+1401,German Shorthaired,German Shorthaired,0.9779582619667053,1
+1402,German Shorthaired,German Shorthaired,0.9791224598884583,1
+1403,German Shorthaired,German Shorthaired,0.9694678783416748,1
+1404,German Shorthaired,German Shorthaired,0.8604394197463989,1
+1405,German Shorthaired,German Shorthaired,0.9529942274093628,1
+1406,German Shorthaired,German Shorthaired,0.6734883189201355,1
+1407,German Shorthaired,German Shorthaired,0.9766067862510681,1
+1408,German Shorthaired,German Shorthaired,0.978175163269043,1
+1409,German Shorthaired,German Shorthaired,0.9811843633651733,1
+1410,German Shorthaired,German Shorthaired,0.9817766547203064,1
+1411,German Shorthaired,German Shorthaired,0.9849916100502014,1
+1412,German Shorthaired,German Shorthaired,0.9846692681312561,1
+1413,German Shorthaired,German Shorthaired,0.9827479720115662,1
+1414,German Shorthaired,German Shorthaired,0.9785290956497192,1
+1415,German Shorthaired,German Shorthaired,0.9865460395812988,1
+1416,German Shorthaired,German Shorthaired,0.4514768719673157,1
+1417,German Shorthaired,German Shorthaired,0.7298126220703125,1
+1418,German Shorthaired,German Shorthaired,0.9853883385658264,1
+1419,German Shorthaired,German Shorthaired,0.9787161946296692,1
+1420,German Shorthaired,German Shorthaired,0.9835371375083923,1
+1421,German Shorthaired,German Shorthaired,0.9646400213241577,1
+1422,German Shorthaired,German Shorthaired,0.8130369782447815,1
+1423,German Shorthaired,German Shorthaired,0.9804931282997131,1
+1424,German Shorthaired,German Shorthaired,0.9222396612167358,1
+1425,German Shorthaired,German Shorthaired,0.9767658710479736,1
+1426,German Shorthaired,American Pit Bull Terrier,0.4686708450317383,0
+1427,German Shorthaired,German Shorthaired,0.9691820740699768,1
+1428,German Shorthaired,German Shorthaired,0.944163978099823,1
+1429,German Shorthaired,German Shorthaired,0.9726886749267578,1
+1430,German Shorthaired,German Shorthaired,0.9730330109596252,1
+1431,German Shorthaired,German Shorthaired,0.9846485257148743,1
+1432,German Shorthaired,German Shorthaired,0.9396170377731323,1
+1433,German Shorthaired,German Shorthaired,0.9649214148521423,1
+1434,German Shorthaired,German Shorthaired,0.9859806299209595,1
+1435,German Shorthaired,German Shorthaired,0.9578649997711182,1
+1436,German Shorthaired,German Shorthaired,0.9810802340507507,1
+1437,German Shorthaired,German Shorthaired,0.6910554766654968,1
+1438,German Shorthaired,German Shorthaired,0.9833161234855652,1
+1439,German Shorthaired,German Shorthaired,0.7774792909622192,1
+1440,German Shorthaired,German Shorthaired,0.9806060194969177,1
+1441,German Shorthaired,German Shorthaired,0.9592782258987427,1
+1442,German Shorthaired,German Shorthaired,0.9834755659103394,1
+1443,German Shorthaired,German Shorthaired,0.9808529019355774,1
+1444,German Shorthaired,German Shorthaired,0.9833602905273438,1
+1445,German Shorthaired,German Shorthaired,0.9785779714584351,1
+1446,German Shorthaired,German Shorthaired,0.979705274105072,1
+1447,German Shorthaired,German Shorthaired,0.9862788319587708,1
+1448,German Shorthaired,German Shorthaired,0.9690682888031006,1
+1449,German Shorthaired,German Shorthaired,0.9715617299079895,1
+1450,German Shorthaired,German Shorthaired,0.9823805093765259,1
+1451,German Shorthaired,German Shorthaired,0.9705725312232971,1
+1452,German Shorthaired,German Shorthaired,0.9764423966407776,1
+1453,German Shorthaired,German Shorthaired,0.9610384702682495,1
+1454,German Shorthaired,German Shorthaired,0.9485871195793152,1
+1455,German Shorthaired,German Shorthaired,0.9889505505561829,1
+1456,German Shorthaired,German Shorthaired,0.9770448207855225,1
+1457,German Shorthaired,German Shorthaired,0.9812538623809814,1
+1458,German Shorthaired,German Shorthaired,0.9872186183929443,1
+1459,German Shorthaired,German Shorthaired,0.9668166637420654,1
+1460,German Shorthaired,German Shorthaired,0.9803926348686218,1
+1461,German Shorthaired,German Shorthaired,0.980817437171936,1
+1462,German Shorthaired,German Shorthaired,0.9622324705123901,1
+1463,German Shorthaired,German Shorthaired,0.9744464755058289,1
+1464,German Shorthaired,German Shorthaired,0.979502260684967,1
+1465,German Shorthaired,German Shorthaired,0.9647571444511414,1
+1466,German Shorthaired,German Shorthaired,0.9719009399414062,1
+1467,German Shorthaired,German Shorthaired,0.9803953766822815,1
+1468,German Shorthaired,German Shorthaired,0.9857614040374756,1
+1469,German Shorthaired,German Shorthaired,0.982339084148407,1
+1470,German Shorthaired,German Shorthaired,0.933194100856781,1
+1471,German Shorthaired,German Shorthaired,0.9856428503990173,1
+1472,German Shorthaired,German Shorthaired,0.9806724190711975,1
+1473,German Shorthaired,German Shorthaired,0.9834650754928589,1
+1474,German Shorthaired,German Shorthaired,0.9720169305801392,1
+1475,German Shorthaired,German Shorthaired,0.9804409742355347,1
+1476,German Shorthaired,German Shorthaired,0.9818331599235535,1
+1477,German Shorthaired,German Shorthaired,0.9781485795974731,1
+1478,German Shorthaired,German Shorthaired,0.9746935963630676,1
+1479,German Shorthaired,German Shorthaired,0.9768837094306946,1
+1480,German Shorthaired,German Shorthaired,0.9563111066818237,1
+1481,German Shorthaired,German Shorthaired,0.9800223112106323,1
+1482,Great Pyrenees,Great Pyrenees,0.9620608687400818,1
+1483,Great Pyrenees,Great Pyrenees,0.6508581042289734,1
+1484,Great Pyrenees,Great Pyrenees,0.9814772009849548,1
+1485,Great Pyrenees,Great Pyrenees,0.6033262014389038,1
+1486,Great Pyrenees,Saint Bernard,0.7354936599731445,0
+1487,Great Pyrenees,Great Pyrenees,0.9497159123420715,1
+1488,Great Pyrenees,Great Pyrenees,0.7922758460044861,1
+1489,Great Pyrenees,Great Pyrenees,0.9301767945289612,1
+1490,Great Pyrenees,Great Pyrenees,0.9560149908065796,1
+1491,Great Pyrenees,Great Pyrenees,0.9762541055679321,1
+1492,Great Pyrenees,Great Pyrenees,0.9784843325614929,1
+1493,Great Pyrenees,Great Pyrenees,0.9430640935897827,1
+1494,Great Pyrenees,Great Pyrenees,0.9497331380844116,1
+1495,Great Pyrenees,Samoyed,0.5532214641571045,0
+1496,Great Pyrenees,Great Pyrenees,0.9706225395202637,1
+1497,Great Pyrenees,Great Pyrenees,0.9744631052017212,1
+1498,Great Pyrenees,Great Pyrenees,0.9129198789596558,1
+1499,Great Pyrenees,Great Pyrenees,0.9701485633850098,1
+1500,Great Pyrenees,Great Pyrenees,0.925877571105957,1
+1501,Great Pyrenees,Great Pyrenees,0.924190878868103,1
+1502,Great Pyrenees,Great Pyrenees,0.9534704089164734,1
+1503,Great Pyrenees,Great Pyrenees,0.8363202810287476,1
+1504,Great Pyrenees,Great Pyrenees,0.7209501266479492,1
+1505,Great Pyrenees,Great Pyrenees,0.9655832648277283,1
+1506,Great Pyrenees,Great Pyrenees,0.9314460754394531,1
+1507,Great Pyrenees,Great Pyrenees,0.9744458794593811,1
+1508,Great Pyrenees,Great Pyrenees,0.506646990776062,1
+1509,Great Pyrenees,Great Pyrenees,0.9773920774459839,1
+1510,Great Pyrenees,Great Pyrenees,0.9769834876060486,1
+1511,Great Pyrenees,Great Pyrenees,0.9614655375480652,1
+1512,Great Pyrenees,Great Pyrenees,0.6587463021278381,1
+1513,Great Pyrenees,Great Pyrenees,0.21278932690620422,1
+1514,Great Pyrenees,Great Pyrenees,0.9730841517448425,1
+1515,Great Pyrenees,Great Pyrenees,0.8698896765708923,1
+1516,Great Pyrenees,Great Pyrenees,0.9508761167526245,1
+1517,Great Pyrenees,Great Pyrenees,0.9664483070373535,1
+1518,Great Pyrenees,Great Pyrenees,0.8245661854743958,1
+1519,Great Pyrenees,Great Pyrenees,0.23730424046516418,1
+1520,Great Pyrenees,Great Pyrenees,0.9154128432273865,1
+1521,Great Pyrenees,Great Pyrenees,0.976856529712677,1
+1522,Great Pyrenees,Great Pyrenees,0.9618372917175293,1
+1523,Great Pyrenees,Great Pyrenees,0.9379820823669434,1
+1524,Great Pyrenees,Great Pyrenees,0.9777339100837708,1
+1525,Great Pyrenees,Great Pyrenees,0.9724733829498291,1
+1526,Great Pyrenees,Great Pyrenees,0.9474523067474365,1
+1527,Great Pyrenees,Great Pyrenees,0.9632405638694763,1
+1528,Great Pyrenees,Great Pyrenees,0.9574550986289978,1
+1529,Great Pyrenees,Great Pyrenees,0.9641682505607605,1
+1530,Great Pyrenees,Great Pyrenees,0.9729925990104675,1
+1531,Great Pyrenees,Great Pyrenees,0.7556282877922058,1
+1532,Great Pyrenees,Great Pyrenees,0.9604222178459167,1
+1533,Great Pyrenees,Great Pyrenees,0.9696605205535889,1
+1534,Great Pyrenees,Great Pyrenees,0.9610522389411926,1
+1535,Great Pyrenees,Great Pyrenees,0.9685173630714417,1
+1536,Great Pyrenees,Great Pyrenees,0.9707242846488953,1
+1537,Great Pyrenees,Great Pyrenees,0.9605306386947632,1
+1538,Great Pyrenees,Great Pyrenees,0.8772711753845215,1
+1539,Great Pyrenees,Great Pyrenees,0.9707513451576233,1
+1540,Great Pyrenees,Great Pyrenees,0.976357638835907,1
+1541,Great Pyrenees,Great Pyrenees,0.8806714415550232,1
+1542,Great Pyrenees,Great Pyrenees,0.9783521890640259,1
+1543,Great Pyrenees,Great Pyrenees,0.9711706638336182,1
+1544,Great Pyrenees,Great Pyrenees,0.9707766175270081,1
+1545,Great Pyrenees,Great Pyrenees,0.9645096063613892,1
+1546,Great Pyrenees,Great Pyrenees,0.9656478762626648,1
+1547,Great Pyrenees,Great Pyrenees,0.9773917198181152,1
+1548,Great Pyrenees,Great Pyrenees,0.9566609859466553,1
+1549,Great Pyrenees,Great Pyrenees,0.9730797410011292,1
+1550,Great Pyrenees,Great Pyrenees,0.9769699573516846,1
+1551,Great Pyrenees,Great Pyrenees,0.9753137230873108,1
+1552,Great Pyrenees,Great Pyrenees,0.9687540531158447,1
+1553,Great Pyrenees,Great Pyrenees,0.9755896925926208,1
+1554,Great Pyrenees,Great Pyrenees,0.9594820737838745,1
+1555,Great Pyrenees,Great Pyrenees,0.9733108282089233,1
+1556,Great Pyrenees,Great Pyrenees,0.9750994443893433,1
+1557,Great Pyrenees,Great Pyrenees,0.9653682708740234,1
+1558,Great Pyrenees,Great Pyrenees,0.9249467253684998,1
+1559,Great Pyrenees,Great Pyrenees,0.9546738266944885,1
+1560,Great Pyrenees,Great Pyrenees,0.9211848974227905,1
+1561,Great Pyrenees,Great Pyrenees,0.8216279745101929,1
+1562,Great Pyrenees,Great Pyrenees,0.946682870388031,1
+1563,Great Pyrenees,Great Pyrenees,0.8407381772994995,1
+1564,Great Pyrenees,Great Pyrenees,0.9810015559196472,1
+1565,Great Pyrenees,Great Pyrenees,0.9497528076171875,1
+1566,Great Pyrenees,Great Pyrenees,0.9313211441040039,1
+1567,Great Pyrenees,Great Pyrenees,0.9640812873840332,1
+1568,Great Pyrenees,Great Pyrenees,0.891018807888031,1
+1569,Great Pyrenees,Great Pyrenees,0.9805193543434143,1
+1570,Great Pyrenees,Great Pyrenees,0.9746895432472229,1
+1571,Great Pyrenees,Great Pyrenees,0.8987358212471008,1
+1572,Great Pyrenees,Great Pyrenees,0.7272986769676208,1
+1573,Great Pyrenees,Great Pyrenees,0.9805043339729309,1
+1574,Great Pyrenees,Great Pyrenees,0.8557865619659424,1
+1575,Great Pyrenees,Great Pyrenees,0.9795037508010864,1
+1576,Great Pyrenees,Great Pyrenees,0.9207563996315002,1
+1577,Great Pyrenees,Great Pyrenees,0.969901442527771,1
+1578,Great Pyrenees,Great Pyrenees,0.9379594922065735,1
+1579,Great Pyrenees,Great Pyrenees,0.9643552303314209,1
+1580,Great Pyrenees,Great Pyrenees,0.9744002819061279,1
+1581,Great Pyrenees,Great Pyrenees,0.9736218452453613,1
+1582,Havanese,Havanese,0.7388727068901062,1
+1583,Havanese,Havanese,0.9849187135696411,1
+1584,Havanese,Havanese,0.9840458631515503,1
+1585,Havanese,Havanese,0.9840143322944641,1
+1586,Havanese,Havanese,0.9101808667182922,1
+1587,Havanese,Havanese,0.972381055355072,1
+1588,Havanese,Havanese,0.980120837688446,1
+1589,Havanese,Havanese,0.9667473435401917,1
+1590,Havanese,Havanese,0.4937475025653839,1
+1591,Havanese,Havanese,0.9824537634849548,1
+1592,Havanese,Havanese,0.9767136573791504,1
+1593,Havanese,Havanese,0.9670558571815491,1
+1594,Havanese,Havanese,0.9654395580291748,1
+1595,Havanese,Havanese,0.8389292359352112,1
+1596,Havanese,Havanese,0.5026909708976746,1
+1597,Havanese,Havanese,0.914383053779602,1
+1598,Havanese,Scottish Terrier,0.5388976335525513,0
+1599,Havanese,Havanese,0.9649282693862915,1
+1600,Havanese,Havanese,0.9749433994293213,1
+1601,Havanese,Havanese,0.9693089723587036,1
+1602,Havanese,Havanese,0.9397299289703369,1
+1603,Havanese,Havanese,0.7815719842910767,1
+1604,Havanese,Havanese,0.8747478723526001,1
+1605,Havanese,Havanese,0.968183159828186,1
+1606,Havanese,Havanese,0.9809385538101196,1
+1607,Havanese,Havanese,0.9537268877029419,1
+1608,Havanese,Havanese,0.8042216897010803,1
+1609,Havanese,Havanese,0.9711544513702393,1
+1610,Havanese,Havanese,0.9779166579246521,1
+1611,Havanese,Havanese,0.9175078272819519,1
+1612,Havanese,Havanese,0.9347254037857056,1
+1613,Havanese,Havanese,0.9537280797958374,1
+1614,Havanese,Havanese,0.9718455076217651,1
+1615,Havanese,Havanese,0.9865743517875671,1
+1616,Havanese,Havanese,0.9416171312332153,1
+1617,Havanese,Havanese,0.9066206216812134,1
+1618,Havanese,Havanese,0.576434314250946,1
+1619,Havanese,Havanese,0.838703989982605,1
+1620,Havanese,Havanese,0.9726185202598572,1
+1621,Havanese,Havanese,0.9548824429512024,1
+1622,Havanese,Havanese,0.9742541909217834,1
+1623,Havanese,Havanese,0.966982364654541,1
+1624,Havanese,Havanese,0.5462803840637207,1
+1625,Havanese,Havanese,0.9788752794265747,1
+1626,Havanese,Havanese,0.9636328220367432,1
+1627,Havanese,Havanese,0.9558334946632385,1
+1628,Havanese,Havanese,0.970556914806366,1
+1629,Havanese,Havanese,0.9402138590812683,1
+1630,Havanese,Havanese,0.973368763923645,1
+1631,Havanese,Havanese,0.9665468335151672,1
+1632,Havanese,Havanese,0.968508780002594,1
+1633,Havanese,Havanese,0.9794304370880127,1
+1634,Havanese,Havanese,0.896149218082428,1
+1635,Havanese,Havanese,0.9704086184501648,1
+1636,Havanese,Havanese,0.9695676565170288,1
+1637,Havanese,Havanese,0.9778282642364502,1
+1638,Havanese,Havanese,0.8018277287483215,1
+1639,Havanese,Havanese,0.9671992659568787,1
+1640,Havanese,Havanese,0.9080134630203247,1
+1641,Havanese,Havanese,0.9666054248809814,1
+1642,Havanese,Havanese,0.9273467659950256,1
+1643,Havanese,Havanese,0.980583131313324,1
+1644,Havanese,Havanese,0.9741014242172241,1
+1645,Havanese,Havanese,0.952242374420166,1
+1646,Havanese,Havanese,0.9421872496604919,1
+1647,Havanese,Havanese,0.8654001951217651,1
+1648,Havanese,Havanese,0.975662112236023,1
+1649,Havanese,Havanese,0.9669883847236633,1
+1650,Havanese,Havanese,0.9102913737297058,1
+1651,Havanese,Havanese,0.9622406363487244,1
+1652,Havanese,Havanese,0.980496883392334,1
+1653,Havanese,Havanese,0.8635188341140747,1
+1654,Havanese,Havanese,0.8410016298294067,1
+1655,Havanese,Havanese,0.9680277705192566,1
+1656,Havanese,Havanese,0.9578330516815186,1
+1657,Havanese,Havanese,0.9633393883705139,1
+1658,Havanese,Havanese,0.9718066453933716,1
+1659,Havanese,Havanese,0.9806872010231018,1
+1660,Havanese,Havanese,0.9442927837371826,1
+1661,Havanese,Havanese,0.9470489025115967,1
+1662,Havanese,Havanese,0.949154257774353,1
+1663,Havanese,Havanese,0.9615235328674316,1
+1664,Havanese,Havanese,0.9804608225822449,1
+1665,Havanese,Havanese,0.9800660610198975,1
+1666,Havanese,Havanese,0.975828230381012,1
+1667,Havanese,Havanese,0.9571546912193298,1
+1668,Havanese,Havanese,0.9814342260360718,1
+1669,Havanese,Havanese,0.9861564636230469,1
+1670,Havanese,Havanese,0.9651291370391846,1
+1671,Havanese,Havanese,0.9434812664985657,1
+1672,Havanese,Havanese,0.9604024291038513,1
+1673,Havanese,Havanese,0.974279522895813,1
+1674,Havanese,Havanese,0.9395477175712585,1
+1675,Havanese,Havanese,0.9708883166313171,1
+1676,Havanese,Havanese,0.9802919030189514,1
+1677,Havanese,Havanese,0.9740414023399353,1
+1678,Havanese,Havanese,0.9821032285690308,1
+1679,Havanese,Havanese,0.9574036598205566,1
+1680,Havanese,Havanese,0.9851686954498291,1
+1681,Havanese,Havanese,0.9877882599830627,1
+1682,Japanese Chin,Japanese Chin,0.9764959216117859,1
+1683,Japanese Chin,Japanese Chin,0.9806304574012756,1
+1684,Japanese Chin,Japanese Chin,0.425700843334198,1
+1685,Japanese Chin,Japanese Chin,0.9783824682235718,1
+1686,Japanese Chin,Japanese Chin,0.9786800146102905,1
+1687,Japanese Chin,Japanese Chin,0.8428031206130981,1
+1688,Japanese Chin,Japanese Chin,0.9753707647323608,1
+1689,Japanese Chin,Japanese Chin,0.9574227929115295,1
+1690,Japanese Chin,Japanese Chin,0.9766663908958435,1
+1691,Japanese Chin,Japanese Chin,0.9827202558517456,1
+1692,Japanese Chin,Japanese Chin,0.9813011884689331,1
+1693,Japanese Chin,Japanese Chin,0.9835456609725952,1
+1694,Japanese Chin,Japanese Chin,0.9847713112831116,1
+1695,Japanese Chin,Japanese Chin,0.9816429018974304,1
+1696,Japanese Chin,Japanese Chin,0.9745373725891113,1
+1697,Japanese Chin,Japanese Chin,0.986137330532074,1
+1698,Japanese Chin,Japanese Chin,0.9806867241859436,1
+1699,Japanese Chin,Japanese Chin,0.9770293831825256,1
+1700,Japanese Chin,Japanese Chin,0.9816522002220154,1
+1701,Japanese Chin,Japanese Chin,0.9785690307617188,1
+1702,Japanese Chin,Japanese Chin,0.9823051691055298,1
+1703,Japanese Chin,Japanese Chin,0.9813521504402161,1
+1704,Japanese Chin,Japanese Chin,0.9755411148071289,1
+1705,Japanese Chin,Japanese Chin,0.9725147485733032,1
+1706,Japanese Chin,Japanese Chin,0.9643182158470154,1
+1707,Japanese Chin,Japanese Chin,0.9831386804580688,1
+1708,Japanese Chin,Japanese Chin,0.5064910650253296,1
+1709,Japanese Chin,Japanese Chin,0.8907933235168457,1
+1710,Japanese Chin,Japanese Chin,0.9797424674034119,1
+1711,Japanese Chin,Japanese Chin,0.9795316457748413,1
+1712,Japanese Chin,Japanese Chin,0.9652038812637329,1
+1713,Japanese Chin,Japanese Chin,0.9793872833251953,1
+1714,Japanese Chin,Japanese Chin,0.9769384264945984,1
+1715,Japanese Chin,Japanese Chin,0.9799903035163879,1
+1716,Japanese Chin,Japanese Chin,0.8606390953063965,1
+1717,Japanese Chin,Japanese Chin,0.977558434009552,1
+1718,Japanese Chin,Japanese Chin,0.9770523309707642,1
+1719,Japanese Chin,Japanese Chin,0.9780635833740234,1
+1720,Japanese Chin,Japanese Chin,0.9614098072052002,1
+1721,Japanese Chin,Japanese Chin,0.9804686307907104,1
+1722,Japanese Chin,Japanese Chin,0.9796480536460876,1
+1723,Japanese Chin,Japanese Chin,0.9763986468315125,1
+1724,Japanese Chin,Japanese Chin,0.9789314866065979,1
+1725,Japanese Chin,Japanese Chin,0.9820361733436584,1
+1726,Japanese Chin,Japanese Chin,0.9718546271324158,1
+1727,Japanese Chin,Japanese Chin,0.9765428900718689,1
+1728,Japanese Chin,Japanese Chin,0.9851660132408142,1
+1729,Japanese Chin,Japanese Chin,0.9796066880226135,1
+1730,Japanese Chin,Japanese Chin,0.9779515266418457,1
+1731,Japanese Chin,Japanese Chin,0.9701406359672546,1
+1732,Japanese Chin,Japanese Chin,0.978999137878418,1
+1733,Japanese Chin,Japanese Chin,0.9808275699615479,1
+1734,Japanese Chin,Japanese Chin,0.9738191962242126,1
+1735,Japanese Chin,Japanese Chin,0.9810478091239929,1
+1736,Japanese Chin,Japanese Chin,0.9774092435836792,1
+1737,Japanese Chin,Japanese Chin,0.9683954119682312,1
+1738,Japanese Chin,Japanese Chin,0.9782395958900452,1
+1739,Japanese Chin,Japanese Chin,0.9589695334434509,1
+1740,Japanese Chin,Japanese Chin,0.9867802262306213,1
+1741,Japanese Chin,Japanese Chin,0.9840863347053528,1
+1742,Japanese Chin,Japanese Chin,0.9795243144035339,1
+1743,Japanese Chin,Japanese Chin,0.9780921339988708,1
+1744,Japanese Chin,Japanese Chin,0.9805907607078552,1
+1745,Japanese Chin,Japanese Chin,0.9712429642677307,1
+1746,Japanese Chin,Japanese Chin,0.9845954179763794,1
+1747,Japanese Chin,Japanese Chin,0.9724035263061523,1
+1748,Japanese Chin,Japanese Chin,0.9167236685752869,1
+1749,Japanese Chin,Japanese Chin,0.9794225096702576,1
+1750,Japanese Chin,Japanese Chin,0.9816972613334656,1
+1751,Japanese Chin,Japanese Chin,0.9741540551185608,1
+1752,Japanese Chin,Japanese Chin,0.9695843458175659,1
+1753,Japanese Chin,Japanese Chin,0.9838162660598755,1
+1754,Japanese Chin,Japanese Chin,0.9790559411048889,1
+1755,Japanese Chin,Japanese Chin,0.9706107378005981,1
+1756,Japanese Chin,Japanese Chin,0.9670570492744446,1
+1757,Japanese Chin,Japanese Chin,0.9850097298622131,1
+1758,Japanese Chin,Japanese Chin,0.9783340692520142,1
+1759,Japanese Chin,Japanese Chin,0.9810774922370911,1
+1760,Japanese Chin,Japanese Chin,0.9661054015159607,1
+1761,Japanese Chin,Japanese Chin,0.9819625020027161,1
+1762,Japanese Chin,Pomeranian,0.5397839546203613,0
+1763,Japanese Chin,Japanese Chin,0.9775462746620178,1
+1764,Japanese Chin,Japanese Chin,0.9826751947402954,1
+1765,Japanese Chin,Japanese Chin,0.9461812376976013,1
+1766,Japanese Chin,Japanese Chin,0.982890784740448,1
+1767,Japanese Chin,Japanese Chin,0.9770553112030029,1
+1768,Japanese Chin,Japanese Chin,0.5280041694641113,1
+1769,Japanese Chin,Japanese Chin,0.5350648164749146,1
+1770,Japanese Chin,Japanese Chin,0.9361366033554077,1
+1771,Japanese Chin,Japanese Chin,0.9779759049415588,1
+1772,Japanese Chin,Japanese Chin,0.9742367267608643,1
+1773,Japanese Chin,Japanese Chin,0.8535252809524536,1
+1774,Japanese Chin,Japanese Chin,0.9709958434104919,1
+1775,Japanese Chin,Japanese Chin,0.968815803527832,1
+1776,Japanese Chin,Japanese Chin,0.9779559373855591,1
+1777,Japanese Chin,Japanese Chin,0.9742900133132935,1
+1778,Japanese Chin,Japanese Chin,0.8036518692970276,1
+1779,Japanese Chin,Japanese Chin,0.9553688764572144,1
+1780,Japanese Chin,Japanese Chin,0.9796648025512695,1
+1781,Japanese Chin,Japanese Chin,0.9848827719688416,1
+1782,Keeshond,Keeshond,0.9750246405601501,1
+1783,Keeshond,Keeshond,0.9690952897071838,1
+1784,Keeshond,Keeshond,0.9581342339515686,1
+1785,Keeshond,Keeshond,0.9731819033622742,1
+1786,Keeshond,Pomeranian,0.577764630317688,0
+1787,Keeshond,Keeshond,0.9719209671020508,1
+1788,Keeshond,Keeshond,0.9817372560501099,1
+1789,Keeshond,Keeshond,0.9700681567192078,1
+1790,Keeshond,Keeshond,0.9762749075889587,1
+1791,Keeshond,Keeshond,0.9582013487815857,1
+1792,Keeshond,Keeshond,0.8368299603462219,1
+1793,Keeshond,Keeshond,0.9794601202011108,1
+1794,Keeshond,Keeshond,0.9481590986251831,1
+1795,Keeshond,Keeshond,0.9776516556739807,1
+1796,Keeshond,Keeshond,0.9796614646911621,1
+1797,Keeshond,Keeshond,0.9742558598518372,1
+1798,Keeshond,Keeshond,0.9573743343353271,1
+1799,Keeshond,Keeshond,0.9526026248931885,1
+1800,Keeshond,Keeshond,0.9619206786155701,1
+1801,Keeshond,Keeshond,0.9707362055778503,1
+1802,Keeshond,Keeshond,0.9483456015586853,1
+1803,Keeshond,Keeshond,0.9433382749557495,1
+1804,Keeshond,Keeshond,0.975918173789978,1
+1805,Keeshond,Keeshond,0.9809136986732483,1
+1806,Keeshond,Keeshond,0.3258984088897705,1
+1807,Keeshond,Keeshond,0.8844499588012695,1
+1808,Keeshond,Keeshond,0.8469666838645935,1
+1809,Keeshond,Keeshond,0.9721049666404724,1
+1810,Keeshond,Keeshond,0.9780241250991821,1
+1811,Keeshond,Keeshond,0.9776696562767029,1
+1812,Keeshond,Keeshond,0.968013346195221,1
+1813,Keeshond,Keeshond,0.9315220713615417,1
+1814,Keeshond,Keeshond,0.9656453132629395,1
+1815,Keeshond,Keeshond,0.9816682934761047,1
+1816,Keeshond,Keeshond,0.9738771915435791,1
+1817,Keeshond,Keeshond,0.975345253944397,1
+1818,Keeshond,Keeshond,0.975121796131134,1
+1819,Keeshond,Keeshond,0.9660204648971558,1
+1820,Keeshond,Keeshond,0.9414963126182556,1
+1821,Keeshond,Keeshond,0.9754886031150818,1
+1822,Keeshond,Keeshond,0.9668089747428894,1
+1823,Keeshond,Keeshond,0.9698463082313538,1
+1824,Keeshond,Keeshond,0.97505784034729,1
+1825,Keeshond,Keeshond,0.9756428003311157,1
+1826,Keeshond,Keeshond,0.9588660597801208,1
+1827,Keeshond,Pomeranian,0.8807979822158813,0
+1828,Keeshond,Keeshond,0.9666556715965271,1
+1829,Keeshond,Keeshond,0.9732787609100342,1
+1830,Keeshond,Keeshond,0.978133499622345,1
+1831,Keeshond,Keeshond,0.9777213931083679,1
+1832,Keeshond,Keeshond,0.9755544066429138,1
+1833,Keeshond,Keeshond,0.970514714717865,1
+1834,Keeshond,Keeshond,0.9627984762191772,1
+1835,Keeshond,Keeshond,0.9721128940582275,1
+1836,Keeshond,Keeshond,0.9758533239364624,1
+1837,Keeshond,Keeshond,0.9574084281921387,1
+1838,Keeshond,Keeshond,0.9703426957130432,1
+1839,Keeshond,Keeshond,0.9792740941047668,1
+1840,Keeshond,Keeshond,0.9782935380935669,1
+1841,Keeshond,Keeshond,0.9715737700462341,1
+1842,Keeshond,Keeshond,0.9649686813354492,1
+1843,Keeshond,Keeshond,0.9724718332290649,1
+1844,Keeshond,Keeshond,0.9659151434898376,1
+1845,Keeshond,Keeshond,0.9787805080413818,1
+1846,Keeshond,Keeshond,0.9784276485443115,1
+1847,Keeshond,Keeshond,0.9622613787651062,1
+1848,Keeshond,Keeshond,0.9768146872520447,1
+1849,Keeshond,Keeshond,0.9608286619186401,1
+1850,Keeshond,Keeshond,0.9587003588676453,1
+1851,Keeshond,Keeshond,0.9420570135116577,1
+1852,Keeshond,Keeshond,0.6921879053115845,1
+1853,Keeshond,Keeshond,0.7332900762557983,1
+1854,Keeshond,Keeshond,0.9758245944976807,1
+1855,Keeshond,Keeshond,0.9743203520774841,1
+1856,Keeshond,Keeshond,0.8622139692306519,1
+1857,Keeshond,Keeshond,0.9777440428733826,1
+1858,Keeshond,Keeshond,0.9759851694107056,1
+1859,Keeshond,Keeshond,0.3046956956386566,1
+1860,Keeshond,Keeshond,0.9684837460517883,1
+1861,Keeshond,Keeshond,0.974653959274292,1
+1862,Keeshond,Keeshond,0.9757920503616333,1
+1863,Keeshond,Keeshond,0.9736543893814087,1
+1864,Keeshond,Keeshond,0.9677194356918335,1
+1865,Keeshond,Keeshond,0.9657453298568726,1
+1866,Keeshond,Keeshond,0.9614585041999817,1
+1867,Keeshond,Keeshond,0.9770088791847229,1
+1868,Keeshond,Keeshond,0.9778470993041992,1
+1869,Keeshond,Keeshond,0.9728378653526306,1
+1870,Keeshond,Keeshond,0.9783340692520142,1
+1871,Keeshond,Keeshond,0.9587165713310242,1
+1872,Keeshond,Keeshond,0.9518528580665588,1
+1873,Keeshond,Keeshond,0.9737823605537415,1
+1874,Keeshond,Keeshond,0.9840370416641235,1
+1875,Keeshond,Keeshond,0.9801299571990967,1
+1876,Keeshond,Keeshond,0.9378010630607605,1
+1877,Keeshond,Keeshond,0.9720593690872192,1
+1878,Keeshond,Keeshond,0.946698009967804,1
+1879,Keeshond,Keeshond,0.9714716076850891,1
+1880,Keeshond,Keeshond,0.9739149212837219,1
+1881,Leonberger,Leonberger,0.8873212337493896,1
+1882,Leonberger,Leonberger,0.9590280652046204,1
+1883,Leonberger,Leonberger,0.7642263770103455,1
+1884,Leonberger,Leonberger,0.9664644598960876,1
+1885,Leonberger,Leonberger,0.9526071548461914,1
+1886,Leonberger,Leonberger,0.9678949117660522,1
+1887,Leonberger,Leonberger,0.9743916392326355,1
+1888,Leonberger,Leonberger,0.9596024751663208,1
+1889,Leonberger,Leonberger,0.9689319729804993,1
+1890,Leonberger,Leonberger,0.9732551574707031,1
+1891,Leonberger,Leonberger,0.9756588935852051,1
+1892,Leonberger,Leonberger,0.9677783846855164,1
+1893,Leonberger,Leonberger,0.870255708694458,1
+1894,Leonberger,Leonberger,0.9763056039810181,1
+1895,Leonberger,Leonberger,0.9723793864250183,1
+1896,Leonberger,Leonberger,0.8813216686248779,1
+1897,Leonberger,Leonberger,0.9579010009765625,1
+1898,Leonberger,Leonberger,0.9710150957107544,1
+1899,Leonberger,Leonberger,0.9747312068939209,1
+1900,Leonberger,Leonberger,0.9757382273674011,1
+1901,Leonberger,Leonberger,0.9783515334129333,1
+1902,Leonberger,Leonberger,0.9699169397354126,1
+1903,Leonberger,Leonberger,0.9770358204841614,1
+1904,Leonberger,English Cocker Spaniel,0.12057644128799438,0
+1905,Leonberger,Leonberger,0.9729710221290588,1
+1906,Leonberger,Leonberger,0.9408972263336182,1
+1907,Leonberger,Leonberger,0.975888192653656,1
+1908,Leonberger,Leonberger,0.9793871641159058,1
+1909,Leonberger,Leonberger,0.9773730039596558,1
+1910,Leonberger,Leonberger,0.9815455079078674,1
+1911,Leonberger,Leonberger,0.9626088738441467,1
+1912,Leonberger,Leonberger,0.9547803997993469,1
+1913,Leonberger,Leonberger,0.9695983529090881,1
+1914,Leonberger,Leonberger,0.9480950832366943,1
+1915,Leonberger,Leonberger,0.9712334275245667,1
+1916,Leonberger,Leonberger,0.9752723574638367,1
+1917,Leonberger,Leonberger,0.931076169013977,1
+1918,Leonberger,Leonberger,0.9816006422042847,1
+1919,Leonberger,Leonberger,0.977920413017273,1
+1920,Leonberger,Leonberger,0.9743461608886719,1
+1921,Leonberger,Leonberger,0.9730514883995056,1
+1922,Leonberger,Leonberger,0.9270343780517578,1
+1923,Leonberger,Leonberger,0.9777566194534302,1
+1924,Leonberger,Leonberger,0.9772689342498779,1
+1925,Leonberger,Leonberger,0.9775474071502686,1
+1926,Leonberger,Leonberger,0.9774872660636902,1
+1927,Leonberger,Leonberger,0.9639459848403931,1
+1928,Leonberger,Leonberger,0.9648178815841675,1
+1929,Leonberger,Leonberger,0.9789237380027771,1
+1930,Leonberger,Leonberger,0.9739879965782166,1
+1931,Leonberger,Leonberger,0.9680202603340149,1
+1932,Leonberger,Leonberger,0.9734808206558228,1
+1933,Leonberger,Leonberger,0.9748901724815369,1
+1934,Leonberger,Leonberger,0.9755227565765381,1
+1935,Leonberger,Leonberger,0.6606523394584656,1
+1936,Leonberger,Leonberger,0.9639676213264465,1
+1937,Leonberger,Leonberger,0.9695433974266052,1
+1938,Leonberger,Leonberger,0.89383465051651,1
+1939,Leonberger,Leonberger,0.9647830128669739,1
+1940,Leonberger,Leonberger,0.9738556742668152,1
+1941,Leonberger,Leonberger,0.9707903265953064,1
+1942,Leonberger,Leonberger,0.9633532166481018,1
+1943,Leonberger,Leonberger,0.97905033826828,1
+1944,Leonberger,Leonberger,0.9563522338867188,1
+1945,Leonberger,Leonberger,0.9809712767601013,1
+1946,Leonberger,Leonberger,0.9660964608192444,1
+1947,Leonberger,Leonberger,0.9552804231643677,1
+1948,Leonberger,Leonberger,0.936314046382904,1
+1949,Leonberger,Leonberger,0.9702509045600891,1
+1950,Leonberger,Leonberger,0.9792277216911316,1
+1951,Leonberger,Leonberger,0.1334991455078125,1
+1952,Leonberger,Leonberger,0.9791228771209717,1
+1953,Leonberger,Leonberger,0.9727979302406311,1
+1954,Leonberger,Leonberger,0.7559394836425781,1
+1955,Leonberger,Leonberger,0.9717491269111633,1
+1956,Leonberger,Leonberger,0.9731783866882324,1
+1957,Leonberger,Leonberger,0.9548918008804321,1
+1958,Leonberger,Leonberger,0.9784237742424011,1
+1959,Leonberger,Leonberger,0.9548337459564209,1
+1960,Leonberger,Leonberger,0.954271674156189,1
+1961,Leonberger,Leonberger,0.9470856785774231,1
+1962,Leonberger,Leonberger,0.9672660231590271,1
+1963,Leonberger,Leonberger,0.9654491543769836,1
+1964,Leonberger,Leonberger,0.9754385948181152,1
+1965,Leonberger,Leonberger,0.9650278687477112,1
+1966,Leonberger,Leonberger,0.9730701446533203,1
+1967,Leonberger,Leonberger,0.9711166024208069,1
+1968,Leonberger,Leonberger,0.9721792340278625,1
+1969,Leonberger,Leonberger,0.9633025527000427,1
+1970,Leonberger,Leonberger,0.9362005591392517,1
+1971,Leonberger,Leonberger,0.977543294429779,1
+1972,Leonberger,Leonberger,0.9685236215591431,1
+1973,Leonberger,Leonberger,0.951436460018158,1
+1974,Leonberger,Leonberger,0.9452346563339233,1
+1975,Leonberger,Leonberger,0.975996196269989,1
+1976,Leonberger,Leonberger,0.9607749581336975,1
+1977,Leonberger,Leonberger,0.9700968861579895,1
+1978,Leonberger,Leonberger,0.9465082287788391,1
+1979,Leonberger,Leonberger,0.7870721817016602,1
+1980,Leonberger,Leonberger,0.9813117384910583,1
+1981,Maine Coon,Maine Coon,0.9319292306900024,1
+1982,Maine Coon,Maine Coon,0.9565942287445068,1
+1983,Maine Coon,Maine Coon,0.9526471495628357,1
+1984,Maine Coon,Maine Coon,0.953978955745697,1
+1985,Maine Coon,Ragdoll,0.22883853316307068,0
+1986,Maine Coon,Maine Coon,0.9102445244789124,1
+1987,Maine Coon,Maine Coon,0.9654877185821533,1
+1988,Maine Coon,Maine Coon,0.9399369359016418,1
+1989,Maine Coon,Bengal,0.9125462770462036,0
+1990,Maine Coon,Maine Coon,0.7310864925384521,1
+1991,Maine Coon,Maine Coon,0.9594908952713013,1
+1992,Maine Coon,Maine Coon,0.8896047472953796,1
+1993,Maine Coon,Maine Coon,0.899377703666687,1
+1994,Maine Coon,Bombay,0.2003782093524933,0
+1995,Maine Coon,Maine Coon,0.9450339674949646,1
+1996,Maine Coon,Maine Coon,0.9649680256843567,1
+1997,Maine Coon,Bengal,0.8789267539978027,0
+1998,Maine Coon,Maine Coon,0.9604008793830872,1
+1999,Maine Coon,Maine Coon,0.9022740721702576,1
+2000,Maine Coon,Maine Coon,0.9581253528594971,1
+2001,Maine Coon,Maine Coon,0.9700801372528076,1
+2002,Maine Coon,Maine Coon,0.8510176539421082,1
+2003,Maine Coon,Maine Coon,0.9624305367469788,1
+2004,Maine Coon,Maine Coon,0.9255186915397644,1
+2005,Maine Coon,Maine Coon,0.8398824334144592,1
+2006,Maine Coon,Maine Coon,0.967257559299469,1
+2007,Maine Coon,Maine Coon,0.9423373341560364,1
+2008,Maine Coon,Maine Coon,0.9526862502098083,1
+2009,Maine Coon,Maine Coon,0.9558951258659363,1
+2010,Maine Coon,Maine Coon,0.9801366329193115,1
+2011,Maine Coon,Maine Coon,0.9401772022247314,1
+2012,Maine Coon,Maine Coon,0.9731236696243286,1
+2013,Maine Coon,Maine Coon,0.9840807318687439,1
+2014,Maine Coon,Maine Coon,0.9444882869720459,1
+2015,Maine Coon,Maine Coon,0.8748273849487305,1
+2016,Maine Coon,Maine Coon,0.9777768850326538,1
+2017,Maine Coon,Maine Coon,0.9785895943641663,1
+2018,Maine Coon,Maine Coon,0.9579031467437744,1
+2019,Maine Coon,Maine Coon,0.9800174236297607,1
+2020,Maine Coon,Maine Coon,0.9754415154457092,1
+2021,Maine Coon,Maine Coon,0.710603654384613,1
+2022,Maine Coon,Maine Coon,0.9767165184020996,1
+2023,Maine Coon,Maine Coon,0.9797433018684387,1
+2024,Maine Coon,Maine Coon,0.9558030366897583,1
+2025,Maine Coon,Maine Coon,0.7722643613815308,1
+2026,Maine Coon,Maine Coon,0.9851298332214355,1
+2027,Maine Coon,Maine Coon,0.962997555732727,1
+2028,Maine Coon,Maine Coon,0.9719328880310059,1
+2029,Maine Coon,Maine Coon,0.8243082761764526,1
+2030,Maine Coon,Maine Coon,0.9420063495635986,1
+2031,Maine Coon,Maine Coon,0.9405635595321655,1
+2032,Maine Coon,Maine Coon,0.9538329839706421,1
+2033,Maine Coon,Maine Coon,0.5406409502029419,1
+2034,Maine Coon,Maine Coon,0.9754330515861511,1
+2035,Maine Coon,Maine Coon,0.9464057087898254,1
+2036,Maine Coon,Maine Coon,0.9113670587539673,1
+2037,Maine Coon,Maine Coon,0.9269908666610718,1
+2038,Maine Coon,Maine Coon,0.9056154489517212,1
+2039,Maine Coon,Maine Coon,0.9701765179634094,1
+2040,Maine Coon,Maine Coon,0.9763554930686951,1
+2041,Maine Coon,Maine Coon,0.9763126373291016,1
+2042,Maine Coon,Maine Coon,0.9805518984794617,1
+2043,Maine Coon,Maine Coon,0.8353406190872192,1
+2044,Maine Coon,Maine Coon,0.5403839945793152,1
+2045,Maine Coon,Maine Coon,0.9434919953346252,1
+2046,Maine Coon,Maine Coon,0.9725010991096497,1
+2047,Maine Coon,Maine Coon,0.9763423800468445,1
+2048,Maine Coon,Maine Coon,0.9808972477912903,1
+2049,Maine Coon,Maine Coon,0.9725673198699951,1
+2050,Maine Coon,Maine Coon,0.9713395833969116,1
+2051,Maine Coon,Maine Coon,0.6842549443244934,1
+2052,Maine Coon,Maine Coon,0.8135589361190796,1
+2053,Maine Coon,Maine Coon,0.9668611288070679,1
+2054,Maine Coon,Maine Coon,0.9067627191543579,1
+2055,Maine Coon,Maine Coon,0.9486054182052612,1
+2056,Maine Coon,Maine Coon,0.970892608165741,1
+2057,Maine Coon,Maine Coon,0.9736948609352112,1
+2058,Maine Coon,Maine Coon,0.9568893909454346,1
+2059,Maine Coon,Maine Coon,0.5240350961685181,1
+2060,Maine Coon,Maine Coon,0.9816898107528687,1
+2061,Maine Coon,Maine Coon,0.8902357816696167,1
+2062,Maine Coon,Maine Coon,0.9732369780540466,1
+2063,Maine Coon,Maine Coon,0.9672594666481018,1
+2064,Maine Coon,Maine Coon,0.8973986506462097,1
+2065,Maine Coon,Maine Coon,0.9768304824829102,1
+2066,Maine Coon,Maine Coon,0.967352032661438,1
+2067,Maine Coon,Maine Coon,0.9460828304290771,1
+2068,Maine Coon,Maine Coon,0.8006705045700073,1
+2069,Maine Coon,Maine Coon,0.96748948097229,1
+2070,Maine Coon,Maine Coon,0.4543962776660919,1
+2071,Maine Coon,Maine Coon,0.9752113223075867,1
+2072,Maine Coon,Maine Coon,0.9697470664978027,1
+2073,Maine Coon,Maine Coon,0.9621924161911011,1
+2074,Maine Coon,Maine Coon,0.928869366645813,1
+2075,Maine Coon,Maine Coon,0.8963519930839539,1
+2076,Maine Coon,Maine Coon,0.9221531748771667,1
+2077,Maine Coon,Maine Coon,0.8108036518096924,1
+2078,Maine Coon,Maine Coon,0.22726333141326904,1
+2079,Maine Coon,Maine Coon,0.9695898294448853,1
+2080,Maine Coon,Maine Coon,0.9570164680480957,1
+2081,Miniature Pinscher,Miniature Pinscher,0.9737098813056946,1
+2082,Miniature Pinscher,Chihuahua,0.6248539686203003,0
+2083,Miniature Pinscher,Miniature Pinscher,0.9520387649536133,1
+2084,Miniature Pinscher,Miniature Pinscher,0.4847923815250397,1
+2085,Miniature Pinscher,Miniature Pinscher,0.955096423625946,1
+2086,Miniature Pinscher,Miniature Pinscher,0.9714189767837524,1
+2087,Miniature Pinscher,Miniature Pinscher,0.9630048274993896,1
+2088,Miniature Pinscher,Miniature Pinscher,0.8142783045768738,1
+2089,Miniature Pinscher,Miniature Pinscher,0.9807384610176086,1
+2090,Miniature Pinscher,Miniature Pinscher,0.9645164608955383,1
+2091,Miniature Pinscher,Miniature Pinscher,0.9272570610046387,1
+2092,Miniature Pinscher,Miniature Pinscher,0.9570301175117493,1
+2093,Miniature Pinscher,Miniature Pinscher,0.9645918607711792,1
+2094,Miniature Pinscher,Miniature Pinscher,0.4793736934661865,1
+2095,Miniature Pinscher,Miniature Pinscher,0.7934438586235046,1
+2096,Miniature Pinscher,Miniature Pinscher,0.9736402630805969,1
+2097,Miniature Pinscher,Miniature Pinscher,0.970538318157196,1
+2098,Miniature Pinscher,Miniature Pinscher,0.9757503867149353,1
+2099,Miniature Pinscher,Miniature Pinscher,0.9705070853233337,1
+2100,Miniature Pinscher,Miniature Pinscher,0.9753274321556091,1
+2101,Miniature Pinscher,Miniature Pinscher,0.9627993702888489,1
+2102,Miniature Pinscher,Miniature Pinscher,0.9047616720199585,1
+2103,Miniature Pinscher,Miniature Pinscher,0.9726731181144714,1
+2104,Miniature Pinscher,Miniature Pinscher,0.9740515351295471,1
+2105,Miniature Pinscher,Miniature Pinscher,0.9668529629707336,1
+2106,Miniature Pinscher,Miniature Pinscher,0.9685211777687073,1
+2107,Miniature Pinscher,Miniature Pinscher,0.9264927506446838,1
+2108,Miniature Pinscher,Miniature Pinscher,0.9574674367904663,1
+2109,Miniature Pinscher,Miniature Pinscher,0.9820801019668579,1
+2110,Miniature Pinscher,Miniature Pinscher,0.9656230807304382,1
+2111,Miniature Pinscher,Miniature Pinscher,0.9757580161094666,1
+2112,Miniature Pinscher,Staffordshire Bull Terrier,0.5373256206512451,0
+2113,Miniature Pinscher,Miniature Pinscher,0.9638134241104126,1
+2114,Miniature Pinscher,Miniature Pinscher,0.8664083480834961,1
+2115,Miniature Pinscher,Miniature Pinscher,0.9650672674179077,1
+2116,Miniature Pinscher,Miniature Pinscher,0.9802583456039429,1
+2117,Miniature Pinscher,Miniature Pinscher,0.6044052243232727,1
+2118,Miniature Pinscher,Sphynx,0.5003936886787415,0
+2119,Miniature Pinscher,Miniature Pinscher,0.8835813403129578,1
+2120,Miniature Pinscher,Miniature Pinscher,0.3601406216621399,1
+2121,Miniature Pinscher,Miniature Pinscher,0.9644842743873596,1
+2122,Miniature Pinscher,Miniature Pinscher,0.9358747005462646,1
+2123,Miniature Pinscher,Miniature Pinscher,0.9783768653869629,1
+2124,Miniature Pinscher,Miniature Pinscher,0.8916524052619934,1
+2125,Miniature Pinscher,Miniature Pinscher,0.980494499206543,1
+2126,Miniature Pinscher,Miniature Pinscher,0.9769778251647949,1
+2127,Miniature Pinscher,Miniature Pinscher,0.9421995282173157,1
+2128,Miniature Pinscher,Miniature Pinscher,0.3223032057285309,1
+2129,Miniature Pinscher,Miniature Pinscher,0.9759663939476013,1
+2130,Miniature Pinscher,Miniature Pinscher,0.9818651080131531,1
+2131,Miniature Pinscher,Miniature Pinscher,0.9452576041221619,1
+2132,Miniature Pinscher,Miniature Pinscher,0.977957546710968,1
+2133,Miniature Pinscher,Miniature Pinscher,0.9552856683731079,1
+2134,Miniature Pinscher,Miniature Pinscher,0.9397804141044617,1
+2135,Miniature Pinscher,Miniature Pinscher,0.9317132234573364,1
+2136,Miniature Pinscher,Miniature Pinscher,0.812344491481781,1
+2137,Miniature Pinscher,Miniature Pinscher,0.9680716395378113,1
+2138,Miniature Pinscher,Miniature Pinscher,0.9827289581298828,1
+2139,Miniature Pinscher,Miniature Pinscher,0.9704117774963379,1
+2140,Miniature Pinscher,Miniature Pinscher,0.9623234272003174,1
+2141,Miniature Pinscher,Miniature Pinscher,0.9744964838027954,1
+2142,Miniature Pinscher,Miniature Pinscher,0.9810013175010681,1
+2143,Miniature Pinscher,Miniature Pinscher,0.9755709767341614,1
+2144,Miniature Pinscher,Miniature Pinscher,0.9410409331321716,1
+2145,Miniature Pinscher,Miniature Pinscher,0.9551897048950195,1
+2146,Miniature Pinscher,Miniature Pinscher,0.9283573031425476,1
+2147,Miniature Pinscher,Miniature Pinscher,0.9756770730018616,1
+2148,Miniature Pinscher,Miniature Pinscher,0.9780882596969604,1
+2149,Miniature Pinscher,Miniature Pinscher,0.6078516840934753,1
+2150,Miniature Pinscher,Miniature Pinscher,0.9645106792449951,1
+2151,Miniature Pinscher,Miniature Pinscher,0.9661694765090942,1
+2152,Miniature Pinscher,Miniature Pinscher,0.9590234756469727,1
+2153,Miniature Pinscher,Miniature Pinscher,0.973466157913208,1
+2154,Miniature Pinscher,Boxer,0.753861665725708,0
+2155,Miniature Pinscher,Miniature Pinscher,0.9544644951820374,1
+2156,Miniature Pinscher,Miniature Pinscher,0.9621570706367493,1
+2157,Miniature Pinscher,Miniature Pinscher,0.9362951517105103,1
+2158,Miniature Pinscher,Miniature Pinscher,0.8147258758544922,1
+2159,Miniature Pinscher,Miniature Pinscher,0.9627633094787598,1
+2160,Miniature Pinscher,Boxer,0.33977481722831726,0
+2161,Miniature Pinscher,Miniature Pinscher,0.9554290771484375,1
+2162,Miniature Pinscher,Miniature Pinscher,0.866020679473877,1
+2163,Miniature Pinscher,Miniature Pinscher,0.854472815990448,1
+2164,Miniature Pinscher,Miniature Pinscher,0.8173495531082153,1
+2165,Miniature Pinscher,Miniature Pinscher,0.7796297073364258,1
+2166,Miniature Pinscher,Miniature Pinscher,0.8905608057975769,1
+2167,Miniature Pinscher,Miniature Pinscher,0.8592084646224976,1
+2168,Miniature Pinscher,Miniature Pinscher,0.9530431032180786,1
+2169,Miniature Pinscher,Miniature Pinscher,0.9772379994392395,1
+2170,Miniature Pinscher,Miniature Pinscher,0.8893122673034668,1
+2171,Miniature Pinscher,Miniature Pinscher,0.9689000844955444,1
+2172,Miniature Pinscher,Miniature Pinscher,0.9778406023979187,1
+2173,Miniature Pinscher,Miniature Pinscher,0.8177878260612488,1
+2174,Miniature Pinscher,Miniature Pinscher,0.8582074642181396,1
+2175,Miniature Pinscher,Miniature Pinscher,0.9361500144004822,1
+2176,Miniature Pinscher,Miniature Pinscher,0.9093608856201172,1
+2177,Miniature Pinscher,Miniature Pinscher,0.9565273523330688,1
+2178,Miniature Pinscher,Miniature Pinscher,0.9433205127716064,1
+2179,Miniature Pinscher,Miniature Pinscher,0.8392863869667053,1
+2180,Miniature Pinscher,Chihuahua,0.672570526599884,0
+2181,Newfoundland,Newfoundland,0.9749393463134766,1
+2182,Newfoundland,Newfoundland,0.972794234752655,1
+2183,Newfoundland,Newfoundland,0.9568443894386292,1
+2184,Newfoundland,Newfoundland,0.9714421629905701,1
+2185,Newfoundland,Newfoundland,0.9775152802467346,1
+2186,Newfoundland,Newfoundland,0.9820002913475037,1
+2187,Newfoundland,Newfoundland,0.5778027176856995,1
+2188,Newfoundland,Newfoundland,0.9818682670593262,1
+2189,Newfoundland,Newfoundland,0.9013872146606445,1
+2190,Newfoundland,Newfoundland,0.9771676659584045,1
+2191,Newfoundland,Newfoundland,0.9751279950141907,1
+2192,Newfoundland,Newfoundland,0.9006696939468384,1
+2193,Newfoundland,Newfoundland,0.9567891955375671,1
+2194,Newfoundland,Newfoundland,0.9237496256828308,1
+2195,Newfoundland,Newfoundland,0.9026763439178467,1
+2196,Newfoundland,Newfoundland,0.9391814470291138,1
+2197,Newfoundland,Newfoundland,0.9814623594284058,1
+2198,Newfoundland,Newfoundland,0.977362871170044,1
+2199,Newfoundland,Newfoundland,0.8644487261772156,1
+2200,Newfoundland,Newfoundland,0.9534253478050232,1
+2201,Newfoundland,Newfoundland,0.797626793384552,1
+2202,Newfoundland,Newfoundland,0.9586211442947388,1
+2203,Newfoundland,Newfoundland,0.9642972350120544,1
+2204,Newfoundland,Newfoundland,0.9395722150802612,1
+2205,Newfoundland,Newfoundland,0.9744256138801575,1
+2206,Newfoundland,Newfoundland,0.977920413017273,1
+2207,Newfoundland,Newfoundland,0.981697142124176,1
+2208,Newfoundland,Newfoundland,0.9825645089149475,1
+2209,Newfoundland,Newfoundland,0.9831552505493164,1
+2210,Newfoundland,Newfoundland,0.9860190153121948,1
+2211,Newfoundland,Newfoundland,0.9411998987197876,1
+2212,Newfoundland,Newfoundland,0.9826265573501587,1
+2213,Newfoundland,Newfoundland,0.97974693775177,1
+2214,Newfoundland,Newfoundland,0.9479157328605652,1
+2215,Newfoundland,Newfoundland,0.9568353295326233,1
+2216,Newfoundland,Newfoundland,0.9706740379333496,1
+2217,Newfoundland,Newfoundland,0.9736719131469727,1
+2218,Newfoundland,Newfoundland,0.962062656879425,1
+2219,Newfoundland,Newfoundland,0.9677561521530151,1
+2220,Newfoundland,Newfoundland,0.8562547564506531,1
+2221,Newfoundland,Newfoundland,0.9829681515693665,1
+2222,Newfoundland,Newfoundland,0.9854669570922852,1
+2223,Newfoundland,Newfoundland,0.8586426377296448,1
+2224,Newfoundland,Newfoundland,0.9540421366691589,1
+2225,Newfoundland,Newfoundland,0.9577059745788574,1
+2226,Newfoundland,Newfoundland,0.9112920165061951,1
+2227,Newfoundland,Newfoundland,0.9671483039855957,1
+2228,Newfoundland,Newfoundland,0.9665817022323608,1
+2229,Newfoundland,Newfoundland,0.9851757287979126,1
+2230,Newfoundland,Newfoundland,0.7827399969100952,1
+2231,Newfoundland,Newfoundland,0.9671429395675659,1
+2232,Newfoundland,Newfoundland,0.9851667284965515,1
+2233,Newfoundland,Newfoundland,0.977363109588623,1
+2234,Newfoundland,Newfoundland,0.9716471433639526,1
+2235,Newfoundland,Newfoundland,0.9639967083930969,1
+2236,Newfoundland,Newfoundland,0.9733570218086243,1
+2237,Newfoundland,Newfoundland,0.9791984558105469,1
+2238,Newfoundland,Newfoundland,0.9716606736183167,1
+2239,Newfoundland,Newfoundland,0.6744906902313232,1
+2240,Newfoundland,Newfoundland,0.9761496186256409,1
+2241,Newfoundland,Newfoundland,0.9711182713508606,1
+2242,Newfoundland,Newfoundland,0.9770724773406982,1
+2243,Newfoundland,Newfoundland,0.9591372013092041,1
+2244,Newfoundland,Newfoundland,0.9778721928596497,1
+2245,Newfoundland,Newfoundland,0.930712878704071,1
+2246,Newfoundland,Newfoundland,0.9788590669631958,1
+2247,Newfoundland,Newfoundland,0.9699249267578125,1
+2248,Newfoundland,Newfoundland,0.9796858429908752,1
+2249,Newfoundland,Newfoundland,0.9773220419883728,1
+2250,Newfoundland,Newfoundland,0.9758148789405823,1
+2251,Newfoundland,Newfoundland,0.9759379029273987,1
+2252,Newfoundland,Newfoundland,0.981756329536438,1
+2253,Newfoundland,Newfoundland,0.9844361543655396,1
+2254,Newfoundland,Newfoundland,0.9773353338241577,1
+2255,Newfoundland,Newfoundland,0.9796064496040344,1
+2256,Newfoundland,Newfoundland,0.9661109447479248,1
+2257,Newfoundland,Newfoundland,0.9800789952278137,1
+2258,Newfoundland,Newfoundland,0.9817056655883789,1
+2259,Newfoundland,Newfoundland,0.9383890628814697,1
+2260,Newfoundland,Newfoundland,0.9842350482940674,1
+2261,Newfoundland,Newfoundland,0.9772329926490784,1
+2262,Newfoundland,Newfoundland,0.9712809920310974,1
+2263,Newfoundland,Newfoundland,0.9810585975646973,1
+2264,Newfoundland,Newfoundland,0.959347128868103,1
+2265,Newfoundland,Newfoundland,0.9813929200172424,1
+2266,Newfoundland,Newfoundland,0.9868249297142029,1
+2267,Newfoundland,Newfoundland,0.9119997024536133,1
+2268,Newfoundland,Newfoundland,0.9271513819694519,1
+2269,Newfoundland,Newfoundland,0.9794936776161194,1
+2270,Newfoundland,Newfoundland,0.971893846988678,1
+2271,Newfoundland,Newfoundland,0.9447178244590759,1
+2272,Newfoundland,Newfoundland,0.8508560061454773,1
+2273,Newfoundland,Newfoundland,0.9770451784133911,1
+2274,Newfoundland,Newfoundland,0.9724875092506409,1
+2275,Newfoundland,Newfoundland,0.9696967601776123,1
+2276,Newfoundland,Newfoundland,0.9305521249771118,1
+2277,Newfoundland,Newfoundland,0.8855141401290894,1
+2278,Newfoundland,Newfoundland,0.9784915447235107,1
+2279,Newfoundland,Newfoundland,0.9793861508369446,1
+2280,Newfoundland,Newfoundland,0.9372438788414001,1
+2281,Persian,Persian,0.966245174407959,1
+2282,Persian,Ragdoll,0.437559574842453,0
+2283,Persian,Maine Coon,0.1491704136133194,0
+2284,Persian,Bombay,0.8581787347793579,0
+2285,Persian,Persian,0.9641753435134888,1
+2286,Persian,Persian,0.38237378001213074,1
+2287,Persian,Persian,0.966112494468689,1
+2288,Persian,Persian,0.9644581079483032,1
+2289,Persian,Persian,0.9534202218055725,1
+2290,Persian,Persian,0.9715708494186401,1
+2291,Persian,Persian,0.9610914587974548,1
+2292,Persian,Persian,0.9544930458068848,1
+2293,Persian,Persian,0.38063138723373413,1
+2294,Persian,Persian,0.9720458388328552,1
+2295,Persian,Persian,0.7754846811294556,1
+2296,Persian,Persian,0.9062718152999878,1
+2297,Persian,Persian,0.9709665179252625,1
+2298,Persian,Persian,0.9663963317871094,1
+2299,Persian,Persian,0.9698492288589478,1
+2300,Persian,Ragdoll,0.6839428544044495,0
+2301,Persian,Persian,0.9010987877845764,1
+2302,Persian,Persian,0.9599743485450745,1
+2303,Persian,Persian,0.9694122076034546,1
+2304,Persian,Persian,0.9737662672996521,1
+2305,Persian,Maine Coon,0.3537572920322418,0
+2306,Persian,Persian,0.8731922507286072,1
+2307,Persian,Persian,0.9453422427177429,1
+2308,Persian,Persian,0.9450945258140564,1
+2309,Persian,Persian,0.9063746333122253,1
+2310,Persian,Persian,0.969093382358551,1
+2311,Persian,Persian,0.6317804455757141,1
+2312,Persian,Persian,0.8814214468002319,1
+2313,Persian,Persian,0.9651982188224792,1
+2314,Persian,Persian,0.9443349838256836,1
+2315,Persian,Persian,0.9706347584724426,1
+2316,Persian,Persian,0.9771757125854492,1
+2317,Persian,Persian,0.921809732913971,1
+2318,Persian,Persian,0.9501045346260071,1
+2319,Persian,Maine Coon,0.8903207182884216,0
+2320,Persian,Persian,0.884773850440979,1
+2321,Persian,Persian,0.9597821235656738,1
+2322,Persian,Persian,0.9744107723236084,1
+2323,Persian,Persian,0.9629568457603455,1
+2324,Persian,Persian,0.9708620309829712,1
+2325,Persian,Persian,0.960726261138916,1
+2326,Persian,Persian,0.966616690158844,1
+2327,Persian,Persian,0.9784753322601318,1
+2328,Persian,Persian,0.9765396118164062,1
+2329,Persian,Persian,0.974969208240509,1
+2330,Persian,Persian,0.9706665277481079,1
+2331,Persian,Maine Coon,0.2563721239566803,0
+2332,Persian,Persian,0.9658981561660767,1
+2333,Persian,Persian,0.8640236854553223,1
+2334,Persian,Persian,0.9574582576751709,1
+2335,Persian,Persian,0.9775339365005493,1
+2336,Persian,Persian,0.9700338244438171,1
+2337,Persian,Persian,0.9647730588912964,1
+2338,Persian,Persian,0.9459033012390137,1
+2339,Persian,Persian,0.9830130934715271,1
+2340,Persian,Persian,0.9606215953826904,1
+2341,Persian,Persian,0.9363419413566589,1
+2342,Persian,Persian,0.9787211418151855,1
+2343,Persian,Persian,0.9717338681221008,1
+2344,Persian,Persian,0.9750945568084717,1
+2345,Persian,Persian,0.9785861968994141,1
+2346,Persian,Persian,0.9662277698516846,1
+2347,Persian,Persian,0.9708912372589111,1
+2348,Persian,Persian,0.9682472944259644,1
+2349,Persian,Persian,0.9759171605110168,1
+2350,Persian,Persian,0.9706284403800964,1
+2351,Persian,Persian,0.8523098230361938,1
+2352,Persian,Persian,0.9636964797973633,1
+2353,Persian,Maine Coon,0.8379943370819092,0
+2354,Persian,Persian,0.8926247358322144,1
+2355,Persian,Persian,0.9724340438842773,1
+2356,Persian,Persian,0.9709194302558899,1
+2357,Persian,Persian,0.9757437109947205,1
+2358,Persian,Persian,0.6271545886993408,1
+2359,Persian,Persian,0.7805282473564148,1
+2360,Persian,Maine Coon,0.9638996124267578,0
+2361,Persian,Persian,0.9774149656295776,1
+2362,Persian,Persian,0.9747390151023865,1
+2363,Persian,Persian,0.9619880318641663,1
+2364,Persian,Persian,0.9598755836486816,1
+2365,Persian,Persian,0.9700381755828857,1
+2366,Persian,Persian,0.9778268933296204,1
+2367,Persian,Persian,0.9680014848709106,1
+2368,Persian,Persian,0.9580110311508179,1
+2369,Persian,Persian,0.9761273264884949,1
+2370,Persian,Persian,0.9742386937141418,1
+2371,Persian,Persian,0.3434709906578064,1
+2372,Persian,Persian,0.9713935852050781,1
+2373,Persian,Persian,0.972701370716095,1
+2374,Persian,Persian,0.9702840447425842,1
+2375,Persian,Persian,0.9781726598739624,1
+2376,Persian,Persian,0.9769754409790039,1
+2377,Persian,Persian,0.9711549282073975,1
+2378,Persian,Persian,0.8704389333724976,1
+2379,Persian,Persian,0.9771713018417358,1
+2380,Persian,Persian,0.9470786452293396,1
+2381,Pomeranian,Pomeranian,0.6370545625686646,1
+2382,Pomeranian,Pomeranian,0.9759041666984558,1
+2383,Pomeranian,Pomeranian,0.9768543839454651,1
+2384,Pomeranian,Pomeranian,0.8950994610786438,1
+2385,Pomeranian,Pomeranian,0.9723818302154541,1
+2386,Pomeranian,Pomeranian,0.9736972451210022,1
+2387,Pomeranian,Pomeranian,0.9381320476531982,1
+2388,Pomeranian,Pomeranian,0.9674794673919678,1
+2389,Pomeranian,Pomeranian,0.23880067467689514,1
+2390,Pomeranian,Pomeranian,0.96949702501297,1
+2391,Pomeranian,Pomeranian,0.9630789160728455,1
+2392,Pomeranian,Pomeranian,0.8594474196434021,1
+2393,Pomeranian,Pomeranian,0.9677857160568237,1
+2394,Pomeranian,Pomeranian,0.9702292680740356,1
+2395,Pomeranian,Pomeranian,0.9781614542007446,1
+2396,Pomeranian,Pomeranian,0.974565327167511,1
+2397,Pomeranian,Pomeranian,0.960771918296814,1
+2398,Pomeranian,Pomeranian,0.9613799452781677,1
+2399,Pomeranian,Pomeranian,0.9613625407218933,1
+2400,Pomeranian,Pomeranian,0.7005823850631714,1
+2401,Pomeranian,Pomeranian,0.975920557975769,1
+2402,Pomeranian,Pomeranian,0.9762907028198242,1
+2403,Pomeranian,Pomeranian,0.964015007019043,1
+2404,Pomeranian,Pomeranian,0.9629194140434265,1
+2405,Pomeranian,Pomeranian,0.9489585161209106,1
+2406,Pomeranian,Pomeranian,0.955913782119751,1
+2407,Pomeranian,Pomeranian,0.9765883684158325,1
+2408,Pomeranian,Pomeranian,0.4786217510700226,1
+2409,Pomeranian,Samoyed,0.19962552189826965,0
+2410,Pomeranian,Pomeranian,0.8823169469833374,1
+2411,Pomeranian,Pomeranian,0.9451842904090881,1
+2412,Pomeranian,Pomeranian,0.9199970960617065,1
+2413,Pomeranian,Pomeranian,0.7854580283164978,1
+2414,Pomeranian,Pomeranian,0.9542239904403687,1
+2415,Pomeranian,Pomeranian,0.9525442719459534,1
+2416,Pomeranian,Pomeranian,0.9124618172645569,1
+2417,Pomeranian,Pomeranian,0.710234522819519,1
+2418,Pomeranian,Pomeranian,0.9589403867721558,1
+2419,Pomeranian,Pomeranian,0.9141082763671875,1
+2420,Pomeranian,Pomeranian,0.9584839940071106,1
+2421,Pomeranian,Pomeranian,0.9769815802574158,1
+2422,Pomeranian,Pomeranian,0.9422608017921448,1
+2423,Pomeranian,Persian,0.47361722588539124,0
+2424,Pomeranian,Pomeranian,0.9764851331710815,1
+2425,Pomeranian,Pomeranian,0.9106783270835876,1
+2426,Pomeranian,Pomeranian,0.9334856271743774,1
+2427,Pomeranian,Pomeranian,0.9584696888923645,1
+2428,Pomeranian,Pomeranian,0.9724147915840149,1
+2429,Pomeranian,Pomeranian,0.9731225371360779,1
+2430,Pomeranian,Pomeranian,0.9689527750015259,1
+2431,Pomeranian,Pomeranian,0.9278950095176697,1
+2432,Pomeranian,Pomeranian,0.9735455513000488,1
+2433,Pomeranian,Pomeranian,0.9773283004760742,1
+2434,Pomeranian,Pomeranian,0.9666783809661865,1
+2435,Pomeranian,Pomeranian,0.9608765840530396,1
+2436,Pomeranian,Pomeranian,0.9004425406455994,1
+2437,Pomeranian,Pomeranian,0.3622901439666748,1
+2438,Pomeranian,Pomeranian,0.9431227445602417,1
+2439,Pomeranian,Pomeranian,0.9710418581962585,1
+2440,Pomeranian,Pomeranian,0.9379422068595886,1
+2441,Pomeranian,Pomeranian,0.8605766892433167,1
+2442,Pomeranian,Pomeranian,0.9748799204826355,1
+2443,Pomeranian,Pomeranian,0.9664363861083984,1
+2444,Pomeranian,Pomeranian,0.8957663178443909,1
+2445,Pomeranian,Pomeranian,0.9731773734092712,1
+2446,Pomeranian,Pomeranian,0.9715827107429504,1
+2447,Pomeranian,Pomeranian,0.9731655120849609,1
+2448,Pomeranian,Pomeranian,0.9668096303939819,1
+2449,Pomeranian,Pomeranian,0.9628751873970032,1
+2450,Pomeranian,Pomeranian,0.7439988851547241,1
+2451,Pomeranian,Pomeranian,0.9695134162902832,1
+2452,Pomeranian,Pomeranian,0.9699229001998901,1
+2453,Pomeranian,Pomeranian,0.8319875597953796,1
+2454,Pomeranian,Pomeranian,0.9688435792922974,1
+2455,Pomeranian,Pomeranian,0.9704796671867371,1
+2456,Pomeranian,Pomeranian,0.9712226986885071,1
+2457,Pomeranian,Pomeranian,0.9611075520515442,1
+2458,Pomeranian,Pomeranian,0.972025454044342,1
+2459,Pomeranian,Pomeranian,0.7481951117515564,1
+2460,Pomeranian,Pomeranian,0.9625722169876099,1
+2461,Pomeranian,Pomeranian,0.9734732508659363,1
+2462,Pomeranian,Pomeranian,0.964023232460022,1
+2463,Pomeranian,Pomeranian,0.9673811793327332,1
+2464,Pomeranian,Pomeranian,0.9757039546966553,1
+2465,Pomeranian,Pomeranian,0.9393007159233093,1
+2466,Pomeranian,Samoyed,0.42600589990615845,0
+2467,Pomeranian,Pomeranian,0.9639376997947693,1
+2468,Pomeranian,Pomeranian,0.9511486291885376,1
+2469,Pomeranian,Pomeranian,0.9459319710731506,1
+2470,Pomeranian,Pomeranian,0.9737038016319275,1
+2471,Pomeranian,Pomeranian,0.963271975517273,1
+2472,Pomeranian,Pomeranian,0.9640393853187561,1
+2473,Pomeranian,Pomeranian,0.9501038789749146,1
+2474,Pomeranian,Pomeranian,0.9384875297546387,1
+2475,Pomeranian,Pomeranian,0.9297257661819458,1
+2476,Pomeranian,Pomeranian,0.792544424533844,1
+2477,Pomeranian,Samoyed,0.9408146142959595,0
+2478,Pomeranian,Pomeranian,0.9760057330131531,1
+2479,Pomeranian,Pomeranian,0.9712622165679932,1
+2480,Pomeranian,Pomeranian,0.936231791973114,1
+2481,Pug,Pug,0.7759007215499878,1
+2482,Pug,Pug,0.9773635864257812,1
+2483,Pug,Pug,0.9494470953941345,1
+2484,Pug,Pug,0.9842414259910583,1
+2485,Pug,Pug,0.9841939806938171,1
+2486,Pug,Pug,0.988651692867279,1
+2487,Pug,Pug,0.989993155002594,1
+2488,Pug,Pug,0.9801572561264038,1
+2489,Pug,Pug,0.9813148379325867,1
+2490,Pug,Pug,0.9885138869285583,1
+2491,Pug,Pug,0.9500795006752014,1
+2492,Pug,Pug,0.9685314893722534,1
+2493,Pug,Pug,0.9912102222442627,1
+2494,Pug,Pug,0.953685998916626,1
+2495,Pug,Pug,0.9811865091323853,1
+2496,Pug,Boxer,0.37886396050453186,0
+2497,Pug,Pug,0.9831194281578064,1
+2498,Pug,Pug,0.3247601389884949,1
+2499,Pug,Pug,0.982772707939148,1
+2500,Pug,Pug,0.9739302396774292,1
+2501,Pug,Pug,0.900177538394928,1
+2502,Pug,Pug,0.9632336497306824,1
+2503,Pug,Pug,0.9807847738265991,1
+2504,Pug,Pug,0.9773195385932922,1
+2505,Pug,Pug,0.9799846410751343,1
+2506,Pug,Pug,0.93306565284729,1
+2507,Pug,Pug,0.9579306244850159,1
+2508,Pug,Pug,0.9627504348754883,1
+2509,Pug,Pug,0.9778483510017395,1
+2510,Pug,Pug,0.8758033514022827,1
+2511,Pug,Pug,0.9447199702262878,1
+2512,Pug,Pug,0.7380509376525879,1
+2513,Pug,Pug,0.9786350131034851,1
+2514,Pug,Pug,0.9728209972381592,1
+2515,Pug,Pug,0.9336696267127991,1
+2516,Pug,Pug,0.9695600271224976,1
+2517,Pug,Pug,0.9330967664718628,1
+2518,Pug,Pug,0.9741011261940002,1
+2519,Pug,Pug,0.9777758717536926,1
+2520,Pug,Pug,0.9809373021125793,1
+2521,Pug,Pug,0.966115415096283,1
+2522,Pug,Pug,0.9748031497001648,1
+2523,Pug,Pug,0.9742158055305481,1
+2524,Pug,Pug,0.9777159094810486,1
+2525,Pug,Pug,0.8858120441436768,1
+2526,Pug,Pug,0.9791539907455444,1
+2527,Pug,Pug,0.9273343086242676,1
+2528,Pug,Pug,0.9743709564208984,1
+2529,Pug,Pug,0.9676942825317383,1
+2530,Pug,Pug,0.9796304702758789,1
+2531,Pug,Pug,0.969449520111084,1
+2532,Pug,Pug,0.9726855158805847,1
+2533,Pug,Pug,0.9817235469818115,1
+2534,Pug,Pug,0.986761212348938,1
+2535,Pug,Pug,0.8027861714363098,1
+2536,Pug,Pug,0.9768418669700623,1
+2537,Pug,Pug,0.9437788128852844,1
+2538,Pug,Pug,0.9574275612831116,1
+2539,Pug,Pug,0.9847770929336548,1
+2540,Pug,Pug,0.9845085144042969,1
+2541,Pug,Pug,0.9800793528556824,1
+2542,Pug,Pug,0.9659597277641296,1
+2543,Pug,Pug,0.9743083715438843,1
+2544,Pug,Pug,0.9855733513832092,1
+2545,Pug,Pug,0.9789273738861084,1
+2546,Pug,Pug,0.8580499887466431,1
+2547,Pug,Pug,0.97339928150177,1
+2548,Pug,Pug,0.8524662256240845,1
+2549,Pug,Pug,0.922454833984375,1
+2550,Pug,Pug,0.9872478246688843,1
+2551,Pug,Pug,0.979633092880249,1
+2552,Pug,Pug,0.9644651412963867,1
+2553,Pug,American Bulldog,0.4086954891681671,0
+2554,Pug,Pug,0.9759780168533325,1
+2555,Pug,Pug,0.94364333152771,1
+2556,Pug,Pug,0.9672137498855591,1
+2557,Pug,Pug,0.9662081003189087,1
+2558,Pug,Pug,0.954473078250885,1
+2559,Pug,Pug,0.747786283493042,1
+2560,Pug,Pug,0.8496931195259094,1
+2561,Pug,Pug,0.6709889769554138,1
+2562,Pug,Pug,0.9834138751029968,1
+2563,Pug,Pug,0.9670064449310303,1
+2564,Pug,Pug,0.9771806001663208,1
+2565,Pug,Pug,0.9782763123512268,1
+2566,Pug,Pug,0.9642387628555298,1
+2567,Pug,Pug,0.9724245667457581,1
+2568,Pug,Pug,0.9539397954940796,1
+2569,Pug,Pug,0.9772834181785583,1
+2570,Pug,Pug,0.9561891555786133,1
+2571,Pug,Pug,0.9696639180183411,1
+2572,Pug,Pug,0.853447437286377,1
+2573,Pug,Pug,0.9626281261444092,1
+2574,Pug,Pug,0.9797764420509338,1
+2575,Pug,Pug,0.978428304195404,1
+2576,Pug,Pug,0.9708784222602844,1
+2577,Pug,Pug,0.8652633428573608,1
+2578,Pug,Pug,0.9744968414306641,1
+2579,Pug,Pug,0.9717464447021484,1
+2580,Pug,Pug,0.9470409154891968,1
+2581,Ragdoll,Siamese,0.4188182055950165,0
+2582,Ragdoll,Birman,0.5603065490722656,0
+2583,Ragdoll,Ragdoll,0.9055770039558411,1
+2584,Ragdoll,Birman,0.9700317978858948,0
+2585,Ragdoll,Ragdoll,0.9802456498146057,1
+2586,Ragdoll,Ragdoll,0.9708704352378845,1
+2587,Ragdoll,Birman,0.9109410047531128,0
+2588,Ragdoll,Ragdoll,0.6801657676696777,1
+2589,Ragdoll,Pomeranian,0.5590894222259521,0
+2590,Ragdoll,Birman,0.96549391746521,0
+2591,Ragdoll,Ragdoll,0.9652179479598999,1
+2592,Ragdoll,Birman,0.7239723801612854,0
+2593,Ragdoll,Birman,0.557152271270752,0
+2594,Ragdoll,Ragdoll,0.5014706254005432,1
+2595,Ragdoll,Ragdoll,0.9473064541816711,1
+2596,Ragdoll,Birman,0.9821178317070007,0
+2597,Ragdoll,Ragdoll,0.9303444623947144,1
+2598,Ragdoll,Ragdoll,0.7897573709487915,1
+2599,Ragdoll,Ragdoll,0.9479182362556458,1
+2600,Ragdoll,Persian,0.5884848237037659,0
+2601,Ragdoll,Ragdoll,0.8684621453285217,1
+2602,Ragdoll,Ragdoll,0.9681857228279114,1
+2603,Ragdoll,Ragdoll,0.9776343107223511,1
+2604,Ragdoll,Ragdoll,0.9852820038795471,1
+2605,Ragdoll,Ragdoll,0.9856013655662537,1
+2606,Ragdoll,Ragdoll,0.9720022678375244,1
+2607,Ragdoll,Ragdoll,0.9677411913871765,1
+2608,Ragdoll,Ragdoll,0.7518777847290039,1
+2609,Ragdoll,Ragdoll,0.5288891792297363,1
+2610,Ragdoll,Ragdoll,0.95307856798172,1
+2611,Ragdoll,Birman,0.9091530442237854,0
+2612,Ragdoll,Ragdoll,0.9039664268493652,1
+2613,Ragdoll,Birman,0.6765168905258179,0
+2614,Ragdoll,Ragdoll,0.9815727472305298,1
+2615,Ragdoll,Ragdoll,0.9353464841842651,1
+2616,Ragdoll,Ragdoll,0.9680859446525574,1
+2617,Ragdoll,Ragdoll,0.9807465672492981,1
+2618,Ragdoll,Birman,0.9697983264923096,0
+2619,Ragdoll,Ragdoll,0.8454557657241821,1
+2620,Ragdoll,Ragdoll,0.9356515407562256,1
+2621,Ragdoll,Ragdoll,0.968679666519165,1
+2622,Ragdoll,Ragdoll,0.9444798231124878,1
+2623,Ragdoll,Ragdoll,0.8367254137992859,1
+2624,Ragdoll,Ragdoll,0.957111656665802,1
+2625,Ragdoll,Ragdoll,0.9410994052886963,1
+2626,Ragdoll,Ragdoll,0.9764758348464966,1
+2627,Ragdoll,Persian,0.8327375054359436,0
+2628,Ragdoll,Persian,0.8202031254768372,0
+2629,Ragdoll,Ragdoll,0.9702045917510986,1
+2630,Ragdoll,Ragdoll,0.776864767074585,1
+2631,Ragdoll,Ragdoll,0.9749457836151123,1
+2632,Ragdoll,Ragdoll,0.9842445254325867,1
+2633,Ragdoll,Birman,0.639221727848053,0
+2634,Ragdoll,Birman,0.9616048336029053,0
+2635,Ragdoll,Ragdoll,0.9404152035713196,1
+2636,Ragdoll,Ragdoll,0.934654176235199,1
+2637,Ragdoll,Ragdoll,0.854651689529419,1
+2638,Ragdoll,Ragdoll,0.9670292139053345,1
+2639,Ragdoll,Ragdoll,0.8965931534767151,1
+2640,Ragdoll,Ragdoll,0.9825268387794495,1
+2641,Ragdoll,Siamese,0.34307733178138733,0
+2642,Ragdoll,Birman,0.769644558429718,0
+2643,Ragdoll,Ragdoll,0.9631346464157104,1
+2644,Ragdoll,Ragdoll,0.9688485860824585,1
+2645,Ragdoll,Birman,0.9469241499900818,0
+2646,Ragdoll,Ragdoll,0.7050414681434631,1
+2647,Ragdoll,Ragdoll,0.9670184850692749,1
+2648,Ragdoll,Shiba Inu,0.37024766206741333,0
+2649,Ragdoll,Ragdoll,0.9728525876998901,1
+2650,Ragdoll,Ragdoll,0.975121796131134,1
+2651,Ragdoll,Ragdoll,0.9388082027435303,1
+2652,Ragdoll,Ragdoll,0.9510806202888489,1
+2653,Ragdoll,Ragdoll,0.9549370408058167,1
+2654,Ragdoll,Ragdoll,0.7855844497680664,1
+2655,Ragdoll,Ragdoll,0.9017301201820374,1
+2656,Ragdoll,Ragdoll,0.984394371509552,1
+2657,Ragdoll,Ragdoll,0.949602484703064,1
+2658,Ragdoll,Ragdoll,0.5241922736167908,1
+2659,Ragdoll,Maine Coon,0.6430749297142029,0
+2660,Ragdoll,Ragdoll,0.60680091381073,1
+2661,Ragdoll,Ragdoll,0.9038690328598022,1
+2662,Ragdoll,Siamese,0.6992942690849304,0
+2663,Ragdoll,Ragdoll,0.7868672609329224,1
+2664,Ragdoll,Ragdoll,0.7600418329238892,1
+2665,Ragdoll,Ragdoll,0.7866659760475159,1
+2666,Ragdoll,Ragdoll,0.9389373660087585,1
+2667,Ragdoll,Ragdoll,0.9833811521530151,1
+2668,Ragdoll,Ragdoll,0.9876469373703003,1
+2669,Ragdoll,Ragdoll,0.8999539017677307,1
+2670,Ragdoll,Ragdoll,0.9713800549507141,1
+2671,Ragdoll,Birman,0.8280295133590698,0
+2672,Ragdoll,Ragdoll,0.6494506597518921,1
+2673,Ragdoll,Shiba Inu,0.3407253623008728,0
+2674,Ragdoll,Ragdoll,0.9015346765518188,1
+2675,Ragdoll,Ragdoll,0.19348658621311188,1
+2676,Ragdoll,Ragdoll,0.8892956972122192,1
+2677,Ragdoll,Ragdoll,0.8946496248245239,1
+2678,Ragdoll,Ragdoll,0.9789669513702393,1
+2679,Ragdoll,Ragdoll,0.9631691575050354,1
+2680,Ragdoll,Ragdoll,0.9773902297019958,1
+2681,Russian Blue,Russian Blue,0.8423605561256409,1
+2682,Russian Blue,Russian Blue,0.9824988842010498,1
+2683,Russian Blue,Russian Blue,0.973969578742981,1
+2684,Russian Blue,Russian Blue,0.9700369834899902,1
+2685,Russian Blue,Russian Blue,0.9779369235038757,1
+2686,Russian Blue,Russian Blue,0.9264770746231079,1
+2687,Russian Blue,Russian Blue,0.9779977202415466,1
+2688,Russian Blue,Russian Blue,0.9795376062393188,1
+2689,Russian Blue,Russian Blue,0.9689834713935852,1
+2690,Russian Blue,Russian Blue,0.8265162110328674,1
+2691,Russian Blue,Russian Blue,0.9500939846038818,1
+2692,Russian Blue,Russian Blue,0.9142999649047852,1
+2693,Russian Blue,Russian Blue,0.9100174307823181,1
+2694,Russian Blue,Abyssinian,0.5425081849098206,0
+2695,Russian Blue,Russian Blue,0.9474348425865173,1
+2696,Russian Blue,Russian Blue,0.7177479267120361,1
+2697,Russian Blue,Bombay,0.7429282069206238,0
+2698,Russian Blue,Russian Blue,0.6321162581443787,1
+2699,Russian Blue,Bombay,0.7072288990020752,0
+2700,Russian Blue,British Shorthair,0.7684473395347595,0
+2701,Russian Blue,British Shorthair,0.4384332299232483,0
+2702,Russian Blue,Russian Blue,0.9540309309959412,1
+2703,Russian Blue,Russian Blue,0.49480462074279785,1
+2704,Russian Blue,Russian Blue,0.3015332520008087,1
+2705,Russian Blue,Russian Blue,0.572394847869873,1
+2706,Russian Blue,Russian Blue,0.7383941411972046,1
+2707,Russian Blue,Bombay,0.6078327298164368,0
+2708,Russian Blue,Russian Blue,0.9759875535964966,1
+2709,Russian Blue,Russian Blue,0.7306433320045471,1
+2710,Russian Blue,Russian Blue,0.8627861142158508,1
+2711,Russian Blue,Russian Blue,0.9336559176445007,1
+2712,Russian Blue,Russian Blue,0.9702873826026917,1
+2713,Russian Blue,British Shorthair,0.4281972646713257,0
+2714,Russian Blue,Russian Blue,0.976239800453186,1
+2715,Russian Blue,Russian Blue,0.875795304775238,1
+2716,Russian Blue,British Shorthair,0.9630721807479858,0
+2717,Russian Blue,Russian Blue,0.7588652968406677,1
+2718,Russian Blue,Russian Blue,0.9739423394203186,1
+2719,Russian Blue,Russian Blue,0.9864951372146606,1
+2720,Russian Blue,British Shorthair,0.8991559743881226,0
+2721,Russian Blue,Russian Blue,0.9747324585914612,1
+2722,Russian Blue,Russian Blue,0.9801166653633118,1
+2723,Russian Blue,Russian Blue,0.9432535767555237,1
+2724,Russian Blue,Russian Blue,0.9769878387451172,1
+2725,Russian Blue,Russian Blue,0.976413905620575,1
+2726,Russian Blue,Russian Blue,0.9800060987472534,1
+2727,Russian Blue,Russian Blue,0.937031626701355,1
+2728,Russian Blue,Russian Blue,0.9835108518600464,1
+2729,Russian Blue,Russian Blue,0.9775453805923462,1
+2730,Russian Blue,Russian Blue,0.8507615923881531,1
+2731,Russian Blue,Russian Blue,0.9709215760231018,1
+2732,Russian Blue,Russian Blue,0.7633498311042786,1
+2733,Russian Blue,Russian Blue,0.9742116332054138,1
+2734,Russian Blue,Russian Blue,0.9797277450561523,1
+2735,Russian Blue,Russian Blue,0.8916224837303162,1
+2736,Russian Blue,Russian Blue,0.9645400643348694,1
+2737,Russian Blue,Russian Blue,0.9435701966285706,1
+2738,Russian Blue,Russian Blue,0.9785850048065186,1
+2739,Russian Blue,Russian Blue,0.9812428951263428,1
+2740,Russian Blue,Russian Blue,0.964633584022522,1
+2741,Russian Blue,Russian Blue,0.633518397808075,1
+2742,Russian Blue,Russian Blue,0.971914529800415,1
+2743,Russian Blue,Russian Blue,0.8970629572868347,1
+2744,Russian Blue,Russian Blue,0.9709148406982422,1
+2745,Russian Blue,Russian Blue,0.9650859236717224,1
+2746,Russian Blue,Russian Blue,0.755440890789032,1
+2747,Russian Blue,Russian Blue,0.9882088899612427,1
+2748,Russian Blue,Russian Blue,0.917801022529602,1
+2749,Russian Blue,Russian Blue,0.970177412033081,1
+2750,Russian Blue,Russian Blue,0.9870561361312866,1
+2751,Russian Blue,Russian Blue,0.6480125188827515,1
+2752,Russian Blue,Russian Blue,0.9759323596954346,1
+2753,Russian Blue,Russian Blue,0.7576620578765869,1
+2754,Russian Blue,Russian Blue,0.9714512825012207,1
+2755,Russian Blue,Russian Blue,0.9863165020942688,1
+2756,Russian Blue,Russian Blue,0.9789039492607117,1
+2757,Russian Blue,Russian Blue,0.8822420239448547,1
+2758,Russian Blue,Russian Blue,0.9780711531639099,1
+2759,Russian Blue,Russian Blue,0.9751020669937134,1
+2760,Russian Blue,Russian Blue,0.9384863972663879,1
+2761,Russian Blue,Russian Blue,0.9550161957740784,1
+2762,Russian Blue,Russian Blue,0.8837670087814331,1
+2763,Russian Blue,Russian Blue,0.7221516966819763,1
+2764,Russian Blue,Russian Blue,0.9769102334976196,1
+2765,Russian Blue,Russian Blue,0.9725126028060913,1
+2766,Russian Blue,Russian Blue,0.9064510464668274,1
+2767,Russian Blue,Russian Blue,0.9859681129455566,1
+2768,Russian Blue,Russian Blue,0.9701622724533081,1
+2769,Russian Blue,Abyssinian,0.6404102444648743,0
+2770,Russian Blue,Russian Blue,0.9762633442878723,1
+2771,Russian Blue,Russian Blue,0.979764997959137,1
+2772,Russian Blue,Russian Blue,0.9379855990409851,1
+2773,Russian Blue,Russian Blue,0.9746726751327515,1
+2774,Russian Blue,Russian Blue,0.9455314874649048,1
+2775,Russian Blue,Russian Blue,0.8455348610877991,1
+2776,Russian Blue,Russian Blue,0.9288160800933838,1
+2777,Russian Blue,Russian Blue,0.9627087712287903,1
+2778,Russian Blue,Russian Blue,0.786013126373291,1
+2779,Russian Blue,Russian Blue,0.9572812914848328,1
+2780,Russian Blue,Russian Blue,0.7694021463394165,1
+2781,Saint Bernard,Saint Bernard,0.9823300242424011,1
+2782,Saint Bernard,Saint Bernard,0.9611796736717224,1
+2783,Saint Bernard,Saint Bernard,0.9510805010795593,1
+2784,Saint Bernard,Saint Bernard,0.977873682975769,1
+2785,Saint Bernard,Saint Bernard,0.8117987513542175,1
+2786,Saint Bernard,Chihuahua,0.25765424966812134,0
+2787,Saint Bernard,Saint Bernard,0.9392181634902954,1
+2788,Saint Bernard,Saint Bernard,0.9738831520080566,1
+2789,Saint Bernard,Saint Bernard,0.9743239879608154,1
+2790,Saint Bernard,Saint Bernard,0.9717202186584473,1
+2791,Saint Bernard,Saint Bernard,0.9797081351280212,1
+2792,Saint Bernard,Saint Bernard,0.9772821664810181,1
+2793,Saint Bernard,Saint Bernard,0.9575061798095703,1
+2794,Saint Bernard,Saint Bernard,0.9550687074661255,1
+2795,Saint Bernard,Saint Bernard,0.9721249341964722,1
+2796,Saint Bernard,Saint Bernard,0.885040819644928,1
+2797,Saint Bernard,Saint Bernard,0.9425477385520935,1
+2798,Saint Bernard,American Bulldog,0.20898912847042084,0
+2799,Saint Bernard,Saint Bernard,0.9831638932228088,1
+2800,Saint Bernard,Saint Bernard,0.9703208208084106,1
+2801,Saint Bernard,Saint Bernard,0.9754800796508789,1
+2802,Saint Bernard,Saint Bernard,0.961540162563324,1
+2803,Saint Bernard,Saint Bernard,0.9665417075157166,1
+2804,Saint Bernard,Saint Bernard,0.9257590174674988,1
+2805,Saint Bernard,Saint Bernard,0.9711858630180359,1
+2806,Saint Bernard,Saint Bernard,0.9693453311920166,1
+2807,Saint Bernard,Saint Bernard,0.881123423576355,1
+2808,Saint Bernard,Saint Bernard,0.972375214099884,1
+2809,Saint Bernard,Saint Bernard,0.9708774089813232,1
+2810,Saint Bernard,Saint Bernard,0.9674920439720154,1
+2811,Saint Bernard,Saint Bernard,0.964472234249115,1
+2812,Saint Bernard,Shiba Inu,0.24484996497631073,0
+2813,Saint Bernard,Saint Bernard,0.9802045226097107,1
+2814,Saint Bernard,Saint Bernard,0.962480902671814,1
+2815,Saint Bernard,Saint Bernard,0.9622716307640076,1
+2816,Saint Bernard,Saint Bernard,0.972780704498291,1
+2817,Saint Bernard,Saint Bernard,0.9642452597618103,1
+2818,Saint Bernard,Saint Bernard,0.9426983594894409,1
+2819,Saint Bernard,Saint Bernard,0.9793019890785217,1
+2820,Saint Bernard,Saint Bernard,0.9527775645256042,1
+2821,Saint Bernard,Saint Bernard,0.972290575504303,1
+2822,Saint Bernard,Saint Bernard,0.9705673456192017,1
+2823,Saint Bernard,Saint Bernard,0.9829203486442566,1
+2824,Saint Bernard,Saint Bernard,0.9835376143455505,1
+2825,Saint Bernard,Saint Bernard,0.9656015038490295,1
+2826,Saint Bernard,Saint Bernard,0.9826899766921997,1
+2827,Saint Bernard,Saint Bernard,0.9779415726661682,1
+2828,Saint Bernard,Saint Bernard,0.9712613821029663,1
+2829,Saint Bernard,Saint Bernard,0.984143853187561,1
+2830,Saint Bernard,Saint Bernard,0.9839915633201599,1
+2831,Saint Bernard,Saint Bernard,0.9782927632331848,1
+2832,Saint Bernard,Saint Bernard,0.9773401021957397,1
+2833,Saint Bernard,Beagle,0.9671289920806885,0
+2834,Saint Bernard,Saint Bernard,0.9759568572044373,1
+2835,Saint Bernard,Saint Bernard,0.8711796402931213,1
+2836,Saint Bernard,Saint Bernard,0.9796897172927856,1
+2837,Saint Bernard,Saint Bernard,0.970996081829071,1
+2838,Saint Bernard,Saint Bernard,0.9706903696060181,1
+2839,Saint Bernard,Saint Bernard,0.9374430775642395,1
+2840,Saint Bernard,Saint Bernard,0.9775552749633789,1
+2841,Saint Bernard,Saint Bernard,0.9803048968315125,1
+2842,Saint Bernard,Saint Bernard,0.9718210697174072,1
+2843,Saint Bernard,Saint Bernard,0.9614722728729248,1
+2844,Saint Bernard,Saint Bernard,0.9765922427177429,1
+2845,Saint Bernard,Saint Bernard,0.982554018497467,1
+2846,Saint Bernard,Saint Bernard,0.9119418859481812,1
+2847,Saint Bernard,Saint Bernard,0.9710825085639954,1
+2848,Saint Bernard,Saint Bernard,0.9598982930183411,1
+2849,Saint Bernard,Saint Bernard,0.9689446091651917,1
+2850,Saint Bernard,Saint Bernard,0.9797952175140381,1
+2851,Saint Bernard,Saint Bernard,0.9745069146156311,1
+2852,Saint Bernard,Saint Bernard,0.9684668183326721,1
+2853,Saint Bernard,Saint Bernard,0.9225455522537231,1
+2854,Saint Bernard,Saint Bernard,0.9358980059623718,1
+2855,Saint Bernard,Saint Bernard,0.9810687899589539,1
+2856,Saint Bernard,Saint Bernard,0.9702567458152771,1
+2857,Saint Bernard,Saint Bernard,0.9689571261405945,1
+2858,Saint Bernard,Saint Bernard,0.9275921583175659,1
+2859,Saint Bernard,Saint Bernard,0.6469285488128662,1
+2860,Saint Bernard,Saint Bernard,0.980280339717865,1
+2861,Saint Bernard,Saint Bernard,0.9789372086524963,1
+2862,Saint Bernard,Saint Bernard,0.9763048887252808,1
+2863,Saint Bernard,Saint Bernard,0.9757800102233887,1
+2864,Saint Bernard,Saint Bernard,0.9084063172340393,1
+2865,Saint Bernard,Saint Bernard,0.9751276969909668,1
+2866,Saint Bernard,Saint Bernard,0.9678429961204529,1
+2867,Saint Bernard,Saint Bernard,0.9753713607788086,1
+2868,Saint Bernard,Saint Bernard,0.9667596220970154,1
+2869,Saint Bernard,Saint Bernard,0.9631235003471375,1
+2870,Saint Bernard,Saint Bernard,0.9817065596580505,1
+2871,Saint Bernard,Saint Bernard,0.9763718247413635,1
+2872,Saint Bernard,Saint Bernard,0.9714411497116089,1
+2873,Saint Bernard,Saint Bernard,0.9644159078598022,1
+2874,Saint Bernard,Saint Bernard,0.9779661297798157,1
+2875,Saint Bernard,Saint Bernard,0.9829811453819275,1
+2876,Saint Bernard,Saint Bernard,0.9641296863555908,1
+2877,Saint Bernard,Saint Bernard,0.9698901176452637,1
+2878,Saint Bernard,Saint Bernard,0.9774812459945679,1
+2879,Saint Bernard,Saint Bernard,0.9745786786079407,1
+2880,Saint Bernard,Saint Bernard,0.9718396663665771,1
+2881,Samoyed,Samoyed,0.935133159160614,1
+2882,Samoyed,Samoyed,0.940498948097229,1
+2883,Samoyed,Samoyed,0.9616826772689819,1
+2884,Samoyed,Samoyed,0.9757643342018127,1
+2885,Samoyed,Samoyed,0.9810131192207336,1
+2886,Samoyed,Samoyed,0.976201057434082,1
+2887,Samoyed,Samoyed,0.9823030829429626,1
+2888,Samoyed,Samoyed,0.958330512046814,1
+2889,Samoyed,Samoyed,0.9557610750198364,1
+2890,Samoyed,Samoyed,0.9837957620620728,1
+2891,Samoyed,Samoyed,0.9792211055755615,1
+2892,Samoyed,Samoyed,0.9755908250808716,1
+2893,Samoyed,Samoyed,0.9862834215164185,1
+2894,Samoyed,Samoyed,0.9793596267700195,1
+2895,Samoyed,Samoyed,0.968221127986908,1
+2896,Samoyed,Samoyed,0.9758486747741699,1
+2897,Samoyed,Samoyed,0.975585401058197,1
+2898,Samoyed,Samoyed,0.9208743572235107,1
+2899,Samoyed,Samoyed,0.9834617376327515,1
+2900,Samoyed,Samoyed,0.9698796272277832,1
+2901,Samoyed,Samoyed,0.9799070358276367,1
+2902,Samoyed,Samoyed,0.9749676585197449,1
+2903,Samoyed,Samoyed,0.9724923372268677,1
+2904,Samoyed,Samoyed,0.8887448906898499,1
+2905,Samoyed,Samoyed,0.9724823832511902,1
+2906,Samoyed,Samoyed,0.9478446245193481,1
+2907,Samoyed,Samoyed,0.9604393839836121,1
+2908,Samoyed,Great Pyrenees,0.6203237175941467,0
+2909,Samoyed,Samoyed,0.9768912196159363,1
+2910,Samoyed,Samoyed,0.9762591123580933,1
+2911,Samoyed,Samoyed,0.9765487909317017,1
+2912,Samoyed,Samoyed,0.9530030488967896,1
+2913,Samoyed,Samoyed,0.9768837094306946,1
+2914,Samoyed,Samoyed,0.9491201639175415,1
+2915,Samoyed,Samoyed,0.9806628823280334,1
+2916,Samoyed,Samoyed,0.9744765758514404,1
+2917,Samoyed,Samoyed,0.9770362973213196,1
+2918,Samoyed,Samoyed,0.9297282695770264,1
+2919,Samoyed,Samoyed,0.9382079243659973,1
+2920,Samoyed,Samoyed,0.9749226570129395,1
+2921,Samoyed,Samoyed,0.9822126626968384,1
+2922,Samoyed,Samoyed,0.9841503500938416,1
+2923,Samoyed,Samoyed,0.9757707118988037,1
+2924,Samoyed,Samoyed,0.9840420484542847,1
+2925,Samoyed,Samoyed,0.9754204154014587,1
+2926,Samoyed,Samoyed,0.9803946018218994,1
+2927,Samoyed,Samoyed,0.9773938655853271,1
+2928,Samoyed,Samoyed,0.983317494392395,1
+2929,Samoyed,Samoyed,0.9834470748901367,1
+2930,Samoyed,Samoyed,0.9536539316177368,1
+2931,Samoyed,Samoyed,0.9736834168434143,1
+2932,Samoyed,Samoyed,0.9627764821052551,1
+2933,Samoyed,Samoyed,0.9870748519897461,1
+2934,Samoyed,Samoyed,0.9847720265388489,1
+2935,Samoyed,Samoyed,0.9723772406578064,1
+2936,Samoyed,Samoyed,0.9537219405174255,1
+2937,Samoyed,Samoyed,0.9685516953468323,1
+2938,Samoyed,Samoyed,0.9761951565742493,1
+2939,Samoyed,Samoyed,0.9771528244018555,1
+2940,Samoyed,Samoyed,0.9793272614479065,1
+2941,Samoyed,Samoyed,0.9831432700157166,1
+2942,Samoyed,Samoyed,0.977321445941925,1
+2943,Samoyed,Samoyed,0.9627839922904968,1
+2944,Samoyed,Samoyed,0.9778504967689514,1
+2945,Samoyed,Samoyed,0.9826596975326538,1
+2946,Samoyed,Samoyed,0.9641423225402832,1
+2947,Samoyed,Samoyed,0.9844827055931091,1
+2948,Samoyed,Samoyed,0.873684823513031,1
+2949,Samoyed,Samoyed,0.9594317078590393,1
+2950,Samoyed,Samoyed,0.9776583909988403,1
+2951,Samoyed,Samoyed,0.9841709733009338,1
+2952,Samoyed,Samoyed,0.9823533296585083,1
+2953,Samoyed,Samoyed,0.9779792428016663,1
+2954,Samoyed,Samoyed,0.9824965000152588,1
+2955,Samoyed,Samoyed,0.9788980484008789,1
+2956,Samoyed,Samoyed,0.9860860109329224,1
+2957,Samoyed,Samoyed,0.9718573093414307,1
+2958,Samoyed,Samoyed,0.9657145738601685,1
+2959,Samoyed,Samoyed,0.9856759309768677,1
+2960,Samoyed,Samoyed,0.9777390360832214,1
+2961,Samoyed,Samoyed,0.9451504349708557,1
+2962,Samoyed,Samoyed,0.44679364562034607,1
+2963,Samoyed,Samoyed,0.9791135191917419,1
+2964,Samoyed,Samoyed,0.9761443734169006,1
+2965,Samoyed,Samoyed,0.9699534177780151,1
+2966,Samoyed,Samoyed,0.9786897301673889,1
+2967,Samoyed,Samoyed,0.970932126045227,1
+2968,Samoyed,Samoyed,0.9726387858390808,1
+2969,Samoyed,Samoyed,0.9787763953208923,1
+2970,Samoyed,Samoyed,0.9759136438369751,1
+2971,Samoyed,Samoyed,0.7987412810325623,1
+2972,Samoyed,Samoyed,0.9587986469268799,1
+2973,Samoyed,Samoyed,0.9679738879203796,1
+2974,Samoyed,Samoyed,0.9826493263244629,1
+2975,Samoyed,Samoyed,0.9845263957977295,1
+2976,Samoyed,Samoyed,0.9857026934623718,1
+2977,Samoyed,Samoyed,0.9612363576889038,1
+2978,Samoyed,Samoyed,0.9823548197746277,1
+2979,Samoyed,Samoyed,0.979650616645813,1
+2980,Samoyed,Samoyed,0.9801480770111084,1
+2981,Scottish Terrier,Scottish Terrier,0.9831979870796204,1
+2982,Scottish Terrier,Scottish Terrier,0.942007839679718,1
+2983,Scottish Terrier,Scottish Terrier,0.9556807279586792,1
+2984,Scottish Terrier,Scottish Terrier,0.9738986492156982,1
+2985,Scottish Terrier,Scottish Terrier,0.924367368221283,1
+2986,Scottish Terrier,Scottish Terrier,0.9707046151161194,1
+2987,Scottish Terrier,Havanese,0.4376230835914612,0
+2988,Scottish Terrier,Scottish Terrier,0.976688802242279,1
+2989,Scottish Terrier,Scottish Terrier,0.916546642780304,1
+2990,Scottish Terrier,Scottish Terrier,0.9650475382804871,1
+2991,Scottish Terrier,Scottish Terrier,0.9843263030052185,1
+2992,Scottish Terrier,Scottish Terrier,0.9718799591064453,1
+2993,Scottish Terrier,Scottish Terrier,0.9829314351081848,1
+2994,Scottish Terrier,Scottish Terrier,0.9808221459388733,1
+2995,Scottish Terrier,Scottish Terrier,0.9673935174942017,1
+2996,Scottish Terrier,Scottish Terrier,0.9776408076286316,1
+2997,Scottish Terrier,Scottish Terrier,0.9699358940124512,1
+2998,Scottish Terrier,Scottish Terrier,0.975765585899353,1
+2999,Scottish Terrier,Scottish Terrier,0.968838095664978,1
+3000,Scottish Terrier,Scottish Terrier,0.9806050062179565,1
+3001,Scottish Terrier,Scottish Terrier,0.9402855634689331,1
+3002,Scottish Terrier,Scottish Terrier,0.9841583967208862,1
+3003,Scottish Terrier,Scottish Terrier,0.9406652450561523,1
+3004,Scottish Terrier,Scottish Terrier,0.9334320425987244,1
+3005,Scottish Terrier,Scottish Terrier,0.968963086605072,1
+3006,Scottish Terrier,Scottish Terrier,0.9538331627845764,1
+3007,Scottish Terrier,Scottish Terrier,0.9846482276916504,1
+3008,Scottish Terrier,Scottish Terrier,0.9678375124931335,1
+3009,Scottish Terrier,Scottish Terrier,0.9812690615653992,1
+3010,Scottish Terrier,Scottish Terrier,0.8952891826629639,1
+3011,Scottish Terrier,Scottish Terrier,0.9740325808525085,1
+3012,Scottish Terrier,Scottish Terrier,0.9413697719573975,1
+3013,Scottish Terrier,Scottish Terrier,0.8058569431304932,1
+3014,Scottish Terrier,Scottish Terrier,0.9823739528656006,1
+3015,Scottish Terrier,Scottish Terrier,0.9688642621040344,1
+3016,Scottish Terrier,Scottish Terrier,0.9828574657440186,1
+3017,Scottish Terrier,Scottish Terrier,0.913273274898529,1
+3018,Scottish Terrier,Scottish Terrier,0.9644656777381897,1
+3019,Scottish Terrier,Scottish Terrier,0.9723519682884216,1
+3020,Scottish Terrier,Scottish Terrier,0.9734501242637634,1
+3021,Scottish Terrier,Scottish Terrier,0.9525927305221558,1
+3022,Scottish Terrier,Scottish Terrier,0.9771522879600525,1
+3023,Scottish Terrier,Scottish Terrier,0.9701864123344421,1
+3024,Scottish Terrier,Scottish Terrier,0.9830924868583679,1
+3025,Scottish Terrier,Scottish Terrier,0.9746674299240112,1
+3026,Scottish Terrier,Scottish Terrier,0.8667101263999939,1
+3027,Scottish Terrier,Scottish Terrier,0.9822046160697937,1
+3028,Scottish Terrier,Scottish Terrier,0.9854771494865417,1
+3029,Scottish Terrier,Scottish Terrier,0.9839364290237427,1
+3030,Scottish Terrier,Scottish Terrier,0.9764243364334106,1
+3031,Scottish Terrier,Scottish Terrier,0.9687685966491699,1
+3032,Scottish Terrier,Scottish Terrier,0.9672342538833618,1
+3033,Scottish Terrier,Scottish Terrier,0.8964163064956665,1
+3034,Scottish Terrier,Scottish Terrier,0.977691650390625,1
+3035,Scottish Terrier,Scottish Terrier,0.9834113717079163,1
+3036,Scottish Terrier,Scottish Terrier,0.9814528226852417,1
+3037,Scottish Terrier,Scottish Terrier,0.9477173089981079,1
+3038,Scottish Terrier,Scottish Terrier,0.9475723505020142,1
+3039,Scottish Terrier,Scottish Terrier,0.9792917370796204,1
+3040,Scottish Terrier,Scottish Terrier,0.9767726063728333,1
+3041,Scottish Terrier,Scottish Terrier,0.977439284324646,1
+3042,Scottish Terrier,Scottish Terrier,0.9699867367744446,1
+3043,Scottish Terrier,Scottish Terrier,0.9840819835662842,1
+3044,Scottish Terrier,Scottish Terrier,0.788695216178894,1
+3045,Scottish Terrier,Scottish Terrier,0.6268642544746399,1
+3046,Scottish Terrier,Scottish Terrier,0.9635067582130432,1
+3047,Scottish Terrier,Scottish Terrier,0.9387446641921997,1
+3048,Scottish Terrier,Scottish Terrier,0.9701823592185974,1
+3049,Scottish Terrier,Scottish Terrier,0.9857845902442932,1
+3050,Scottish Terrier,Scottish Terrier,0.9570966958999634,1
+3051,Scottish Terrier,Scottish Terrier,0.8727179765701294,1
+3052,Scottish Terrier,Scottish Terrier,0.7690138816833496,1
+3053,Scottish Terrier,Scottish Terrier,0.9274296760559082,1
+3054,Scottish Terrier,Scottish Terrier,0.975028395652771,1
+3055,Scottish Terrier,Scottish Terrier,0.9836921691894531,1
+3056,Scottish Terrier,Scottish Terrier,0.8605295419692993,1
+3057,Scottish Terrier,Scottish Terrier,0.9793957471847534,1
+3058,Scottish Terrier,Scottish Terrier,0.9755123257637024,1
+3059,Scottish Terrier,Scottish Terrier,0.9746730327606201,1
+3060,Scottish Terrier,Scottish Terrier,0.9623706936836243,1
+3061,Scottish Terrier,Scottish Terrier,0.9837948083877563,1
+3062,Scottish Terrier,Scottish Terrier,0.8074774742126465,1
+3063,Scottish Terrier,Scottish Terrier,0.9510399699211121,1
+3064,Scottish Terrier,Scottish Terrier,0.9495885968208313,1
+3065,Scottish Terrier,Scottish Terrier,0.9836599826812744,1
+3066,Scottish Terrier,Scottish Terrier,0.9720263481140137,1
+3067,Scottish Terrier,Scottish Terrier,0.9727081656455994,1
+3068,Scottish Terrier,Scottish Terrier,0.9731848239898682,1
+3069,Scottish Terrier,Scottish Terrier,0.9799625873565674,1
+3070,Scottish Terrier,Scottish Terrier,0.9140704274177551,1
+3071,Scottish Terrier,Scottish Terrier,0.7519528269767761,1
+3072,Scottish Terrier,Scottish Terrier,0.9835913777351379,1
+3073,Scottish Terrier,Scottish Terrier,0.9851074814796448,1
+3074,Scottish Terrier,Scottish Terrier,0.944468080997467,1
+3075,Scottish Terrier,Scottish Terrier,0.9433590173721313,1
+3076,Scottish Terrier,Scottish Terrier,0.9784122109413147,1
+3077,Scottish Terrier,Scottish Terrier,0.8419846296310425,1
+3078,Scottish Terrier,Scottish Terrier,0.9540246725082397,1
+3079,Scottish Terrier,Scottish Terrier,0.9839560389518738,1
+3080,Shiba Inu,Miniature Pinscher,0.27805668115615845,0
+3081,Shiba Inu,Shiba Inu,0.9751195311546326,1
+3082,Shiba Inu,Shiba Inu,0.95453941822052,1
+3083,Shiba Inu,Shiba Inu,0.974854588508606,1
+3084,Shiba Inu,Shiba Inu,0.964445173740387,1
+3085,Shiba Inu,Shiba Inu,0.7645853757858276,1
+3086,Shiba Inu,Samoyed,0.7014614939689636,0
+3087,Shiba Inu,Shiba Inu,0.9760947227478027,1
+3088,Shiba Inu,Shiba Inu,0.967420220375061,1
+3089,Shiba Inu,Shiba Inu,0.983226478099823,1
+3090,Shiba Inu,Shiba Inu,0.9865495562553406,1
+3091,Shiba Inu,Shiba Inu,0.989425778388977,1
+3092,Shiba Inu,Shiba Inu,0.9394654035568237,1
+3093,Shiba Inu,Shiba Inu,0.9260674715042114,1
+3094,Shiba Inu,Shiba Inu,0.9795271754264832,1
+3095,Shiba Inu,Shiba Inu,0.983754575252533,1
+3096,Shiba Inu,Shiba Inu,0.9672368168830872,1
+3097,Shiba Inu,Shiba Inu,0.9882760643959045,1
+3098,Shiba Inu,Shiba Inu,0.976321816444397,1
+3099,Shiba Inu,Shiba Inu,0.9854936003684998,1
+3100,Shiba Inu,Shiba Inu,0.9514403343200684,1
+3101,Shiba Inu,Shiba Inu,0.9528367519378662,1
+3102,Shiba Inu,Shiba Inu,0.9879871010780334,1
+3103,Shiba Inu,Shiba Inu,0.9528583884239197,1
+3104,Shiba Inu,Shiba Inu,0.9811376333236694,1
+3105,Shiba Inu,Shiba Inu,0.9842047095298767,1
+3106,Shiba Inu,Shiba Inu,0.9796597361564636,1
+3107,Shiba Inu,Shiba Inu,0.9850308895111084,1
+3108,Shiba Inu,Shiba Inu,0.9711984395980835,1
+3109,Shiba Inu,Shiba Inu,0.9868611693382263,1
+3110,Shiba Inu,Shiba Inu,0.9812765121459961,1
+3111,Shiba Inu,Shiba Inu,0.9838354587554932,1
+3112,Shiba Inu,Shiba Inu,0.9864411950111389,1
+3113,Shiba Inu,Shiba Inu,0.9720557928085327,1
+3114,Shiba Inu,Shiba Inu,0.9454911947250366,1
+3115,Shiba Inu,Shiba Inu,0.98419189453125,1
+3116,Shiba Inu,Shiba Inu,0.9804443120956421,1
+3117,Shiba Inu,Shiba Inu,0.983121931552887,1
+3118,Shiba Inu,Shiba Inu,0.9846293926239014,1
+3119,Shiba Inu,Shiba Inu,0.9746196866035461,1
+3120,Shiba Inu,Shiba Inu,0.9794749021530151,1
+3121,Shiba Inu,Shiba Inu,0.9834203720092773,1
+3122,Shiba Inu,Shiba Inu,0.9765521287918091,1
+3123,Shiba Inu,Shiba Inu,0.983913779258728,1
+3124,Shiba Inu,Shiba Inu,0.986530065536499,1
+3125,Shiba Inu,Shiba Inu,0.9881934523582458,1
+3126,Shiba Inu,Shiba Inu,0.9692121744155884,1
+3127,Shiba Inu,Shiba Inu,0.9858067035675049,1
+3128,Shiba Inu,Shiba Inu,0.9807689189910889,1
+3129,Shiba Inu,Shiba Inu,0.9551788568496704,1
+3130,Shiba Inu,Shiba Inu,0.9839391708374023,1
+3131,Shiba Inu,Shiba Inu,0.8968820571899414,1
+3132,Shiba Inu,Shiba Inu,0.9859267473220825,1
+3133,Shiba Inu,Shiba Inu,0.9875726699829102,1
+3134,Shiba Inu,Shiba Inu,0.9863633513450623,1
+3135,Shiba Inu,Shiba Inu,0.9831786155700684,1
+3136,Shiba Inu,Shiba Inu,0.9712655544281006,1
+3137,Shiba Inu,Shiba Inu,0.843152642250061,1
+3138,Shiba Inu,Shiba Inu,0.8894663453102112,1
+3139,Shiba Inu,Shiba Inu,0.9792550206184387,1
+3140,Shiba Inu,Shiba Inu,0.978484570980072,1
+3141,Shiba Inu,Shiba Inu,0.24387535452842712,1
+3142,Shiba Inu,Shiba Inu,0.9874112010002136,1
+3143,Shiba Inu,Shiba Inu,0.8981447219848633,1
+3144,Shiba Inu,Shiba Inu,0.9774327278137207,1
+3145,Shiba Inu,Shiba Inu,0.8722976446151733,1
+3146,Shiba Inu,Shiba Inu,0.9535723328590393,1
+3147,Shiba Inu,Shiba Inu,0.9830322265625,1
+3148,Shiba Inu,Shiba Inu,0.9853972792625427,1
+3149,Shiba Inu,Shiba Inu,0.9781339764595032,1
+3150,Shiba Inu,Shiba Inu,0.9343745112419128,1
+3151,Shiba Inu,Shiba Inu,0.9871371984481812,1
+3152,Shiba Inu,Shiba Inu,0.9690306782722473,1
+3153,Shiba Inu,Shiba Inu,0.9882875084877014,1
+3154,Shiba Inu,Shiba Inu,0.9785671234130859,1
+3155,Shiba Inu,Shiba Inu,0.9784114360809326,1
+3156,Shiba Inu,Shiba Inu,0.9872445464134216,1
+3157,Shiba Inu,Shiba Inu,0.9873421788215637,1
+3158,Shiba Inu,Shiba Inu,0.9833926558494568,1
+3159,Shiba Inu,Shiba Inu,0.7738352417945862,1
+3160,Shiba Inu,Shiba Inu,0.9810404181480408,1
+3161,Shiba Inu,Shiba Inu,0.9853724837303162,1
+3162,Shiba Inu,Shiba Inu,0.9839586019515991,1
+3163,Shiba Inu,Shiba Inu,0.9767903089523315,1
+3164,Shiba Inu,Shiba Inu,0.9807870388031006,1
+3165,Shiba Inu,Shiba Inu,0.9838956594467163,1
+3166,Shiba Inu,Shiba Inu,0.9832368493080139,1
+3167,Shiba Inu,Shiba Inu,0.9886835217475891,1
+3168,Shiba Inu,Shiba Inu,0.9631884694099426,1
+3169,Shiba Inu,Shiba Inu,0.951232373714447,1
+3170,Shiba Inu,Shiba Inu,0.9739678502082825,1
+3171,Shiba Inu,Shiba Inu,0.9863646030426025,1
+3172,Shiba Inu,Shiba Inu,0.9713382124900818,1
+3173,Shiba Inu,Shiba Inu,0.9622354507446289,1
+3174,Shiba Inu,Shiba Inu,0.982999861240387,1
+3175,Shiba Inu,Shiba Inu,0.9849377870559692,1
+3176,Shiba Inu,Shiba Inu,0.9366917014122009,1
+3177,Shiba Inu,Shiba Inu,0.9820640087127686,1
+3178,Shiba Inu,Shiba Inu,0.9867643117904663,1
+3179,Shiba Inu,Shiba Inu,0.9790791273117065,1
+3180,Siamese,Siamese,0.8880807161331177,1
+3181,Siamese,Siamese,0.9292068481445312,1
+3182,Siamese,Siamese,0.9657882452011108,1
+3183,Siamese,Siamese,0.9753691554069519,1
+3184,Siamese,Siamese,0.9719824194908142,1
+3185,Siamese,Siamese,0.9576810598373413,1
+3186,Siamese,Siamese,0.9286736845970154,1
+3187,Siamese,Siamese,0.8547521829605103,1
+3188,Siamese,Siamese,0.8602752089500427,1
+3189,Siamese,Siamese,0.7362797856330872,1
+3190,Siamese,Birman,0.636258602142334,0
+3191,Siamese,Siamese,0.9645783305168152,1
+3192,Siamese,Siamese,0.44945430755615234,1
+3193,Siamese,Siamese,0.9405007362365723,1
+3194,Siamese,Siamese,0.9588857889175415,1
+3195,Siamese,Siamese,0.974664032459259,1
+3196,Siamese,Siamese,0.9518722891807556,1
+3197,Siamese,Siamese,0.9627724289894104,1
+3198,Siamese,Siamese,0.9767661094665527,1
+3199,Siamese,Birman,0.9502805471420288,0
+3200,Siamese,Siamese,0.9764052629470825,1
+3201,Siamese,Siamese,0.9651123881340027,1
+3202,Siamese,Siamese,0.9622038006782532,1
+3203,Siamese,Siamese,0.9521133303642273,1
+3204,Siamese,Siamese,0.7734967470169067,1
+3205,Siamese,Birman,0.7413350343704224,0
+3206,Siamese,Siamese,0.9796196818351746,1
+3207,Siamese,Siamese,0.9767234325408936,1
+3208,Siamese,Siamese,0.9828381538391113,1
+3209,Siamese,Birman,0.8539565205574036,0
+3210,Siamese,Siamese,0.9795173406600952,1
+3211,Siamese,Siamese,0.9824295043945312,1
+3212,Siamese,Siamese,0.9715112447738647,1
+3213,Siamese,Siamese,0.969079852104187,1
+3214,Siamese,Siamese,0.9774995446205139,1
+3215,Siamese,Siamese,0.9706326127052307,1
+3216,Siamese,Siamese,0.9748970866203308,1
+3217,Siamese,Siamese,0.8269892334938049,1
+3218,Siamese,Siamese,0.9721755385398865,1
+3219,Siamese,Siamese,0.9030651450157166,1
+3220,Siamese,Siamese,0.9758787751197815,1
+3221,Siamese,Siamese,0.9753201603889465,1
+3222,Siamese,Siamese,0.979850172996521,1
+3223,Siamese,Siamese,0.9751347303390503,1
+3224,Siamese,Siamese,0.965373158454895,1
+3225,Siamese,Siamese,0.9734129309654236,1
+3226,Siamese,Siamese,0.9457730650901794,1
+3227,Siamese,Siamese,0.971105694770813,1
+3228,Siamese,Siamese,0.9732422828674316,1
+3229,Siamese,Siamese,0.9757571816444397,1
+3230,Siamese,Siamese,0.8224608302116394,1
+3231,Siamese,Siamese,0.7786957025527954,1
+3232,Siamese,Siamese,0.9661301970481873,1
+3233,Siamese,Siamese,0.8663443326950073,1
+3234,Siamese,Birman,0.7126045227050781,0
+3235,Siamese,Birman,0.9152758121490479,0
+3236,Siamese,Siamese,0.9701179265975952,1
+3237,Siamese,Siamese,0.9783016443252563,1
+3238,Siamese,Siamese,0.8655559420585632,1
+3239,Siamese,Siamese,0.9787255525588989,1
+3240,Siamese,Siamese,0.9734689593315125,1
+3241,Siamese,Siamese,0.9724492430686951,1
+3242,Siamese,Siamese,0.9562995433807373,1
+3243,Siamese,Siamese,0.978390097618103,1
+3244,Siamese,Siamese,0.9340730309486389,1
+3245,Siamese,Siamese,0.9690037369728088,1
+3246,Siamese,Siamese,0.9707343578338623,1
+3247,Siamese,Siamese,0.9821011424064636,1
+3248,Siamese,Siamese,0.9786790013313293,1
+3249,Siamese,Siamese,0.9737467169761658,1
+3250,Siamese,Siamese,0.9803712964057922,1
+3251,Siamese,Siamese,0.9725763201713562,1
+3252,Siamese,Siamese,0.9727746248245239,1
+3253,Siamese,Siamese,0.9641714692115784,1
+3254,Siamese,Siamese,0.839347779750824,1
+3255,Siamese,Siamese,0.9753854870796204,1
+3256,Siamese,Siamese,0.9797838926315308,1
+3257,Siamese,Siamese,0.7019680738449097,1
+3258,Siamese,Siamese,0.9786581993103027,1
+3259,Siamese,Siamese,0.9801141619682312,1
+3260,Siamese,Siamese,0.9254258871078491,1
+3261,Siamese,Siamese,0.9548341035842896,1
+3262,Siamese,Siamese,0.9736955165863037,1
+3263,Siamese,Siamese,0.7991529703140259,1
+3264,Siamese,Siamese,0.9763565063476562,1
+3265,Siamese,Siamese,0.9616521596908569,1
+3266,Siamese,Siamese,0.9776790142059326,1
+3267,Siamese,Siamese,0.9667183756828308,1
+3268,Siamese,Siamese,0.9752062559127808,1
+3269,Siamese,Siamese,0.9565449953079224,1
+3270,Siamese,Siamese,0.9701674580574036,1
+3271,Siamese,Siamese,0.9773226976394653,1
+3272,Siamese,Siamese,0.9731029868125916,1
+3273,Siamese,Siamese,0.9735813736915588,1
+3274,Siamese,Siamese,0.9279195666313171,1
+3275,Siamese,Siamese,0.9781062602996826,1
+3276,Siamese,Siamese,0.9747581481933594,1
+3277,Siamese,Siamese,0.954526424407959,1
+3278,Siamese,Siamese,0.9711892008781433,1
+3279,Siamese,Siamese,0.9431910514831543,1
+3280,Sphynx,Sphynx,0.9532455205917358,1
+3281,Sphynx,Chihuahua,0.7727605700492859,0
+3282,Sphynx,Sphynx,0.8154374957084656,1
+3283,Sphynx,Sphynx,0.6394535303115845,1
+3284,Sphynx,Sphynx,0.9084672927856445,1
+3285,Sphynx,Sphynx,0.9348204135894775,1
+3286,Sphynx,Chihuahua,0.8788759112358093,0
+3287,Sphynx,Sphynx,0.9147644639015198,1
+3288,Sphynx,Sphynx,0.8926637768745422,1
+3289,Sphynx,Sphynx,0.753693163394928,1
+3290,Sphynx,Sphynx,0.9404564499855042,1
+3291,Sphynx,Sphynx,0.8111159205436707,1
+3292,Sphynx,Sphynx,0.913672685623169,1
+3293,Sphynx,Sphynx,0.9394322037696838,1
+3294,Sphynx,Sphynx,0.9790830016136169,1
+3295,Sphynx,Sphynx,0.9115834832191467,1
+3296,Sphynx,Chihuahua,0.4930020272731781,0
+3297,Sphynx,Sphynx,0.9091452956199646,1
+3298,Sphynx,Sphynx,0.9732289910316467,1
+3299,Sphynx,Sphynx,0.9813836216926575,1
+3300,Sphynx,Sphynx,0.942607581615448,1
+3301,Sphynx,Sphynx,0.9485377669334412,1
+3302,Sphynx,Sphynx,0.9526866674423218,1
+3303,Sphynx,Sphynx,0.8726652264595032,1
+3304,Sphynx,Sphynx,0.9622837901115417,1
+3305,Sphynx,Sphynx,0.9746968746185303,1
+3306,Sphynx,Sphynx,0.4763423502445221,1
+3307,Sphynx,Sphynx,0.8549047112464905,1
+3308,Sphynx,Sphynx,0.9244699478149414,1
+3309,Sphynx,Sphynx,0.7359574437141418,1
+3310,Sphynx,Sphynx,0.9540895223617554,1
+3311,Sphynx,Sphynx,0.8526293039321899,1
+3312,Sphynx,Abyssinian,0.8405740857124329,0
+3313,Sphynx,Sphynx,0.9523745179176331,1
+3314,Sphynx,Sphynx,0.9807373881340027,1
+3315,Sphynx,Sphynx,0.9460476040840149,1
+3316,Sphynx,Sphynx,0.8583077192306519,1
+3317,Sphynx,Sphynx,0.976653516292572,1
+3318,Sphynx,Sphynx,0.6409481167793274,1
+3319,Sphynx,Sphynx,0.9366982579231262,1
+3320,Sphynx,Sphynx,0.9822266101837158,1
+3321,Sphynx,Sphynx,0.9740152359008789,1
+3322,Sphynx,Chihuahua,0.4770124852657318,0
+3323,Sphynx,Sphynx,0.9796503782272339,1
+3324,Sphynx,Sphynx,0.9689443111419678,1
+3325,Sphynx,Sphynx,0.9796838760375977,1
+3326,Sphynx,Sphynx,0.966018795967102,1
+3327,Sphynx,Sphynx,0.7199566960334778,1
+3328,Sphynx,Sphynx,0.9428859353065491,1
+3329,Sphynx,Sphynx,0.9727792143821716,1
+3330,Sphynx,Sphynx,0.9723719358444214,1
+3331,Sphynx,Sphynx,0.9271656274795532,1
+3332,Sphynx,Sphynx,0.9460862278938293,1
+3333,Sphynx,Sphynx,0.7736870050430298,1
+3334,Sphynx,Sphynx,0.7784658670425415,1
+3335,Sphynx,Sphynx,0.9490585327148438,1
+3336,Sphynx,Sphynx,0.9680783748626709,1
+3337,Sphynx,Sphynx,0.9570586681365967,1
+3338,Sphynx,Sphynx,0.7355961799621582,1
+3339,Sphynx,Sphynx,0.8727740049362183,1
+3340,Sphynx,Sphynx,0.9496589303016663,1
+3341,Sphynx,Sphynx,0.9612962007522583,1
+3342,Sphynx,Sphynx,0.9679516553878784,1
+3343,Sphynx,Sphynx,0.9446155428886414,1
+3344,Sphynx,Sphynx,0.5382700562477112,1
+3345,Sphynx,Sphynx,0.9611833095550537,1
+3346,Sphynx,Sphynx,0.9707940220832825,1
+3347,Sphynx,Sphynx,0.9300538897514343,1
+3348,Sphynx,Sphynx,0.8806557655334473,1
+3349,Sphynx,Sphynx,0.9768859148025513,1
+3350,Sphynx,Sphynx,0.9784734845161438,1
+3351,Sphynx,Sphynx,0.950015664100647,1
+3352,Sphynx,Sphynx,0.8811901807785034,1
+3353,Sphynx,Sphynx,0.9264530539512634,1
+3354,Sphynx,Sphynx,0.9820268750190735,1
+3355,Sphynx,Sphynx,0.9288395047187805,1
+3356,Sphynx,Sphynx,0.9490118622779846,1
+3357,Sphynx,Sphynx,0.9858960509300232,1
+3358,Sphynx,Sphynx,0.9848271608352661,1
+3359,Sphynx,Sphynx,0.9696605205535889,1
+3360,Sphynx,Sphynx,0.9787430763244629,1
+3361,Sphynx,Sphynx,0.9639670252799988,1
+3362,Sphynx,Sphynx,0.9795350432395935,1
+3363,Sphynx,Sphynx,0.9742024540901184,1
+3364,Sphynx,Sphynx,0.879580557346344,1
+3365,Sphynx,Sphynx,0.7547991871833801,1
+3366,Sphynx,Sphynx,0.9697656035423279,1
+3367,Sphynx,Sphynx,0.9722857475280762,1
+3368,Sphynx,Sphynx,0.9573880434036255,1
+3369,Sphynx,Sphynx,0.5863687992095947,1
+3370,Sphynx,Sphynx,0.9418565630912781,1
+3371,Sphynx,Sphynx,0.9494368433952332,1
+3372,Sphynx,Sphynx,0.9460744857788086,1
+3373,Sphynx,Sphynx,0.8483595252037048,1
+3374,Sphynx,Sphynx,0.9030712246894836,1
+3375,Sphynx,Sphynx,0.9673008322715759,1
+3376,Sphynx,Sphynx,0.9695032835006714,1
+3377,Sphynx,Sphynx,0.9447596669197083,1
+3378,Sphynx,Sphynx,0.5635203719139099,1
+3379,Sphynx,Sphynx,0.8788200616836548,1
+3380,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.9069175124168396,1
+3381,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.9387406706809998,1
+3382,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.9619852900505066,1
+3383,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.5721855759620667,1
+3384,Staffordshire Bull Terrier,Shiba Inu,0.7030892968177795,0
+3385,Staffordshire Bull Terrier,Boxer,0.5001240372657776,0
+3386,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.5632830262184143,1
+3387,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.3961125314235687,1
+3388,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.7819316387176514,1
+3389,Staffordshire Bull Terrier,American Pit Bull Terrier,0.9211553335189819,0
+3390,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.7632642984390259,1
+3391,Staffordshire Bull Terrier,American Bulldog,0.7493705153465271,0
+3392,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.5132105350494385,1
+3393,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.6763337254524231,1
+3394,Staffordshire Bull Terrier,American Bulldog,0.4397376477718353,0
+3395,Staffordshire Bull Terrier,American Bulldog,0.9823091626167297,0
+3396,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.9179326295852661,1
+3397,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.7562138438224792,1
+3398,Staffordshire Bull Terrier,American Pit Bull Terrier,0.21065451204776764,0
+3399,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.9432811737060547,1
+3400,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.5888170599937439,1
+3401,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.9613525867462158,1
+3402,Staffordshire Bull Terrier,American Pit Bull Terrier,0.653952419757843,0
+3403,Staffordshire Bull Terrier,Shiba Inu,0.24391362071037292,0
+3404,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.7497630715370178,1
+3405,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.9142072200775146,1
+3406,Staffordshire Bull Terrier,American Bulldog,0.6346777081489563,0
+3407,Staffordshire Bull Terrier,American Bulldog,0.2982105314731598,0
+3408,Staffordshire Bull Terrier,American Pit Bull Terrier,0.4897375702857971,0
+3409,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.9488568305969238,1
+3410,Staffordshire Bull Terrier,American Pit Bull Terrier,0.6121559739112854,0
+3411,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.42254289984703064,1
+3412,Staffordshire Bull Terrier,American Pit Bull Terrier,0.7183313369750977,0
+3413,Staffordshire Bull Terrier,American Pit Bull Terrier,0.4402621388435364,0
+3414,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.8699659109115601,1
+3415,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.3459112048149109,1
+3416,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.27887463569641113,1
+3417,Staffordshire Bull Terrier,American Pit Bull Terrier,0.39145490527153015,0
+3418,Staffordshire Bull Terrier,American Pit Bull Terrier,0.15706050395965576,0
+3419,Staffordshire Bull Terrier,American Pit Bull Terrier,0.5625077486038208,0
+3420,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.9307356476783752,1
+3421,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.8455150127410889,1
+3422,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.4339282810688019,1
+3423,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.6160845756530762,1
+3424,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.7121572494506836,1
+3425,Staffordshire Bull Terrier,American Bulldog,0.3977218568325043,0
+3426,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.5175270438194275,1
+3427,Staffordshire Bull Terrier,American Pit Bull Terrier,0.5770216584205627,0
+3428,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.9651429057121277,1
+3429,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.9331404566764832,1
+3430,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.8964086174964905,1
+3431,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.915431797504425,1
+3432,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.9654930233955383,1
+3433,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.9127695560455322,1
+3434,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.9722703695297241,1
+3435,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.4921192228794098,1
+3436,Staffordshire Bull Terrier,American Pit Bull Terrier,0.8489316701889038,0
+3437,Staffordshire Bull Terrier,American Pit Bull Terrier,0.9474220871925354,0
+3438,Staffordshire Bull Terrier,American Pit Bull Terrier,0.8099397420883179,0
+3439,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.32273298501968384,1
+3440,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.7379955053329468,1
+3441,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.7715205550193787,1
+3442,Staffordshire Bull Terrier,American Pit Bull Terrier,0.33252835273742676,0
+3443,Staffordshire Bull Terrier,American Bulldog,0.8929399251937866,0
+3444,Staffordshire Bull Terrier,Shiba Inu,0.32691237330436707,0
+3445,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.6543482542037964,1
+3446,Staffordshire Bull Terrier,Shiba Inu,0.15909923613071442,0
+3447,Staffordshire Bull Terrier,Shiba Inu,0.30863237380981445,0
+3448,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.7451625466346741,1
+3449,Staffordshire Bull Terrier,American Bulldog,0.9228596687316895,0
+3450,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.6484595537185669,1
+3451,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.9265756607055664,1
+3452,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.5971464514732361,1
+3453,Staffordshire Bull Terrier,American Bulldog,0.970542311668396,0
+3454,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.7881831526756287,1
+3455,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.9545516967773438,1
+3456,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.9552499651908875,1
+3457,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.6825330257415771,1
+3458,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.9435730576515198,1
+3459,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.9640843868255615,1
+3460,Staffordshire Bull Terrier,American Pit Bull Terrier,0.7609180808067322,0
+3461,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.5446468591690063,1
+3462,Staffordshire Bull Terrier,American Pit Bull Terrier,0.42898333072662354,0
+3463,Staffordshire Bull Terrier,American Pit Bull Terrier,0.3042483925819397,0
+3464,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.8215610384941101,1
+3465,Staffordshire Bull Terrier,American Bulldog,0.5422859191894531,0
+3466,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.945213794708252,1
+3467,Staffordshire Bull Terrier,Beagle,0.5352781414985657,0
+3468,Staffordshire Bull Terrier,American Bulldog,0.39849793910980225,0
+3469,Wheaten Terrier,Wheaten Terrier,0.9767553210258484,1
+3470,Wheaten Terrier,Wheaten Terrier,0.9789301156997681,1
+3471,Wheaten Terrier,Wheaten Terrier,0.980263888835907,1
+3472,Wheaten Terrier,Wheaten Terrier,0.9798629879951477,1
+3473,Wheaten Terrier,Wheaten Terrier,0.34042567014694214,1
+3474,Wheaten Terrier,Wheaten Terrier,0.9848797917366028,1
+3475,Wheaten Terrier,Wheaten Terrier,0.981255054473877,1
+3476,Wheaten Terrier,Wheaten Terrier,0.9703202843666077,1
+3477,Wheaten Terrier,Wheaten Terrier,0.8739808201789856,1
+3478,Wheaten Terrier,Wheaten Terrier,0.9685617685317993,1
+3479,Wheaten Terrier,Wheaten Terrier,0.817876935005188,1
+3480,Wheaten Terrier,Wheaten Terrier,0.9176111221313477,1
+3481,Wheaten Terrier,Wheaten Terrier,0.9138712882995605,1
+3482,Wheaten Terrier,Wheaten Terrier,0.9765347242355347,1
+3483,Wheaten Terrier,Wheaten Terrier,0.9509870409965515,1
+3484,Wheaten Terrier,Wheaten Terrier,0.8250255584716797,1
+3485,Wheaten Terrier,Wheaten Terrier,0.9709341526031494,1
+3486,Wheaten Terrier,Wheaten Terrier,0.9691054821014404,1
+3487,Wheaten Terrier,Wheaten Terrier,0.9645507335662842,1
+3488,Wheaten Terrier,Wheaten Terrier,0.9808397889137268,1
+3489,Wheaten Terrier,Wheaten Terrier,0.975623369216919,1
+3490,Wheaten Terrier,Wheaten Terrier,0.921126127243042,1
+3491,Wheaten Terrier,Wheaten Terrier,0.9701663255691528,1
+3492,Wheaten Terrier,Wheaten Terrier,0.973316490650177,1
+3493,Wheaten Terrier,Wheaten Terrier,0.8453986644744873,1
+3494,Wheaten Terrier,Wheaten Terrier,0.8665796518325806,1
+3495,Wheaten Terrier,Wheaten Terrier,0.982174277305603,1
+3496,Wheaten Terrier,Scottish Terrier,0.30259421467781067,0
+3497,Wheaten Terrier,Havanese,0.17051370441913605,0
+3498,Wheaten Terrier,Havanese,0.24613645672798157,0
+3499,Wheaten Terrier,Wheaten Terrier,0.9585478901863098,1
+3500,Wheaten Terrier,Great Pyrenees,0.2771925926208496,0
+3501,Wheaten Terrier,Wheaten Terrier,0.8646368384361267,1
+3502,Wheaten Terrier,Wheaten Terrier,0.9752756357192993,1
+3503,Wheaten Terrier,Wheaten Terrier,0.9578297734260559,1
+3504,Wheaten Terrier,Wheaten Terrier,0.8814170360565186,1
+3505,Wheaten Terrier,Wheaten Terrier,0.561614453792572,1
+3506,Wheaten Terrier,Wheaten Terrier,0.9513750672340393,1
+3507,Wheaten Terrier,Wheaten Terrier,0.9709739685058594,1
+3508,Wheaten Terrier,Wheaten Terrier,0.9610579609870911,1
+3509,Wheaten Terrier,Wheaten Terrier,0.8990755677223206,1
+3510,Wheaten Terrier,Wheaten Terrier,0.947372555732727,1
+3511,Wheaten Terrier,Wheaten Terrier,0.9610605239868164,1
+3512,Wheaten Terrier,Wheaten Terrier,0.9749550819396973,1
+3513,Wheaten Terrier,Wheaten Terrier,0.9652378559112549,1
+3514,Wheaten Terrier,Wheaten Terrier,0.9713260531425476,1
+3515,Wheaten Terrier,Wheaten Terrier,0.9760781526565552,1
+3516,Wheaten Terrier,Great Pyrenees,0.8607208132743835,0
+3517,Wheaten Terrier,Wheaten Terrier,0.7811259627342224,1
+3518,Wheaten Terrier,Wheaten Terrier,0.9706210494041443,1
+3519,Wheaten Terrier,Wheaten Terrier,0.8072207570075989,1
+3520,Wheaten Terrier,Wheaten Terrier,0.4250660240650177,1
+3521,Wheaten Terrier,Wheaten Terrier,0.98127281665802,1
+3522,Wheaten Terrier,Wheaten Terrier,0.9857946634292603,1
+3523,Wheaten Terrier,Wheaten Terrier,0.9582821130752563,1
+3524,Wheaten Terrier,Wheaten Terrier,0.956436276435852,1
+3525,Wheaten Terrier,Wheaten Terrier,0.9614452719688416,1
+3526,Wheaten Terrier,Wheaten Terrier,0.7407054901123047,1
+3527,Wheaten Terrier,Wheaten Terrier,0.9822672009468079,1
+3528,Wheaten Terrier,Wheaten Terrier,0.9787454605102539,1
+3529,Wheaten Terrier,Wheaten Terrier,0.9045570492744446,1
+3530,Wheaten Terrier,English Cocker Spaniel,0.4271155297756195,0
+3531,Wheaten Terrier,Wheaten Terrier,0.9808644652366638,1
+3532,Wheaten Terrier,Wheaten Terrier,0.9519073963165283,1
+3533,Wheaten Terrier,Wheaten Terrier,0.9742541909217834,1
+3534,Wheaten Terrier,Wheaten Terrier,0.10545160621404648,1
+3535,Wheaten Terrier,Havanese,0.38199299573898315,0
+3536,Wheaten Terrier,Wheaten Terrier,0.7520655989646912,1
+3537,Wheaten Terrier,Wheaten Terrier,0.9746471643447876,1
+3538,Wheaten Terrier,Wheaten Terrier,0.7416066527366638,1
+3539,Wheaten Terrier,Wheaten Terrier,0.9811992645263672,1
+3540,Wheaten Terrier,Wheaten Terrier,0.9717510342597961,1
+3541,Wheaten Terrier,Wheaten Terrier,0.9114277958869934,1
+3542,Wheaten Terrier,Wheaten Terrier,0.9772908091545105,1
+3543,Wheaten Terrier,Wheaten Terrier,0.8698274493217468,1
+3544,Wheaten Terrier,Wheaten Terrier,0.9664347171783447,1
+3545,Wheaten Terrier,Wheaten Terrier,0.9775530099868774,1
+3546,Wheaten Terrier,Wheaten Terrier,0.37999632954597473,1
+3547,Wheaten Terrier,Wheaten Terrier,0.972958505153656,1
+3548,Wheaten Terrier,Wheaten Terrier,0.9440465569496155,1
+3549,Wheaten Terrier,Wheaten Terrier,0.9774563908576965,1
+3550,Wheaten Terrier,Wheaten Terrier,0.9666926860809326,1
+3551,Wheaten Terrier,Wheaten Terrier,0.9736492037773132,1
+3552,Wheaten Terrier,Wheaten Terrier,0.9658877849578857,1
+3553,Wheaten Terrier,Wheaten Terrier,0.4472746253013611,1
+3554,Wheaten Terrier,Wheaten Terrier,0.38673144578933716,1
+3555,Wheaten Terrier,English Cocker Spaniel,0.4105571508407593,0
+3556,Wheaten Terrier,Wheaten Terrier,0.9780529141426086,1
+3557,Wheaten Terrier,Wheaten Terrier,0.723247230052948,1
+3558,Wheaten Terrier,Wheaten Terrier,0.929600715637207,1
+3559,Wheaten Terrier,Wheaten Terrier,0.7178741693496704,1
+3560,Wheaten Terrier,Wheaten Terrier,0.901622474193573,1
+3561,Wheaten Terrier,Wheaten Terrier,0.9657548069953918,1
+3562,Wheaten Terrier,Wheaten Terrier,0.9824913144111633,1
+3563,Wheaten Terrier,Wheaten Terrier,0.9575697779655457,1
+3564,Wheaten Terrier,Wheaten Terrier,0.9803496599197388,1
+3565,Wheaten Terrier,Wheaten Terrier,0.9470897912979126,1
+3566,Wheaten Terrier,Wheaten Terrier,0.9685776829719543,1
+3567,Wheaten Terrier,Wheaten Terrier,0.9823563694953918,1
+3568,Wheaten Terrier,Wheaten Terrier,0.9700779318809509,1
+3569,Yorkshire Terrier,Yorkshire Terrier,0.9616179466247559,1
+3570,Yorkshire Terrier,Yorkshire Terrier,0.8458230495452881,1
+3571,Yorkshire Terrier,Yorkshire Terrier,0.7956013083457947,1
+3572,Yorkshire Terrier,Yorkshire Terrier,0.9270477890968323,1
+3573,Yorkshire Terrier,Yorkshire Terrier,0.9729265570640564,1
+3574,Yorkshire Terrier,Yorkshire Terrier,0.9786952137947083,1
+3575,Yorkshire Terrier,Yorkshire Terrier,0.7124807834625244,1
+3576,Yorkshire Terrier,Yorkshire Terrier,0.9704317450523376,1
+3577,Yorkshire Terrier,Yorkshire Terrier,0.7750581502914429,1
+3578,Yorkshire Terrier,Havanese,0.930902898311615,0
+3579,Yorkshire Terrier,Yorkshire Terrier,0.9719070792198181,1
+3580,Yorkshire Terrier,Yorkshire Terrier,0.9504689574241638,1
+3581,Yorkshire Terrier,Yorkshire Terrier,0.9832102060317993,1
+3582,Yorkshire Terrier,Yorkshire Terrier,0.9839986562728882,1
+3583,Yorkshire Terrier,Yorkshire Terrier,0.983744740486145,1
+3584,Yorkshire Terrier,Yorkshire Terrier,0.9819366335868835,1
+3585,Yorkshire Terrier,Yorkshire Terrier,0.9326357245445251,1
+3586,Yorkshire Terrier,Yorkshire Terrier,0.978297770023346,1
+3587,Yorkshire Terrier,Yorkshire Terrier,0.980293869972229,1
+3588,Yorkshire Terrier,Yorkshire Terrier,0.9782969951629639,1
+3589,Yorkshire Terrier,Yorkshire Terrier,0.9758530855178833,1
+3590,Yorkshire Terrier,Yorkshire Terrier,0.9739025235176086,1
+3591,Yorkshire Terrier,Yorkshire Terrier,0.9612323045730591,1
+3592,Yorkshire Terrier,Yorkshire Terrier,0.9682753682136536,1
+3593,Yorkshire Terrier,Yorkshire Terrier,0.9766476154327393,1
+3594,Yorkshire Terrier,Yorkshire Terrier,0.9731041193008423,1
+3595,Yorkshire Terrier,Yorkshire Terrier,0.9630492925643921,1
+3596,Yorkshire Terrier,Yorkshire Terrier,0.7910223007202148,1
+3597,Yorkshire Terrier,Yorkshire Terrier,0.9876854419708252,1
+3598,Yorkshire Terrier,Yorkshire Terrier,0.9686298966407776,1
+3599,Yorkshire Terrier,Yorkshire Terrier,0.9802610278129578,1
+3600,Yorkshire Terrier,Yorkshire Terrier,0.9853392839431763,1
+3601,Yorkshire Terrier,Yorkshire Terrier,0.9749501943588257,1
+3602,Yorkshire Terrier,Yorkshire Terrier,0.9758018851280212,1
+3603,Yorkshire Terrier,Yorkshire Terrier,0.9544663429260254,1
+3604,Yorkshire Terrier,Yorkshire Terrier,0.9811177849769592,1
+3605,Yorkshire Terrier,Yorkshire Terrier,0.9317715764045715,1
+3606,Yorkshire Terrier,Yorkshire Terrier,0.9745663404464722,1
+3607,Yorkshire Terrier,Yorkshire Terrier,0.8812229633331299,1
+3608,Yorkshire Terrier,Yorkshire Terrier,0.9824451804161072,1
+3609,Yorkshire Terrier,Yorkshire Terrier,0.9810035228729248,1
+3610,Yorkshire Terrier,Yorkshire Terrier,0.9761836528778076,1
+3611,Yorkshire Terrier,Yorkshire Terrier,0.972797155380249,1
+3612,Yorkshire Terrier,Yorkshire Terrier,0.9178786873817444,1
+3613,Yorkshire Terrier,Yorkshire Terrier,0.979121208190918,1
+3614,Yorkshire Terrier,Yorkshire Terrier,0.97576504945755,1
+3615,Yorkshire Terrier,Yorkshire Terrier,0.9454576373100281,1
+3616,Yorkshire Terrier,Yorkshire Terrier,0.9780168533325195,1
+3617,Yorkshire Terrier,Yorkshire Terrier,0.982956051826477,1
+3618,Yorkshire Terrier,Yorkshire Terrier,0.9720134139060974,1
+3619,Yorkshire Terrier,Yorkshire Terrier,0.9657504558563232,1
+3620,Yorkshire Terrier,Yorkshire Terrier,0.9813840389251709,1
+3621,Yorkshire Terrier,Yorkshire Terrier,0.9773746132850647,1
+3622,Yorkshire Terrier,Yorkshire Terrier,0.9738508462905884,1
+3623,Yorkshire Terrier,Yorkshire Terrier,0.9783621430397034,1
+3624,Yorkshire Terrier,Yorkshire Terrier,0.9356552958488464,1
+3625,Yorkshire Terrier,Yorkshire Terrier,0.9687591195106506,1
+3626,Yorkshire Terrier,Yorkshire Terrier,0.982232928276062,1
+3627,Yorkshire Terrier,Yorkshire Terrier,0.9602892994880676,1
+3628,Yorkshire Terrier,Yorkshire Terrier,0.9846159815788269,1
+3629,Yorkshire Terrier,Yorkshire Terrier,0.9826300740242004,1
+3630,Yorkshire Terrier,Yorkshire Terrier,0.9762867093086243,1
+3631,Yorkshire Terrier,Yorkshire Terrier,0.9173112511634827,1
+3632,Yorkshire Terrier,Yorkshire Terrier,0.9824602603912354,1
+3633,Yorkshire Terrier,Yorkshire Terrier,0.9776303172111511,1
+3634,Yorkshire Terrier,Yorkshire Terrier,0.9762164950370789,1
+3635,Yorkshire Terrier,Yorkshire Terrier,0.436355859041214,1
+3636,Yorkshire Terrier,Yorkshire Terrier,0.9886907339096069,1
+3637,Yorkshire Terrier,Yorkshire Terrier,0.7924412488937378,1
+3638,Yorkshire Terrier,Yorkshire Terrier,0.9805230498313904,1
+3639,Yorkshire Terrier,Yorkshire Terrier,0.9772810339927673,1
+3640,Yorkshire Terrier,Yorkshire Terrier,0.8566318154335022,1
+3641,Yorkshire Terrier,Yorkshire Terrier,0.9797684550285339,1
+3642,Yorkshire Terrier,Yorkshire Terrier,0.9771668314933777,1
+3643,Yorkshire Terrier,Yorkshire Terrier,0.953036367893219,1
+3644,Yorkshire Terrier,Yorkshire Terrier,0.974087655544281,1
+3645,Yorkshire Terrier,Yorkshire Terrier,0.9753246307373047,1
+3646,Yorkshire Terrier,Yorkshire Terrier,0.8035704493522644,1
+3647,Yorkshire Terrier,Yorkshire Terrier,0.9815952777862549,1
+3648,Yorkshire Terrier,Yorkshire Terrier,0.9802553653717041,1
+3649,Yorkshire Terrier,Yorkshire Terrier,0.9760594367980957,1
+3650,Yorkshire Terrier,Yorkshire Terrier,0.9761310815811157,1
+3651,Yorkshire Terrier,Yorkshire Terrier,0.9694823622703552,1
+3652,Yorkshire Terrier,Yorkshire Terrier,0.9591560363769531,1
+3653,Yorkshire Terrier,Yorkshire Terrier,0.9804149866104126,1
+3654,Yorkshire Terrier,Yorkshire Terrier,0.9648901224136353,1
+3655,Yorkshire Terrier,Yorkshire Terrier,0.9810242652893066,1
+3656,Yorkshire Terrier,Yorkshire Terrier,0.9307271838188171,1
+3657,Yorkshire Terrier,Yorkshire Terrier,0.979117751121521,1
+3658,Yorkshire Terrier,Yorkshire Terrier,0.9162045121192932,1
+3659,Yorkshire Terrier,Yorkshire Terrier,0.9795702695846558,1
+3660,Yorkshire Terrier,Yorkshire Terrier,0.9791008234024048,1
+3661,Yorkshire Terrier,Yorkshire Terrier,0.5590692162513733,1
+3662,Yorkshire Terrier,Yorkshire Terrier,0.979616641998291,1
+3663,Yorkshire Terrier,Yorkshire Terrier,0.969636082649231,1
+3664,Yorkshire Terrier,Yorkshire Terrier,0.803617537021637,1
+3665,Yorkshire Terrier,Yorkshire Terrier,0.9794187545776367,1
+3666,Yorkshire Terrier,Yorkshire Terrier,0.9657261967658997,1
+3667,Yorkshire Terrier,Yorkshire Terrier,0.9314457774162292,1
+3668,Yorkshire Terrier,Yorkshire Terrier,0.8965849280357361,1

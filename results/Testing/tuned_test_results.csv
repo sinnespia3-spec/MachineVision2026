@@ -1,0 +1,4 @@
+task,model,experiment,method,trial_id,learning_rate,batch_size,weight_decay,best_epoch,val_plain_loss,val_plain_accuracy,test_loss,test_accuracy,time_seconds
+D_Hyperparameter_Tuning,ResNet50,ResNet50,Hyperparameter Tuning,48398_00005,5e-05,32,0.0001,5,0.18891170286182044,94.65579710144928,0.27659023229441937,91.4418097574271,203.38100361824036
+D_Hyperparameter_Tuning,Swin,Swin,Hyperparameter Tuning,bbfb6_00004,5e-05,16,0.0001,5,0.1882503954626188,94.29347826086956,0.2693495737368677,92.15044971381847,227.99499535560608
+D_Hyperparameter_Tuning,ViT,ViT,Hyperparameter Tuning,b7275_00000,1e-05,8,0.0001,5,0.2249817208967347,93.20652173913044,0.2823248990052693,92.4502589261379,651.5021548271179
