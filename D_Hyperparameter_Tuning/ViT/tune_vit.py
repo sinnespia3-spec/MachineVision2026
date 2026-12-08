@@ -5,14 +5,8 @@
 # Ray Tune - Grid Search and ASHA
 # ============================================================
 
-# IMPORT LIBRARIES
-
-import os
-import csv
-import json
-import random
-import time
-import tempfile
+# Import libraries
+import os, csv, json, random, time, tempfile
 from pathlib import Path
 
 import numpy as np
@@ -30,14 +24,9 @@ from ray.tune import Checkpoint
 from ray.tune.schedulers import ASHAScheduler
 
 
-# ============================================================
-# SETTINGS
-# ============================================================
-
+# Settings
 ROOT = Path(__file__).resolve().parents[2]
-
 DATA_DIR = ROOT / "data"
-
 RESULT_DIR = ROOT / "results" / "D_Hyperparameter_Tuning" / "ViT"
 
 RAY_STORAGE = Path.home() / "ray_mv2026"
@@ -46,14 +35,8 @@ EXPERIMENT_NAME = "vit_grid15"
 SEED = 42
 NUM_CLASSES = 37
 
-LEARNING_RATES = [
-    0.00001,
-    0.00005,
-    0.0001,
-    0.0005,
-    0.001
-]
-
+# Search space: 5 learning rates x 3 batch sizes = 15 trials
+LEARNING_RATES = [0.00001, 0.00005, 0.0001, 0.0005, 0.001]
 BATCH_SIZES = [8, 16, 32]
 
 WEIGHT_DECAY = 0.0001
@@ -69,26 +52,19 @@ BEST_MODEL_PATH = RESULT_DIR / "best_model.pth"
 BEST_CONFIG_PATH = RESULT_DIR / "best_config.json"
 
 
-# ============================================================
-# DATA AUGMENTATION AND DATASET
-# ============================================================
-
+# Data augmentation
 def load_data(batch_size):
 
     aug_transform = transforms.Compose([
         transforms.Resize((224, 224)),
-
         transforms.RandomHorizontalFlip(p=0.5),
-
         transforms.ColorJitter(
             brightness=0.2,
             contrast=0.2,
             saturation=0.1,
             hue=0.02
         ),
-
         transforms.ToTensor(),
-
         transforms.Normalize(
             mean=[0.485, 0.456, 0.406],
             std=[0.229, 0.224, 0.225]
@@ -97,9 +73,7 @@ def load_data(batch_size):
 
     plain_transform = transforms.Compose([
         transforms.Resize((224, 224)),
-
         transforms.ToTensor(),
-
         transforms.Normalize(
             mean=[0.485, 0.456, 0.406],
             std=[0.229, 0.224, 0.225]
@@ -124,6 +98,7 @@ def load_data(batch_size):
 
     generator = torch.Generator().manual_seed(SEED)
 
+    # Same 70/30 split as in all other experiments
     indices = torch.randperm(
         len(aug_dataset),
         generator=generator
@@ -171,10 +146,7 @@ def load_data(batch_size):
     return train_loader, val_aug_loader, val_plain_loader
 
 
-# ============================================================
-# VALIDATION FUNCTION
-# ============================================================
-
+# Validation function
 def evaluate(model, loader, criterion):
 
     model.eval()
@@ -206,10 +178,7 @@ def evaluate(model, loader, criterion):
     return average_loss, accuracy
 
 
-# ============================================================
-# SAVE RESULTS
-# ============================================================
-
+# Save results
 def save_results(row, model):
 
     rows = []
@@ -220,8 +189,7 @@ def save_results(row, model):
 
             rows = list(csv.DictReader(file))
 
-    # Remove duplicate epochs after resume
-
+    # Avoid duplicate epochs when resuming
     rows = [
         old_row for old_row in rows
         if not (
@@ -232,10 +200,9 @@ def save_results(row, model):
 
     rows.append(row)
 
+    # Save to a temporary file before replacing
     temporary_path = HISTORY_PATH.with_suffix(".tmp")
-
     with open(temporary_path, "w", newline="") as file:
-
         writer = csv.DictWriter(
             file,
             fieldnames=list(row.keys())
@@ -246,12 +213,9 @@ def save_results(row, model):
 
     os.replace(temporary_path, HISTORY_PATH)
 
-    # Save best model based on plain validation loss
-
+   # Save the best model across all trials
     best_loss = float("inf")
-
     if BEST_MODEL_PATH.exists():
-
         previous_best = torch.load(
             BEST_MODEL_PATH,
             map_location=DEVICE,
@@ -259,13 +223,10 @@ def save_results(row, model):
         )
 
         best_loss = previous_best["val_plain_loss"]
-
         del previous_best
 
     if row["val_plain_loss"] < best_loss:
-
         temporary_model = BEST_MODEL_PATH.with_suffix(".tmp")
-
         torch.save(
             {
                 "model_state_dict": model.state_dict(),
@@ -283,18 +244,13 @@ def save_results(row, model):
         print("New best model saved.")
 
 
-# ============================================================
-# TRAINING FUNCTION
-# ============================================================
-
+# Training function
 def train_vit(config):
 
-    # REPRODUCIBILITY
-
+    # Same seed for every trial, so differences come from the hyperparameters
     random.seed(SEED)
     np.random.seed(SEED)
     torch.manual_seed(SEED)
-
     torch.set_num_threads(CPU_COUNT)
 
     learning_rate = config["learning_rate"]
@@ -306,17 +262,14 @@ def train_vit(config):
         batch_size
     )
 
-    # MODEL
-
+    # ViT-B/16
     model = vit_b_16(
         weights=ViT_B_16_Weights.DEFAULT
     )
-
     model.heads.head = nn.Linear(
         model.heads.head.in_features,
         NUM_CLASSES
     )
-
     model = model.to(DEVICE)
 
     criterion = nn.CrossEntropyLoss()
@@ -327,14 +280,14 @@ def train_vit(config):
         weight_decay=WEIGHT_DECAY
     )
 
-    # CHECKPOINT AND RESUME
-
+    # Checkpoint and resume
     start_epoch = 0
 
     checkpoint = tune.get_checkpoint()
 
     if checkpoint is not None:
 
+        # weights_only=False because the checkpoint stores RNG states
         with checkpoint.as_directory() as checkpoint_dir:
 
             checkpoint_data = torch.load(
@@ -346,7 +299,6 @@ def train_vit(config):
         model.load_state_dict(
             checkpoint_data["model_state_dict"]
         )
-
         optimizer.load_state_dict(
             checkpoint_data["optimizer_state_dict"]
         )
@@ -361,8 +313,7 @@ def train_vit(config):
 
         print(f"Resuming from epoch {start_epoch + 1}")
 
-    # PRINT SETTINGS
-
+    # Print settings
     print("=" * 60)
     print("VIT B/16 - HYPERPARAMETER TUNING")
     print("=" * 60)
@@ -376,12 +327,12 @@ def train_vit(config):
     print(f"Max epochs:     {MAX_EPOCHS}")
     print("Augmentation:   ColorJitter + Flip")
 
-    # TRAINING LOOP
-
+    # Training loop
     for epoch in range(start_epoch, MAX_EPOCHS):
 
         start_time = time.time()
 
+        # Training phase
         model.train()
 
         running_loss = 0.0
@@ -394,16 +345,12 @@ def train_vit(config):
             labels = labels.to(DEVICE)
 
             optimizer.zero_grad()
-
             outputs = model(images)
-
             loss = criterion(outputs, labels)
-
             loss.backward()
             optimizer.step()
 
             running_loss += loss.item() * labels.size(0)
-
             predictions = outputs.argmax(dim=1)
 
             correct += (predictions == labels).sum().item()
@@ -412,8 +359,7 @@ def train_vit(config):
         train_loss = running_loss / total
         train_accuracy = 100 * correct / total
 
-        # VALIDATION
-
+        # Validation phase
         val_aug_loss, val_aug_accuracy = evaluate(
             model,
             val_aug_loader,
@@ -428,8 +374,7 @@ def train_vit(config):
 
         elapsed_time = time.time() - start_time
 
-        # SAVE EPOCH RESULTS
-
+        # Save epochs results
         row = {
             "trial_id": trial_id,
             "learning_rate": learning_rate,
@@ -447,6 +392,7 @@ def train_vit(config):
 
         save_results(row, model)
 
+        # Print results
         print("-" * 60)
         print(f"Epoch {epoch + 1}/{MAX_EPOCHS}")
         print(f"Train Loss:     {train_loss:.4f}")
@@ -458,8 +404,7 @@ def train_vit(config):
         print(f"Time:           {elapsed_time:.1f}s")
         print("Results saved.")
 
-        # SAVE CHECKPOINT AND REPORT TO RAY TUNE
-
+        # Save checkpoint and report to Ray Tune
         with tempfile.TemporaryDirectory() as checkpoint_dir:
 
             torch.save(
@@ -482,10 +427,7 @@ def train_vit(config):
             )
 
 
-# ============================================================
-# MAIN FUNCTION
-# ============================================================
-
+# Main function
 def main():
 
     RESULT_DIR.mkdir(
@@ -494,13 +436,11 @@ def main():
     )
 
     experiment_path = RAY_STORAGE / EXPERIMENT_NAME
-
     can_restore = tune.Tuner.can_restore(
         str(experiment_path)
     )
 
-    # SAVE EXPERIMENT SETTINGS
-
+    # Save experiment settings
     experiment_config = {
         "model": "ViT-B/16",
         "weights": "ImageNet pretrained",
@@ -537,59 +477,46 @@ def main():
 
     config_path = RESULT_DIR / "config.json"
 
+    # Refuse to continue if the settings changed since the first run
     if config_path.exists():
-
         with open(config_path, "r") as file:
-
             previous_config = json.load(file)
-
         if previous_config != experiment_config:
-
             raise RuntimeError(
                 "Experiment settings have changed."
             )
 
+    # Refuse to start fresh if old results exist that Ray cannot restore
     if not can_restore and (
         HISTORY_PATH.exists()
         or BEST_MODEL_PATH.exists()
         or experiment_path.exists()
     ):
-
         raise RuntimeError(
             "Existing results found, but experiment cannot "
             "be restored. Existing files will not be overwritten."
         )
 
     with open(config_path, "w") as file:
-
         json.dump(
             experiment_config,
             file,
             indent=4
         )
 
-    # HYPERPARAMETER SEARCH SPACE
-
+    # Grid search
     search_space = {
-        "learning_rate": tune.grid_search(
-            LEARNING_RATES
-        ),
-
-        "batch_size": tune.grid_search(
-            BATCH_SIZES
-        )
+        "learning_rate": tune.grid_search(LEARNING_RATES),
+        "batch_size": tune.grid_search(BATCH_SIZES)
     }
 
-    # ASHA SCHEDULER
-
+   # ASHA: after 2 and 4 epochs, only the better half of the trials continues
     scheduler = ASHAScheduler(
         time_attr="training_iteration",
         max_t=MAX_EPOCHS,
         grace_period=2,
         reduction_factor=2
     )
-
-    # INITIALIZE RAY
 
     ray.init(
         num_cpus=CPU_COUNT,
@@ -606,8 +533,7 @@ def main():
 
     try:
 
-        # RESTORE OR START EXPERIMENT
-
+        # Resume or start experiment
         if can_restore:
 
             print("Restoring existing ViT experiment.")
@@ -648,19 +574,15 @@ def main():
 
         results = tuner.fit()
 
-        # COLLECT TUNING RESULTS
-
+        # Summary: the best epoch of every trial, sorted by plain validation loss
         summary_rows = []
 
         for result in results:
-
             if result.error is not None:
-
                 print(f"Trial error: {result.error}")
                 continue
 
             dataframe = result.metrics_dataframe
-
             if dataframe is None or dataframe.empty:
 
                 continue
@@ -701,19 +623,14 @@ def main():
             key=lambda row: row["val_plain_loss"]
         )
 
-        # SAVE FINAL TUNING RESULTS
-
+        # Save final tuning results
         if summary_rows:
-
             summary_path = RESULT_DIR / "tuning_results.csv"
-
             with open(summary_path, "w", newline="") as file:
-
                 writer = csv.DictWriter(
                     file,
                     fieldnames=list(summary_rows[0].keys())
                 )
-
                 writer.writeheader()
                 writer.writerows(summary_rows)
 
@@ -722,7 +639,6 @@ def main():
             print("=" * 60)
 
             for key, value in summary_rows[0].items():
-
                 print(f"{key}: {value}")
 
         print(
@@ -733,10 +649,8 @@ def main():
         print(f"Results saved to: {RESULT_DIR}")
 
     finally:
-
         ray.shutdown()
 
 
 if __name__ == "__main__":
-
     main()

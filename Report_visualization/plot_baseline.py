@@ -6,22 +6,14 @@
 
 import csv
 from pathlib import Path
+
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 
-
-# ============================================================
-# SETTINGS
-# ============================================================
-
+# Settings
 ROOT = Path(__file__).resolve().parents[1]
-
 DATA_DIR = ROOT / "results" / "B_Baseline"
-
-RESULT_DIR = (
-    ROOT / "results" / "Report_Visualization" / "B_Baseline"
-)
-
+RESULT_DIR = (ROOT / "results" / "Report_Visualization" / "B_Baseline")
 RESULT_DIR.mkdir(parents=True, exist_ok=True)
 
 COLORS = {
@@ -59,16 +51,10 @@ plt.rcParams.update({
 })
 
 
-# ============================================================
-# LOAD RAW DATA
-# ============================================================
-
+# Load raw data
 results = {}
-
 for model, prefix in MODELS.items():
-
     for initialization in ["pretrained", "random"]:
-
         file_path = (
             DATA_DIR
             / model
@@ -77,21 +63,15 @@ for model, prefix in MODELS.items():
         )
 
         with open(file_path, "r", newline="", encoding="utf-8-sig") as file:
-
             rows = list(csv.DictReader(file))
-
         rows.sort(key=lambda row: int(row["epoch"]))
-
         results[(model, initialization)] = rows
 
         print(f"Loaded: {model} - {initialization}")
         print(f"Epochs: {len(rows)}")
 
 
-# ============================================================
-# LEGEND
-# ============================================================
-
+# Shared legend
 legend_elements = [
 
     Line2D(
@@ -131,16 +111,10 @@ legend_elements = [
 ]
 
 
-# ============================================================
-# PLOT FUNCTION
-# ============================================================
-
+# Plot function
 def plot_metric(ax, metric, title, ylabel):
-
     for (model, initialization), rows in results.items():
-
         epochs = [int(row["epoch"]) for row in rows]
-
         values = [float(row[metric]) for row in rows]
 
         ax.plot(
@@ -154,13 +128,10 @@ def plot_metric(ax, metric, title, ylabel):
         )
 
     ax.set_title(title, fontweight="bold")
-
     ax.set_xlabel("Epoch")
     ax.set_ylabel(ylabel)
-
     ax.set_xlim(1, 20)
     ax.set_xticks([1, 5, 10, 15, 20])
-
     ax.grid(
         True,
         linestyle="--",
@@ -168,22 +139,14 @@ def plot_metric(ax, metric, title, ylabel):
     )
 
     if "accuracy" in metric:
-
         ax.set_ylim(0, 100)
-
     else:
-
         ax.set_ylim(bottom=0)
 
 
-# ============================================================
-# SAVE INDIVIDUAL FIGURES
-# ============================================================
-
+# Save individual figures
 for metric, title, ylabel in METRICS:
-
     fig, ax = plt.subplots(figsize=(7, 4.5))
-
     plot_metric(ax, metric, title, ylabel)
 
     fig.legend(
@@ -194,7 +157,6 @@ for metric, title, ylabel in METRICS:
     )
 
     fig.tight_layout(rect=[0, 0.08, 1, 1])
-
     filename = title.lower().replace(" ", "_")
 
     fig.savefig(
@@ -211,10 +173,7 @@ for metric, title, ylabel in METRICS:
     plt.close(fig)
 
 
-# ============================================================
-# COMBINED FIGURE
-# ============================================================
-
+# Combined figure
 fig, axes = plt.subplots(
     2, 2,
     figsize=(10, 7)
@@ -224,7 +183,6 @@ for ax, (metric, title, ylabel) in zip(
     axes.flat,
     METRICS
 ):
-
     plot_metric(ax, metric, title, ylabel)
 
 fig.legend(
@@ -235,7 +193,6 @@ fig.legend(
 )
 
 fig.tight_layout(rect=[0, 0.06, 1, 1])
-
 fig.savefig(
     RESULT_DIR / "baseline_comparison.png",
     dpi=300,
@@ -248,11 +205,6 @@ fig.savefig(
 )
 
 plt.close(fig)
-
-
-# ============================================================
-# FINISHED
-# ============================================================
 
 print("=" * 60)
 print("BASELINE VISUALIZATION COMPLETED")

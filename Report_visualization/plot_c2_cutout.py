@@ -1,18 +1,18 @@
+# ============================================================
+# C2 - Cutout
+# 4 variants
+# ============================================================
+
 import csv
 from pathlib import Path
+
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 
 # Paths
 ROOT = Path(__file__).resolve().parents[1]
-
 DATA_DIR = ROOT / "results" / "C2_Cutout"
-
-RESULT_DIR = (
-    ROOT / "results" / "Report_Visualization"
-    / "C2_Cutout"
-)
-
+RESULT_DIR = (ROOT / "results" / "Report_Visualization" / "C2_Cutout")
 RESULT_DIR.mkdir(parents=True, exist_ok=True)
 
 # Models
@@ -45,10 +45,8 @@ COLORS = {
 
 # Read training history
 def load_history(model, method):
-
     prefix = MODELS[model]
     suffix = METHODS[method]
-
     path = (
         DATA_DIR / model
         / f"c2_{prefix}_{suffix}"
@@ -82,11 +80,8 @@ max_epoch = 0
 
 # Create plots
 for i, model in enumerate(MODELS):
-
     for method in METHODS:
-
         history = load_history(model, method)
-
         epochs = [
             int(row["epoch"]) for row in history
         ]
@@ -123,28 +118,20 @@ for i, model in enumerate(MODELS):
             linewidth=1.5
         )
 
-    axes[i, 0].set_title(
-        f"{MODEL_NAMES[model]} - Accuracy"
-    )
-
-    axes[i, 1].set_title(
-        f"{MODEL_NAMES[model]} - Loss"
-    )
-
+    axes[i, 0].set_title(f"{MODEL_NAMES[model]} - Accuracy")
+    axes[i, 1].set_title(f"{MODEL_NAMES[model]} - Loss")
     axes[i, 0].set_ylabel("Accuracy (%)")
     axes[i, 1].set_ylabel("Loss")
-
     axes[i, 0].set_ylim(0, 100)
     axes[i, 1].set_ylim(bottom=0)
 
     for ax in axes[i]:
         ax.grid(True, alpha=0.25)
 
-# Common loss scale
+# Use the same loss scale in all three loss plots, so they can be compared
 max_loss = max(
     ax.get_ylim()[1] for ax in axes[:, 1]
 )
-
 for ax in axes[:, 1]:
     ax.set_ylim(0, max_loss)
 
