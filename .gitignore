@@ -233,3 +233,4 @@ github_upload/
 /results/resnet50_stable_training/
 
 /local_archive/
+/train_resnet_stable.py
