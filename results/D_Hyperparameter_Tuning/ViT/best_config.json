@@ -1,0 +1,14 @@
+{
+    "trial_id": "b7275_00000",
+    "learning_rate": 1e-05,
+    "batch_size": 8,
+    "weight_decay": 0.0001,
+    "epoch": 5,
+    "train_loss": 0.04477411836547696,
+    "train_accuracy": 99.84472049689441,
+    "val_aug_loss": 0.22717241516363793,
+    "val_aug_accuracy": 93.20652173913044,
+    "val_plain_loss": 0.2249817208967347,
+    "val_plain_accuracy": 93.20652173913044,
+    "time_seconds": 1126.4658787250519
+}
